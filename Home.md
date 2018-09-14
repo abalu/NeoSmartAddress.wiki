@@ -1,9 +1,12 @@
 # NEO Smart Contract Tutorial
 
+Status: Work in progress
+
 ## How to write Neo Smart Contracts – A beginner’s guide.
 
 ### INTRO
-This tutorial is a step-by-step guide to start writing Smart Contracts on the NEO Blockchain. If you like to dive deeper, there are a lot of documentations that you can find on every step that I will mention. I am writing this, because I could not find a guide that will explain all the dependencies one needs to know to get started. I found myself struggling on a few points, before I deployed my first piece of code. So for someone who likes to give it a try and test some things out, this could frustrate so…
+This tutorial is a step-by-step guide to start writing Smart Contracts on the NEO Blockchain.  Getting the own code running on a Blockchain can be a brain-streching and complex task. 
+This page shall give you an easy-to-follow documentation to start developing NEO SmartContracts as fast as possible. I will explain ever facette of this process. My goal is to put together complete guide. Let me know if you stuck somewhere or if parts are missing. I will try to improve them.
 
 ### INSTALLATION 
 Install Docker
@@ -27,4 +30,8 @@ Building your SmartContract
 
 Deploying a Smart Contract
 Testinvoking a Smart Contract
+
+
+
+If you like to dive deeper, there are a lot of documentations that you can find on every step that I will mention.
 
