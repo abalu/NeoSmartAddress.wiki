@@ -21,6 +21,10 @@ Designing a Smart Contract
 Writing a Smart Contract
 
 ### RUNNING YOUR CODE
+
+Building your SmartContract
+
+
 Deploying a Smart Contract
 Testinvoking a Smart Contract
 
