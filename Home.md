@@ -16,6 +16,11 @@ This has a lot of advantages over the actual public key:
 * Sharing of a Neo-Address becomes easier
 * Memorizing the public address becomes possible      
 
+
+### Developing Stages
+
+
+
 ### INSTALLATION 
 Install Docker
 Install NEO GUI
