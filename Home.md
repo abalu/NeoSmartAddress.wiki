@@ -24,7 +24,8 @@ This has a lot of advantages over the actual public key:
 * This contract could become a commonly accepted standard, if trusted wallets would implement it 
 
 Of course, it also carries risks:
-* A fraud service could just pretend to invoke the Smart Contract and return a random Neo public address. On the other hand, a fraud service is always an existing risk.      
+* A fraud centralized service could just pretend to invoke the Smart Contract and return a random Neo public address. On the other hand, a fraud service is always an existing risk.
+* To protect from this danger, we could consider making restrictions         
 
 ### NEO Blockchain - NEO and GAS
 NEO is the governing Coin of the NEO Smart Economy. For staking NEO in a personal Wallet you will receive GAS as a reward. GAS is the Token that powers the NEO Blockchain, the Utility-Token. Users of the Blockchain pay fees in GAS to deploy and run NEO Smart Contracts, since the computing resources consumed by the contract need to be paid. GAS is generated at a rate of 8 GAS per Block of the NEO Blockchain and is equally distributed to the NEO holders. The rate of production is reduced by 1 token for every 2 million blocks generated. Currently, about two Blocks in a minute are generated.
