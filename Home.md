@@ -29,7 +29,7 @@ Of course, it also carries risks and has some downsides:
 * Invoking the Smart Contract will cost a small fee.   
 
 Evolution steps:
-We could think of extending this Smart Contract to provide more restrictions so that one could decide over the wallets that are allowed to get back the public Address for the given address.          
+We could probably think of extending this Smart Contract to provide more ability for restrictions so that one could decide over the wallets that are allowed to get back the public Address for the given address.          
 
 ### NEO Blockchain - NEO and GAS
 NEO is the governing Coin of the NEO Smart Economy. For staking NEO in a personal Wallet you will receive GAS as a reward. GAS is the Token that powers the NEO Blockchain, the Utility-Token. Users of the Blockchain pay fees in GAS to deploy and run NEO Smart Contracts, since the computing resources consumed by the contract need to be paid. GAS is generated at a rate of 8 GAS per Block of the NEO Blockchain and is equally distributed to the NEO holders. The rate of production is reduced by 1 token for every 2 million blocks generated. Currently, about two Blocks in a minute are generated.
