@@ -39,7 +39,7 @@ https://github.com/abalu/neogasliquid
 NEO is the governing Coin of the NEO Smart Economy. For staking NEO in a personal Wallet you will receive GAS as a reward. GAS is the Token that powers the NEO Blockchain, the Utility-Token. Users of the Blockchain pay fees in GAS to deploy and run NEO Smart Contracts, since the computing resources consumed by the contract need to be paid. GAS is generated at a rate of 8 GAS per Block of the NEO Blockchain and is equally distributed to the NEO holders. The rate of production is reduced by 1 token for every 2 million blocks generated. Currently, about two Blocks in a minute are generated.
 If you launch your own ICO on the NEO Blockchain, then your Token is called NEP-5 (NEO Enhancement Proposal) Token.
 
-### Developing Stages (local, neo-privatenet, neo-testnet, neo-mainnet)  
+## ### Developing Stages (local, neo-privatenet, neo-testnet, neo-mainnet)  
 If you decide to write a Neo Smart Contract, then you will be very happy to discover that smart people in the NEO community (CityOfZion members) have prepared tools that will help you to develop on your local machine. IMHO you need to start there. It will allow keeping your developing cycles as short as possible (write, compile, test run). 
 Here is an overview of the four stages that you will be happy to be able to go through.  
 ![Stages](https://github.com/abalu/NeoSmartAddress/blob/master/img/stages.PNG)
@@ -56,7 +56,7 @@ In this tutorial, the local stage consists of:
 
 In the following, I will explain how to install all parts of the local stage and how to validate that the installation is properly done. 
 
-* Visual Studio 2017
+### Visual Studio 2017
 If you have already installed Visual Studio 2017 on your computer and checked for .NET Cross-Platform Development at the time of installation, you can skip this section.
 
 Download and install: [Visual Studio](https://www.visualstudio.com/products/visual-studio-community-vs)
@@ -65,7 +65,7 @@ The installation process is very simple, just follow the operation prompts step-
 
 install net core cross-platform development toolset
 
-* NeoContractPlugin
+### NeoContractPlugin
 Installation method:
 
 Open Visual Studio 2017, open Tools, click on Extensions and Updates, click on the Online tab on the left side of the window, search NEO in the search box on the top right corner of the window, download the NeoContractPlugin (this step requires internet access).
