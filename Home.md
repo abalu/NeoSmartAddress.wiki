@@ -37,6 +37,7 @@ If you launch your own ICO on the NEO Blockchain, then your Token is called NEP-
 
 ### Developing Stages (local, docker, test net, main net)  
 If you decide to write a Neo Smart Contract, then you will be very happy to discover that smart people in the NEO community have prepared tools that will help you to develop on your local machine. IMHO you need to start there. It will allow keeping your developing cycles (write, compile, test run) as short as possible.  
+![Stages](https://github.com/abalu/NeoSmartAddress/blob/master/img/stages.PNG)
 
 
 ### INSTALLATION 
