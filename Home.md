@@ -71,12 +71,14 @@ Installation of .NET Core cross-platform development
 Installation of .NET Core cross-platform development
 ![Install Visual Studio](https://github.com/abalu/NeoSmartAddress/blob/master/img/Install_DOT_NET_Core.PNG)
 
+
 ### NeoContractPlugin
 Installation method:
 
-Open Visual Studio 2017, open Tools, click on Extensions and Updates, click on the Online tab on the left side of the window, search NEO in the search box on the top right corner of the window, download the NeoContractPlugin (this step requires internet access).
+"Open Visual Studio 2017, open Tools, click on Extensions and Updates, click on the Online tab on the left side of the window, search NEO in the search box on the top right corner of the window, download the NeoContractPlugin." (docs.neo.org)
+![Smart Contract Plugin](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_extentions.PNG)
 
-download and install NEO smart contract plugin
+
 
 
 
