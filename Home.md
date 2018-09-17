@@ -5,7 +5,7 @@ Status: Work in progress
 ## How to write Neo Smart Contracts - A complete step-by-step guide
 
 ### Goals, purpose, assumptions..
-This tutorial is a step-by-step guide to start writing Smart Contracts for the NEO Blockchain.  Getting the own code running on a Blockchain can be a brain-stretching and complex task. This tutorial should give you an easy-to-follow documentation to start developing NEO Smart Contracts as fast as possible. I will explain ever facet of the process, 
+This tutorial is a step-by-step guide to start writing Smart Contracts for the NEO Blockchain.  Getting the own code running on a Blockchain can be a brain-stretching and complex task. This tutorial should give you an easy-to-follow documentation to start developing NEO Smart Contracts as fast as possible. I will explain every facet of the process, 
 to ease the entry barrier. My goal is to put together a complete guide. Let me know if i left something out so that i can fill the gap. 
 
 For this tutorial, i wrote two Smart Contracts that will help me explain the technical aspects as the design aspects, that you should consider. 
