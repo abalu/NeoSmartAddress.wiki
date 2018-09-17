@@ -62,7 +62,7 @@ If you have already installed Visual Studio 2017 on your computer and checked fo
 Download and install: [Visual Studio](https://www.visualstudio.com/products/visual-studio-community-vs)
 
 The installation process is very simple, just follow the operation prompts step-by-step. It should be noted that you need to check the installation of .NET Core cross-platform development, otherwise you will not be able to open neo-vm project in step #3. The installation takes about ten minutes or up to an hour.
-
+![Install Visual Studio](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_installation.PNG)
 install net core cross-platform development toolset
 
 ### NeoContractPlugin
