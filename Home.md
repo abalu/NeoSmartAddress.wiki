@@ -36,7 +36,7 @@ NEO is the governing Coin of the NEO Smart Economy. For staking NEO in a persona
 If you launch your own ICO on the NEO Blockchain, then your Token is called NEP-5 (NEO Enhancement Proposal) Token.
 
 ### Developing Stages
-
+If you decide to write a Neo Smart Contract, then you will be very happy to discover that smart people in the NEO community have prepared tools that will help you to develop on your local machine. IMHO you need to start there. It will allow keeping your developing cycles (write, compile, test run) as short as possible.  
 
 
 ### INSTALLATION 
