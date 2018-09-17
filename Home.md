@@ -14,13 +14,17 @@ For this tutorial, I wrote two Smart Contracts. One is simple and one is advance
 * [NeoGasLiquid](https://github.com/abalu/neogasliquid)
 
 ### NeoSmartAddress
-The NeoSmartAddress contract, that I provide here to explain all steps, is simple but powerful. Every owner of a Neo-Wallet can invoke the NeoSmartAddress contract to create the desired alias for his public-key / wallet address. From that time on every dApp or exchange that supports the NeoSmartAddress can accept the user-chosen addresses. Precisely that means: everyone that invokes the NeoSmartAddress contract by passing the "read" operation and the given alias can get the belonging public address back. 
+The NeoSmartAddress contract is simple but powerful. Every owner of a Neo-Wallet can invoke the NeoSmartAddress contract to create the desired alias for his public-key / wallet address. From that time on every dApp or exchange that supports the NeoSmartAddress can accept the user-chosen addresses. Precisely that means: everyone that invokes the NeoSmartAddress contract by passing the "read" operation and the given alias can get the belonging public address back from the Smart Contract. Every Neo-Address can only register one SmartAddress and only for the signed wallet.  
 
 This has a lot of advantages over the actual public key: 
-* NEO user doesn't need to copy-paste public keys from somewhere anymore
+* NEO user doesn't need to copy-paste public keys from ..where-ever.. anymore
 * This Smart-Contract functions as a key store for the user 
 * Sharing of a Neo-Address becomes easier
-* Memorizing the public address becomes possible      
+* Memorizing the public address becomes possible
+* This contract could become a commonly accepted standard, if trusted wallets would implement it 
+
+Of course, it also carries risks:
+* A fraud service could just pretend to invoke the Smart Contract and return a random Neo public address. On the other hand, a fraud service is always an existing risk.      
 
 ### NEO Blockchain - NEO and GAS
 NEO is the governing Coin of the NEO Smart Economy. For staking NEO in a personal Wallet you will receive GAS as a reward. GAS is the Token that powers the NEO Blockchain, the Utility-Token. Users of the Blockchain pay fees in GAS to deploy and run NEO Smart Contracts, since the computing resources consumed by the contract need to be paid. GAS is generated at a rate of 8 GAS per Block of the NEO Blockchain and is equally distributed to the NEO holders. The rate of production is reduced by 1 token for every 2 million blocks generated. Currently, about two Blocks in a minute are generated.
