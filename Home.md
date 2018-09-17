@@ -56,6 +56,22 @@ In this tutorial, the local stage consists of:
 
 In the following, I will explain how to install all parts of the local stage and how to validate that the installation is properly done. 
 
+* Visual Studio 2017
+If you have already installed Visual Studio 2017 on your computer and checked for .NET Cross-Platform Development at the time of installation, you can skip this section.
+
+Download and install: [Visual Studio](https://www.visualstudio.com/products/visual-studio-community-vs)
+
+The installation process is very simple, just follow the operation prompts step-by-step. It should be noted that you need to check the installation of .NET Core cross-platform development, otherwise you will not be able to open neo-vm project in step #3. The installation takes about ten minutes or up to an hour.
+
+install net core cross-platform development toolset
+
+* NeoContractPlugin
+Installation method:
+
+Open Visual Studio 2017, open Tools, click on Extensions and Updates, click on the Online tab on the left side of the window, search NEO in the search box on the top right corner of the window, download the NeoContractPlugin (this step requires internet access).
+
+download and install NEO smart contract plugin
+
 
 
  
