@@ -40,7 +40,21 @@ If you decide to write a Neo Smart Contract, then you will be very happy to disc
 Here is an overview of the four stages that I find you have tt go through.  
 ![Stages](https://github.com/abalu/NeoSmartAddress/blob/master/img/stages.PNG)
 
-### setup local - debug without deployment
+### How to set up the "local stage" 
+With the local stage, you will be able to develop your contract and debug it without even deploying it to a running Blockchain. Since I believe that at the moment the easiest way for beginners to start is to go with C# on a Windows Machine I am focusing on that. If you are more sophisticated or you don't have a Windows Machine you could probably also skip this stage and write your contract for example with python and start on the next stage - the privatenet.   
+
+In this tutorial, the local stage consists of:
+* MS Visual Studio 2017 Community Edition
+  Download Link: [Visual Studio](https://www.visualstudio.com/products/visual-studio-community-vs)
+* NeoContractPlugin
+* neo-complier (neon) from the CityOfZion 
+  Link: [neo-debugger-tools](https://github.com/Relfos/neo-debugger-tools) 
+
+In the following, I will explain how to install all parts of the local stage and how to validate that the installation is properly done. 
+
+
+
+ 
 
 
 
