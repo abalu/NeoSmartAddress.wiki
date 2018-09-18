@@ -33,6 +33,7 @@ Evolution steps:
 We could probably think of extending this Smart Contract to provide more ability for restrictions so that one could decide over the wallets that are allowed to get back the public Address for the given address.          
 
 ### NeoGasLiquid
+![NGL_Logo](https://github.com/abalu/NeoSmartAddress/blob/master/img/ngl_logo.PNG)
 You can find an extensive description of this SmartContract here: 
 https://github.com/abalu/neogasliquid
 
