@@ -93,7 +93,10 @@ Installation method:
 ![Publish Neon](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_publish.PNG)
 
 The publishing process should look like this
-![Publish Neon](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_publish.PNG)
+![Publish Neon](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_publish%20(2).PNG)
+
+If this succeeded you should find the neon App in the subfolder of the project like this 
+![Neon](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_publish_neon_exe)
 
 ### INSTALLATION 
 Install Docker
