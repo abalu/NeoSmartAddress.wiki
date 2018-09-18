@@ -110,9 +110,39 @@ If you have done this properly you will get this output when you type "neon" aga
 
 If you have problems with this step I would advise you to watch this Video, I which 
 Nikolaj-K explains this part of the installation part very accurate:
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/Qte-x6Nc2Kc/0.jpg)](https://www.youtube.com/watch?v=Qte-x6Nc2Kc)
+[![video](http://img.youtube.com/vi/Qte-x6Nc2Kc/0.jpg)](https://www.youtube.com/watch?v=Qte-x6Nc2Kc)
 
 
+### Create a project
+"After the above installation configuration is successful, you can create a NeoContract project in Visual Studio 2017. Once you create a project, it will automatically generate a C# file." (http://docs.neo.org/)
+![Create project](http://docs.neo.org/assets/new_smart_contract_project.png)(http://docs.neo.org/)
+
+Now you should be able to compile the sample project that looks like this:
+![temp project](https://github.com/abalu/NeoSmartAddress/blob/master/img/new_project.PNG)
+
+The compile output looks like this:
+![Compile](https://github.com/abalu/NeoSmartAddress/blob/master/img/compile.PNG)
+
+Now you can find a .avm file in your repository. This is the compiled Smart Contract file. It is exactly the one that you use to deploy your project to the blockchain.  
+![Compiled](https://github.com/abalu/NeoSmartAddress/blob/master/img/compile1.PNG)
+
+At this point, you have a running configuration - that feels great for sure. 
+You have almost finished the setup of the local stage. 
+There is just one more thing I would recommend to install for really confident development on your local machine.
+The neo-debugger-tools brought to us by CityOfZion. 
+
+### Installing the neo-debugger-tools
+The neo-debugger-tools contain a GUI debugger, that you can use to step into your Smart Contract and see what exactly is going on at a chosen time and scenario. 
+
+1) Download neo-debugger-tools from Github:
+2) Pubish the project with Visual Studio
+3) Change PATH System variable of neon 
+4) Restart Visual Studio and publish your project with debug conffiguration
+5) Open neo-debugger and load the .avm 
+6) Have fun exploring the UI
+
+Nikolaj-K explains this part of the installation part very accurate in another video:
+[![video](http://img.youtube.com/vi/KnPHIaEsgtA/0.jpg)](https://www.youtube.com/watch?v=KnPHIaEsgtA)
 
 
 ### INSTALLATION 
