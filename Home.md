@@ -10,8 +10,8 @@ to ease the entry barrier. My goal is to put together a complete guide. Let me k
 
 For this tutorial, I wrote two Smart Contracts. One is simple and one is advanced. I will use them as examples to explain the technical & the design aspects, that you should consider before writing a Smart Contract.
 
-* [NeoSmartAddress](https://github.com/abalu/NeoSmartAddress)
-* [NeoGasLiquid](https://github.com/abalu/neogasliquid)
+* [NeoSmartAddress](https://github.com/abalu/NeoSmartAddress) (simple)
+* [NeoGasLiquid](https://github.com/abalu/neogasliquid) (advanced)
 
 ### NeoSmartAddress
 ![smartAddressLogo](https://github.com/abalu/NeoSmartAddress/blob/master/img/smartAddress.PNG)
