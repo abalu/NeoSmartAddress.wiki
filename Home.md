@@ -108,8 +108,8 @@ The Path to your neon App should look pretty much like this: C:\projects\neo-com
 If you have done this properly you will get this output when you type "neon" again at the CLI: 
 ![neon known](https://github.com/abalu/NeoSmartAddress/blob/master/img/neon_variable_set.PNG)
 
-If you have problems with this step - then maybe this video can help you out. 
-Nikolaj-K eplains this installation part very accurate at this Video:
+If you have problems with this step I would advise you to watch this Video, I which 
+Nikolaj-K explains this part of the installation part very accurate:
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/Qte-x6Nc2Kc/0.jpg)](https://www.youtube.com/watch?v=Qte-x6Nc2Kc)
 
 
