@@ -110,9 +110,7 @@ If you have done this properly you will get this output when you type "neon" aga
 
 If you have problems with this step - then maybe this video can help you out. 
 Nikolaj-K eplains this installation part very accurate at this Video:
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Qte-x6Nc2Kc" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-[![Video](http://img.youtube.com/vi/-pdYK9Xg8Jw/0.jpg)](https://www.youtube.com/embed/Qte-x6Nc2Kc)
-
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/Qte-x6Nc2Kc/0.jpg)](https://www.youtube.com/watch?v=Qte-x6Nc2Kc)
 
 
 
