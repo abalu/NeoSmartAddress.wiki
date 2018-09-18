@@ -32,9 +32,9 @@ Of course, it also carries risks and has some downsides:
 Evolution steps:
 We could probably think of extending this Smart Contract to provide more ability for restrictions so that one could decide over the wallets that are allowed to get back the public Address for the given address.          
 
-### NeoGasLiquid
+### NeoGasLiquid (advanced Smart Contract)
 ![NGL_Logo](https://github.com/abalu/NeoSmartAddress/blob/master/img/ngl_logo.PNG)
-You can find an extensive description of this SmartContract here: 
+I will discuss some design aspects of this contract later in this article. You can find an extensive description of it here: 
 https://github.com/abalu/neogasliquid
 
 ### NEO Blockchain - NEO and GAS
