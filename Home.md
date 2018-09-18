@@ -147,6 +147,7 @@ Nikolaj-K explains this part of the installation part very accurate in another v
 ### Pro-hint: Quick Cycle Edit-Compile-Debugging of C#.NEO Smart Contracts
 There is one more hack that you can set up to save time when writing Smart Contracts with Visual Studio.
 Basically, you can set up your VS project to open the compiled .avm file within the neo-debugger when you run it. 
+
 How to accomplish this is very good explained in this video of Michael Herman:
 [![video](http://img.youtube.com/vi/cXBzuuve36Q/0.jpg)](https://www.youtube.com/watch?v=cXBzuuve36Q)
 
