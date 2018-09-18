@@ -84,12 +84,16 @@ Installation method:
 ### Install the neo-compiler
 "Download the neo-compiler project on Github, open the solution with Visual Studio 2017, and publish the neon project."(docs.neo.org)
 
-Download and install: [Neo-Compiler on GitHub](https://github.com/neo-project/neo-compiler)
+1) Download: [Neo-Compiler on GitHub](https://github.com/neo-project/neo-compiler)
 
+2) Open the Visual Studio Project file 
+![Smart Contract Plugin](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_neo_compiler.PNG)
  
+3) Right-click on the "neon" project in Visual Studio and click "publish"
+![Publish Neon](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_publish.PNG)
 
-
-
+The publishing process should look like this
+![Publish Neon](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_publish.PNG)
 
 ### INSTALLATION 
 Install Docker
