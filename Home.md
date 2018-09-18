@@ -81,8 +81,9 @@ Installation method:
 ![Smart Contract Plugin](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_extentions.PNG)
 
 
-
-
+### Install the neo-compiler
+"Download the neo-compiler project on Github, open the solution with Visual Studio 2017, and publish the neon project."(docs.neo.org)
+Neo-Compiler on Github: ![Neo Compiler](https://github.com/neo-project/neo-compiler)
 
  
 
