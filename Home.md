@@ -95,8 +95,24 @@ Installation method:
 The publishing process should look like this
 ![Publish Neon](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_publish%20(2).PNG)
 
-If this succeeded you should find the neon App in the subfolder of the project like this 
+If this succeeded you should find the neon App in the subfolder of the project like this (probably you will have a "Release" folder instead of the here shown "Debug" folder - later more about that).
 ![Neon](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_publish_neon_exe.PNG)
+
+4) Add a System PATH variable that points to this neon App
+If you open the Command Line Interface and type "neon" you will discover that neon is still unknown to your machine. To register it you will have to add an entry at the bottom of the PATH System variable
+
+![neon unknown](https://github.com/abalu/NeoSmartAddress/blob/master/img/neon_variable_not_set.PNG)
+
+The Path to your neon App should look pretty much like this: C:\projects\neo-compiler-master\neo-compiler-master\neon\bin\Release\netcoreapp2.0\publish\
+
+If you have done this properly you will get this output when you type "neon" again at the CLI: 
+![neon known](https://github.com/abalu/NeoSmartAddress/blob/master/img/neon_variable_set.PNG)
+
+
+
+
+
+
 
 ### INSTALLATION 
 Install Docker
