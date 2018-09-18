@@ -132,7 +132,7 @@ There is just one more thing I would recommend to install for really confident d
 The neo-debugger-tools brought to us by CityOfZion. 
 
 ### Installing the neo-debugger-tools
-![coz](https://camo.githubusercontent.com/a555bc2ad2e3ebc8f3497e2df53c50ada648d10d/687474703a2f2f7265732e636c6f7564696e6172792e636f6d2f76696473792f696d6167652f75706c6f61642f76313530333136303832302f436f5a5f49636f6e5f4441524b424c55455f3230307831373870785f6f713067786d2e706e67]
+![coz](https://miro.medium.com/fit/c/240/240/1*QTU0dFkZDptKwGtVBykDlQ.jpeg]
 
 The neo-debugger-tools contain a GUI debugger, that you can use to step into your Smart Contract and see what exactly is going on at a chosen time and scenario. 
 
