@@ -83,7 +83,7 @@ Installation method:
 
 ### Install the neo-compiler
 "Download the neo-compiler project on Github, open the solution with Visual Studio 2017, and publish the neon project."(docs.neo.org)
-Neo-Compiler on Github: ![Neo Compiler](https://github.com/neo-project/neo-compiler)
+[Neo-Compiler on GitHub](https://github.com/neo-project/neo-compiler)
 
  
 
