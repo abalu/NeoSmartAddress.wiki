@@ -226,7 +226,10 @@ My experience though is that it is not so enabled by default. So what you have t
 Here you can find everything that you need to get started with docker: https://docs.docker.com/docker-for-windows/    
  
 ### Install Docker-Tool Box (optional)
-If you are new to Docker and you are used to graphical interfaces the Docker Tool Box can help you and make your first steps easier.  
+If you are new to Docker and you are used to graphical interfaces the Docker Tool Box could make your first steps easier.
+Within the Docker-Tool Box, you will find Kitematic. It is a Windows Desktop GUI for docker. It allows you to start, stop, pause containers by clicking. It shows you the container logs and let's you easily open a CLI inside a container.    
+<br/>
+Here you can find everything that you need to get started with the Docker-Toolbox: https://docs.docker.com/toolbox/toolbox_install_windows/
 
 Install NEO GUI
 Install NEO CLI
