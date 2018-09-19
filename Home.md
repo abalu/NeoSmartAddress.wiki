@@ -26,7 +26,7 @@ This has a lot of advantages over the actual public key:
 
 Of course, it also carries risks and has some downsides:
 * A fraud service could just pretend to invoke the Smart Contract and return a random Neo public address.
-  Fraud services are always an existing risk. Decentralizing trust means also decentralizing responsibility. To protect from this danger, one could only trust the service if the Transaction-ID which the service gets back when sending the InvocationTransaction to the network is provided. The Transaction-ID can be looked up on the Blockchain by the user. 
+  Fraud services are always an existing risk. Decentralizing trust means also decentralizing responsibility. To protect from this danger, one could only trust the service if the Transaction-ID which the service gets back when sending the InvocationTransaction to the network is provided. The Transaction-ID can be looked up at the Blockchain by the user. 
 * Invoking the Smart Contract will cost a small fee.   
 
 Evolution steps:
@@ -152,14 +152,20 @@ Check the "Allow unsafe code" checkbox.
 Try to publish the project again. 
 ![unsafe_code]( https://github.com/abalu/NeoSmartAddress/blob/master/img/unsafe_code.png)
 
-And then I got an other error: One file was banned from access by my local security setut (it was \NEO-Debugger\Forms\MainForm.resx). To allow for Visual Studio to access the file, I had to navigate to the file within Windows Explorer, right-click the file and corrrect the local properties to allow the access of the file.
+And then I got another error: One file was banned from access by my local security setup (it was \NEO-Debugger\Forms\MainForm.resx). To allow for Visual Studio to access the file, I had to navigate to the file within Windows Explorer, right-click the file and correct the local properties to allow the access of the file.
+After that, I was finally able to publish the project.
 
 3) Change PATH System variable of neon 
+After you have successfully published the neo-debugger-tools you will have to change the System variable PATH of you existing neon to the one that lies within the neo-debugger-tools. It will look similar to this: C:\projects\neo-debugger-tools-master\NEO-Compiler\bin\Release\
+You can check if you did it right with writing "neon" to you CLI. 
+If it worked it tells you that you neon compile has debugger support now. 
+
+
 4) Restart Visual Studio and publish your project with debug configuration
 5) Open neo-debugger and load the .avm 
 6) Have fun exploring the UI
 
-Nikolaj-K explains this part of the installation part very accurate in another video:
+Nikolaj-K explains this part of the installation part very accurate in this video:
 [![video](http://img.youtube.com/vi/KnPHIaEsgtA/0.jpg)](https://www.youtube.com/watch?v=KnPHIaEsgtA)
 
 ### Pro-hint: Quick Cycle Edit-Compile-Debugging of C#.NEO Smart Contracts
