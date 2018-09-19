@@ -49,6 +49,7 @@ Here is an overview of the four stages that you will be happy to be able to go t
 ## How to set up the "local stage" 
 With the local stage, you will be able to develop your contract and debug it without even deploying it to a running Blockchain. Since I believe that at the moment the easiest way for beginners to start is to go with C# on a Windows Machine I am focusing on that. If you are more sophisticated or you don't have a Windows Machine you could probably also skip this stage and write your contract for example with python and start on the next stage - the neo-privatenet.   
 
+![local stage](https://github.com/abalu/NeoSmartAddress/blob/master/img/toolset_local.PNG)
 In this tutorial, the local stage consists of:
 * MS Visual Studio 2017 Community Edition
   Download Link: [Visual Studio](https://www.visualstudio.com/products/visual-studio-community-vs)
