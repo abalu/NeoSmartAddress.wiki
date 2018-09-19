@@ -172,7 +172,7 @@ You should now get this view.
 6) Have fun exploring the UI <br/>
 Congratulations! At this point, you have set up everything that you will need to develop valid Smart Contracts. With the Neo-Debugger you are able to test and debug them right on your local machine, without the need of deploying to a Blockchain-Network beforehand. How cool is that? 
 In my opinion, you can not skip this step!
-The Neo-Debugger allows you to run and step into the execution of your code. It provides you insights into the storage of the Smart Contract and you can even view the assembler code ( Debug -> Source -> Asssembly) that is, in the end, the version of the code that the Chain will execute. So take your time and dive deeper into it. 
+The Neo-Debugger allows you to run and step into the execution of your code. It provides you insights into the storage of the Smart Contract and you can even view the assembler code ( Debug -> Source -> Assembly) that is, in the end, the version of the code that the Chain will execute. It gives you options to handle CheckWitness and Triggers (more about that in the following chapters). Take your time and dive deeper into this great and essential tool. 
 
 If you could not follow my description I recommend you to watch this video in which Nikolaj-K explains this part of the installation very accurate: 
 [![video](http://img.youtube.com/vi/KnPHIaEsgtA/0.jpg)](https://www.youtube.com/watch?v=KnPHIaEsgtA)
