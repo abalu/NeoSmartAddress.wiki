@@ -136,10 +136,22 @@ The neo-debugger-tools brought to us by CityOfZion.
 
 The neo-debugger-tools contain a GUI debugger, that you can use to step into your Smart Contract and see what exactly is going on at a chosen time and scenario. 
 
-1) Download neo-debugger-tools from Github:
+1) Download neo-debugger-tools from Github
+Download: [Neo-Debugger-Tools from GitHub](https://github.com/Relfos/neo-debugger-tools)
+
 2) Pubish the project with Visual Studio
+Right-click on the project and hit publish. 
+At this step, I had some troubles because my Visual Studio refused to compile "unsafe" code. I got a bunch of messages that said: "Unsafe code may only appear if compiling with /unsafe". 
+What does /unsafe mean? 
+The C# programming language doesn't allow you to work with pointers by default, without using the "unsafe" keyword to define an unsafe context. Unsafe code is handled outside of the Common Language Runtime. For invokes of native functions using pointers outside of the context of the Common Language Runtime you will need this as "unsafe" declared way.   
+So how can we run the unsafe code in Visual Studi?
+Open the project's properties and select the Build property page. 
+Check the "Allow unsafe code" checkbox.
+
+img
+
 3) Change PATH System variable of neon 
-4) Restart Visual Studio and publish your project with debug conffiguration
+4) Restart Visual Studio and publish your project with debug configuration
 5) Open neo-debugger and load the .avm 
 6) Have fun exploring the UI
 
