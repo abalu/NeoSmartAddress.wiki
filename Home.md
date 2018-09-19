@@ -142,16 +142,13 @@ Download: [Neo-Debugger-Tools from GitHub](https://github.com/Relfos/neo-debugge
 2) Publish the project with Visual Studio
 Right-click on the project and hit publish. 
 At this step, I had some troubles because my Visual Studio refused to compile "unsafe" code. I got a bunch of messages that said: "Unsafe code may only appear if compiling with /unsafe". 
-
 What does /unsafe mean? 
 The C# programming language doesn't allow you to work with pointers by default, without using the "unsafe" keyword to define an unsafe context. Unsafe code is handled outside of the Common Language Runtime. For invokes of native functions using pointers out of the context of the Common Language Runtime, you will need to use the "unsafe" keyword.    
-
 So how can we run "unsafe" code in Visual Studio?
 Open the project's properties and select the Build property page. 
 Check the "Allow unsafe code" checkbox.
 Try to publish the project again. 
 ![unsafe_code](https://github.com/abalu/NeoSmartAddress/blob/master/img/unsafe_code.png)
-
 And then I got another error: One file was banned from access by my local security setup (it was \NEO-Debugger\Forms\MainForm.resx). To allow for Visual Studio to access the file, I had to navigate to the file within Windows Explorer, right-click the file and correct the local properties to allow the access of the file.
 After that, I was finally able to publish the project.
 
