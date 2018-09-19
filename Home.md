@@ -197,18 +197,18 @@ How cool is that?
 
 In this tutorial, the cityofzion/neo-privatenet stage consists of:
 
-* Docker for Windows 
+* Docker for Windows <br/>
   Link: [Docker for Windows](https://docs.docker.com/docker-for-windows/install/)
-* Kitematic (A Desktop GUI for Docker. It's optional, but great for beginners) 
+* Kitematic (A Desktop GUI for Docker. It's optional, but great for beginners) <br/>
   Link: [Docker Toolbox](https://docs.docker.com/toolbox/toolbox_install_windows/)
 * neo-private-docker <br/>
   Link: [Github: neo-privatenet-docker](https://github.com/CityOfZion/neo-privatenet-docker) <br/>
   Link: [Docker: neo-privatenet-docker](https://hub.docker.com/r/cityofzion/neo-privatenet/)
-* neo-python
+* neo-python <br/>
  Link: [Github: neo-python](https://github.com/CityOfZion/neo-python)
-* neo-cli
+* neo-cli <br/>
   Link: [Github: neo-cli](https://github.com/neo-project/neo-cli)
-* neo-gui
+* neo-gui <br/>
   Link: [Github: neo-gui](https://github.com/neo-project/neo-gui/releases)
 
 ### INSTALLATION 
