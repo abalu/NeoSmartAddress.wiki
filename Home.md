@@ -187,7 +187,7 @@ How to accomplish this is very good explained in this video of Michael Herman:
 
 ## How to set up the CityOfZion neo-privatenet? 
 Moving to the next stage! Why?<br/>
-If your Smart Contract is ready and you plan to deploy it, then you should move on to the next stage - The COZ neo-privatenet - it has a lot of advantages:<br/>
+If your Smart Contract is ready and you plan to deploy it, then you should move on to the next stage: the COZ neo-privatenet. It has a lot of advantages:<br/>
 * You have full control over all nodes, wallets and assets of the private neo-chain. 
 How cool is that? 
 * 100M NEO and lots of GAS under your fingertips, running real consensus and producing block after block fully accessible on your machine.     
@@ -200,14 +200,14 @@ In this tutorial, the cityofzion/neo-privatenet stage consists of:
 * Docker
 * Kitematic
 * neo-private-docker <br/>
-  Link: [Github neo-privatenet-docker](https://github.com/CityOfZion/neo-privatenet-docker)
-  Link: [Docker neo-privatenet-docker](https://hub.docker.com/r/cityofzion/neo-privatenet/
+  Link: [Github: neo-privatenet-docker](https://github.com/CityOfZion/neo-privatenet-docker) <br/>vvvv
+  Link: [Docker: neo-privatenet-docker](https://hub.docker.com/r/cityofzion/neo-privatenet/
 * neo-python
- Link: [Github neo-python](https://github.com/CityOfZion/neo-python)
+ Link: [Github: neo-python](https://github.com/CityOfZion/neo-python)
 * neo-cli
-  Link: [Github neo-cli](https://github.com/neo-project/neo-cli)
+  Link: [Github: neo-cli](https://github.com/neo-project/neo-cli)
 * neo-gui
-  Link: [Github neo-gui](https://github.com/neo-project/neo-gui/releases)
+  Link: [Github: neo-gui](https://github.com/neo-project/neo-gui/releases)
 
 ### INSTALLATION 
 Install Docker
