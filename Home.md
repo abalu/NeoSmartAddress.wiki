@@ -160,8 +160,7 @@ If it worked it tells you that you neon compile has debugger support now.
 
 4) Restart Visual Studio and publish your project with debug configuration
 ![vs_debug_config](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_debug_mode.PNG) 
-Now that the neon compiler of the neo-debugger-tools is used, it will generate a map for the neo-debugger gui (neod) when you publish your project under debug settings. 
-
+Now that the neon compiler of the neo-debugger-tools is used, it will generate a map for the neo-debugger gui (neod) when you publish your project under debug settings.
 You can find the map in the *.debug.json file of the \bin\Debug\ build.   
 In the provided NeoSmartAddress Smart Contractt you can find the map under the following path NeoSmartAddress\bin\Debug\NeoSmartAddress.debug
 
