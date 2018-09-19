@@ -150,7 +150,7 @@ So how can we run "unsafe" code in Visual Studio?
 Open the project's properties and select the Build property page. 
 Check the "Allow unsafe code" checkbox.
 Try to publish the project again. 
-![unsafe_code]( https://github.com/abalu/NeoSmartAddress/blob/master/img/unsafe_code.png)
+![unsafe_code](https://github.com/abalu/NeoSmartAddress/blob/master/img/unsafe_code.png)
 
 And then I got another error: One file was banned from access by my local security setup (it was \NEO-Debugger\Forms\MainForm.resx). To allow for Visual Studio to access the file, I had to navigate to the file within Windows Explorer, right-click the file and correct the local properties to allow the access of the file.
 After that, I was finally able to publish the project.
@@ -159,7 +159,7 @@ After that, I was finally able to publish the project.
 After you have successfully published the neo-debugger-tools you will have to change the System variable PATH of you existing neon to the one that lies within the neo-debugger-tools. It will look similar to this: C:\projects\neo-debugger-tools-master\NEO-Compiler\bin\Release\
 You can check if you did it right with writing "neon" to you CLI. 
 If it worked it tells you that you neon compile has debugger support now. 
-
+![neon debugger](https://github.com/abalu/NeoSmartAddress/blob/master/img/neon_debugger.PNG)
 
 4) Restart Visual Studio and publish your project with debug configuration
 5) Open neo-debugger and load the .avm 
