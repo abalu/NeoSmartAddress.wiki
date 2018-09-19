@@ -148,7 +148,7 @@ So how can we run the unsafe code in Visual Studi?
 Open the project's properties and select the Build property page. 
 Check the "Allow unsafe code" checkbox.
 
-img
+![unsafe_code]( https://github.com/abalu/NeoSmartAddress/blob/master/img/unsafe_code.png)
 
 3) Change PATH System variable of neon 
 4) Restart Visual Studio and publish your project with debug configuration
