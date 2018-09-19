@@ -199,7 +199,7 @@ In this tutorial, the cityofzion/neo-privatenet stage consists of:
 
 * Docker
 * Kitematic
-* neo-private-docker 
+* neo-private-docker <br/>
   Link: [Github neo-privatenet-docker](https://github.com/CityOfZion/neo-privatenet-docker)
   Link: [Docker neo-privatenet-docker](https://hub.docker.com/r/cityofzion/neo-privatenet/
 * neo-python
