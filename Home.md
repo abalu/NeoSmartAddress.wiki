@@ -211,7 +211,22 @@ In this tutorial, the cityofzion/neo-privatenet stage consists of:
 * neo-gui <br/>
   Link: [Github: neo-gui](https://github.com/neo-project/neo-gui/releases)
 
-### INSTALLATION 
+### Let's start at the bottom - install Docker
+If you are new to Docker, I have bad news and good news for you!
+The bad news is: you are late ;D <br/>
+The good news though is: you are lucky ;D It hasn't ever been easier to run Docker, stable on Windows than nowadays. 
+
+Basically, you download and install it. No Linux in between needed anymore. 
+Just follow this instruction: Link: [Install Docker for Windows](https://docs.docker.com/docker-for-windows/install/) 
+Still, there are two things I would like to point out:
+* "Virtualization must be enabled in BIOS and CPU SLAT-capable. Typically, virtualization is enabled by default."  
+My experience though is that it is not so enabled by default. So what you have to do is to enter BIOS during startup of your machine and enable virtualization. Don't forget to save on exit!
+* The second thing that usually happens is that your firewall blocks the needed Docker ports. But as I already mentioned, I have to confess that things work really brilliant with Docker on Windows and so Docker will detect you firewall and let you know as describe here: https://docs.docker.com/docker-for-windows/#shared-drives 
+
+Here you can find everthing that you need to get started with docker: https://docs.docker.com/docker-for-windows/    
+ 
+
+
 Install Docker
 Install NEO GUI
 Install NEO CLI
