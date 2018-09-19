@@ -162,9 +162,13 @@ If it worked it tells you that you neon compile has debugger support now.
 ![vs_debug_config](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_debug_mode.PNG) 
 Now that the neon compiler of the neo-debugger-tools is used, it will generate a map for the neo-debugger gui (neod) when you publish your project under debug settings.
 You can find the map in the *.debug.json file of the \bin\Debug\ build.   
-In the provided NeoSmartAddress Smart Contractt you can find the map under the following path NeoSmartAddress\bin\Debug\NeoSmartAddress.debug
+In the provided NeoSmartAddress Smart Contract you can find the map under the following path NeoSmartAddress\bin\Debug\NeoSmartAddress.debug
 
 5) Open neo-debugger and load the .avm 
+To start the Neo Debugger navigate to \neo-debugger-tools-master\NEO-Debugger\bin\Release\ and double click the neod Application. Open you compiled Smart Contract .avm file (File -> Open..).
+You should now get this view.
+![vs_debug_config](https://github.com/abalu/NeoSmartAddress/blob/master/img/Neo_Debugger.PNG)
+
 6) Have fun exploring the UI
 
 Nikolaj-K explains this part of the installation part very accurate in this video:
