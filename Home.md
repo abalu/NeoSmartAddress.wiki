@@ -185,7 +185,12 @@ How to accomplish this is very good explained in this video of Michael Herman:
 [![video](http://img.youtube.com/vi/cXBzuuve36Q/0.jpg)](https://www.youtube.com/watch?v=cXBzuuve36Q)
 
 ## How to set up the "CityOfZion neo-privatenet"? 
-Moving to the next stage!<br>
+Moving to the next stage!<br/>
+Why?<br/>
+If your Smart Contract is ready and you plan to deploy it, then you should move on to the next stage - The COZ neo-privatenet - it has a lot of advantages:<br/>
+You have full control over all nodes, wallets and assets of the private neo-chain. 
+How cool is that? 100M NEO and lots of GAS under your fingertips, running real consensus and producing block after block fully accessible on your machine.     
+Thanks to docker - if something runs out of hand, you can easily set back everything the intial state ;D
 
 
 ### INSTALLATION 
