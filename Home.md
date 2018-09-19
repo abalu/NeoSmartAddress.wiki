@@ -197,8 +197,10 @@ How cool is that?
 
 In this tutorial, the cityofzion/neo-privatenet stage consists of:
 
-* Docker
-* Kitematic
+* Docker for Windows 
+  Link: [Docker for Windows](https://docs.docker.com/docker-for-windows/install/)
+* Kitematic (A Desktop GUI for Docker. It's optional, but great for beginners) 
+  Link: [Docker Toolbox](https://docs.docker.com/toolbox/toolbox_install_windows/)
 * neo-private-docker <br/>
   Link: [Github: neo-privatenet-docker](https://github.com/CityOfZion/neo-privatenet-docker) <br/>
   Link: [Docker: neo-privatenet-docker](https://hub.docker.com/r/cityofzion/neo-privatenet/)
