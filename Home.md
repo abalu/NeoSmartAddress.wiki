@@ -159,7 +159,7 @@ If it worked it tells you that you neon compile has debugger support now.
 ![neon debugger](https://github.com/abalu/NeoSmartAddress/blob/master/img/neon_debugger.PNG)
 
 4) Restart Visual Studio and publish your project with debug configuration <br/>
-![vs_debug_config](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_debug_mode.PNG) 
+![vs_debug_config](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_debug_mode.PNG) <br/>
 Now that the neon compiler of the neo-debugger-tools is used, it will generate a map for the neo-debugger gui (neod) when you publish your project under debug settings.
 You can find the map in the *.debug.json file of the \bin\Debug\ build.   
 In the provided NeoSmartAddress Smart Contract you can find the map under the following path NeoSmartAddress\bin\Debug\NeoSmartAddress.debug
@@ -169,7 +169,10 @@ To start the Neo Debugger navigate to \neo-debugger-tools-master\NEO-Debugger\bi
 You should now get this view.
 ![vs_debug_config](https://github.com/abalu/NeoSmartAddress/blob/master/img/Neo_Debugger.PNG)
 
-6) Have fun exploring the UI
+6) Have fun exploring the UI <br/>
+Congratulations! At this point, you have set up everything that you will need to develop valid Smart Contracts. With the Neo-Debugger you are able to test and debug them right on your local machine, without the need of deploying to a Blockchain-Network beforehand. How cool is that? 
+In my opinion, you can not skip this step!
+The Neo-Debugger allows you to run and step into the execution of your code. It provides you insights into the storage of the Smart Contract and you can even view the assembler code ( Debug -> Source -> Asssembly) that is, in the end, the version of the code that the Chain will use.  
 
 Nikolaj-K explains this part of the installation part very accurate in this video:
 [![video](http://img.youtube.com/vi/KnPHIaEsgtA/0.jpg)](https://www.youtube.com/watch?v=KnPHIaEsgtA)
