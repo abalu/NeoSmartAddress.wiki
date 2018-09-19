@@ -136,10 +136,10 @@ The neo-debugger-tools brought to us by CityOfZion.
 
 The neo-debugger-tools contain a GUI debugger, that you can use to step into your Smart Contract and see what exactly is going on at a chosen time and scenario. 
 
-1) Download neo-debugger-tools from Github
+1) Download neo-debugger-tools from Github<br/>
 Download: [Neo-Debugger-Tools from GitHub](https://github.com/Relfos/neo-debugger-tools)
 
-2) Publish the project with Visual Studio
+2) Publish the project with Visual Studio<br/>
 Right-click on the project and hit publish. 
 At this step, I had some troubles because my Visual Studio refused to compile "unsafe" code. I got a bunch of messages that said: "Unsafe code may only appear if compiling with /unsafe". 
 What does /unsafe mean? 
@@ -152,19 +152,19 @@ Try to publish the project again.
 And then I got another error: One file was banned from access by my local security setup (it was \NEO-Debugger\Forms\MainForm.resx). To allow for Visual Studio to access the file, I had to navigate to the file within Windows Explorer, right-click the file and correct the local properties to allow the access of the file.
 After that, I was finally able to publish the project.
 
-3) Change PATH System variable of neon 
+3) Change PATH System variable of neon <br/>
 After you have successfully published the neo-debugger-tools you will have to change the System variable PATH of you existing neon to the one that lies within the neo-debugger-tools. It will look similar to this: C:\projects\neo-debugger-tools-master\NEO-Compiler\bin\Release\
 You can check if you did it right with writing "neon" to you CLI. 
 If it worked it tells you that you neon compile has debugger support now. 
 ![neon debugger](https://github.com/abalu/NeoSmartAddress/blob/master/img/neon_debugger.PNG)
 
-4) Restart Visual Studio and publish your project with debug configuration
+4) Restart Visual Studio and publish your project with debug configuration <br/>
 ![vs_debug_config](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_debug_mode.PNG) 
 Now that the neon compiler of the neo-debugger-tools is used, it will generate a map for the neo-debugger gui (neod) when you publish your project under debug settings.
 You can find the map in the *.debug.json file of the \bin\Debug\ build.   
 In the provided NeoSmartAddress Smart Contract you can find the map under the following path NeoSmartAddress\bin\Debug\NeoSmartAddress.debug
 
-5) Open neo-debugger and load the .avm
+5) Open neo-debugger and load the .avm <br/>
 To start the Neo Debugger navigate to \neo-debugger-tools-master\NEO-Debugger\bin\Release\ and double click the neod Application. Open you compiled Smart Contract .avm file (File -> Open..).
 You should now get this view.
 ![vs_debug_config](https://github.com/abalu/NeoSmartAddress/blob/master/img/Neo_Debugger.PNG)
