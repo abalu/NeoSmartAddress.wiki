@@ -371,6 +371,21 @@ Type: `wallet`
 
 ![loggedintowallet](https://github.com/abalu/NeoSmartAddress/blob/master/img/logged%20in%20to%20wallet.PNG)
 
+Note the balance! All NEO and a lot of NEOGas is your's.
+Ok, so let's spend some tokens!
+If you navigate to the neo-privatenet-docker-master folder you will find a "wallets" folder.
+Inside of that folder you will find 4 Wallets that have been already bootstrapped to the blockchain and you can use just right now. The passwords of the wallets are: "one", "two", "three", "four" - according to the named wallet.
+
+Let's send some tokens to wallet 1
+Type:  `send neo AKkkumHbBipZ46UMZJoFynJMXzSRnBvKcs 10000`<br/>
+Password is:
+`coz`
+Type: `send gas AKkkumHbBipZ46UMZJoFynJMXzSRnBvKcs 10000`<br/>
+Password is:
+`coz`
+
+Now let's open the NEO-GUI and let it synch to our running Blockchain.
+
 ### GETTING THINGS RUNNING
 Docker-compose up NEO 
 Linking everything together
