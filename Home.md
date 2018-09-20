@@ -247,7 +247,7 @@ You will find them in the NEO Root folder. As you will recognize that there are 
 
 To make it work with your docker-privatenet you will have to edit the two files like this:<br/>
 ### config.json
-`csharp{
+``csharp{
   "ApplicationConfiguration": {
     "Paths": {
       "Chain": "Chain",
@@ -271,7 +271,7 @@ To make it work with your docker-privatenet you will have to edit the two files 
     "SslCertPassword": "",
   }
 }
-`
+``
 
 No matter on which stage you are operating on the client must be fully synchronized with the blockchain before it can be used. The lower left corner shows the number of synchronized blocks as well as the total number of blocks (see picture below). These numbers are constantly updated since the Blockchain Data is downloaded and saved to the \Chain folder. 
 If you switch between stages, you have to remove or displace this Chain data, otherwise the NEO GUI will not work properly.
