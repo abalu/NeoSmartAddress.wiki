@@ -273,6 +273,35 @@ To make it work with your docker-privatenet you will have to edit the two files 
 }
 ```
 
+### protocol.json
+```csharp{
+  {
+    "ProtocolConfiguration": {
+        "Magic": 56753,
+        "AddressVersion": 23,
+        "SecondsPerBlock": 15, 
+        "StandbyValidators": [
+            "02b3622bf4017bdfe317c58aed5f4c753f206b7db896046fa7d774bbc4bf7f8dc2",
+            "02103a7f7dd016558597f7960d27c516a4394fd968b9e65155eb4b013e4040406e",
+            "03d90c07df63e690ce77912e10ab51acc944b66860237b608c4f8f8309e71ee699",
+            "02a7bc55fe8684e0119768d104ba30795bdcc86619e864add26156723ed185cd62"
+        ],
+        "SeedList": [
+            "127.0.0.1:20333",
+            "127.0.0.1:20334",
+            "127.0.0.1:20335",
+            "127.0.0.1:20336"
+        ],
+        "SystemFee": {
+            "EnrollmentTransaction": 1000,
+            "IssueTransaction": 500,
+            "PublishTransaction": 500,
+            "RegisterTransaction": 10000
+        }
+    }
+}
+```
+
 No matter on which stage you are operating on the client must be fully synchronized with the blockchain before it can be used. The lower left corner shows the number of synchronized blocks as well as the total number of blocks (see picture below). These numbers are constantly updated since the Blockchain Data is downloaded and saved to the \Chain folder. 
 If you switch between stages, you have to remove or displace this Chain data, otherwise the NEO GUI will not work properly.
 ![neo-gui](https://github.com/abalu/NeoSmartAddress/blob/master/img/neo-gui.PNG)
