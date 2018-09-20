@@ -325,6 +325,18 @@ Type
 Something like this should happen and take quite a while:
 ![docker_run](https://github.com/abalu/NeoSmartAddress/blob/master/img/docker_run.PNG)
 
+After the container is up and running, you can open Kitematic from the Docker Toolbox. It will give you a nice UI view of the docker-container and provide some nice features like open a bash inside the container by clicking, watch the containers log and so on. 
+But for this tutorial, we will stay at the Win CLI.
+
+To jump into the Container and open a bash type:<br/>
+`docker exec -it neo-privatenet /bin/bash`
+ 
+You should get this: 
+![bash](https://github.com/abalu/NeoSmartAddress/blob/master/img/neo_privnet_bash.PNG)
+
+Type the following to make sure old Chain Data is deleted. 
+`rm -rf Chains/privnet`
+
 
 ### GETTING THINGS RUNNING
 Docker-compose up NEO 
