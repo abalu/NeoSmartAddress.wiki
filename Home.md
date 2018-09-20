@@ -192,7 +192,8 @@ If your Smart Contract is ready and you plan to deploy it, then you should move 
 * You have full control over all nodes, wallets and assets of the private neo-chain. 
 How cool is that? 
 * 100M NEO and lots of GAS under your fingertips, running real consensus and producing block after block fully accessible on your machine.     
-* Thanks to docker - if something runs out of hand, you can easily set back everything the intial state ;D
+* Thanks to docker - if something runs out of hand, you can easily set back everything to the intial state ;D
+* Move the universe and influence this journey with your ideas. Master the challenge and become a pioneer of this great project.   
 
 ![privnet tools](https://github.com/abalu/NeoSmartAddress/blob/master/img/toolset_privnet.PNG)
 
