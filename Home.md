@@ -247,7 +247,7 @@ You will find them in the NEO Root folder. As you will recognize that there are 
 
 To make it work with your docker-privatenet you will have to edit the two files like this:<br/>
 ### config.json
-``csharp{
+```csharp{
   "ApplicationConfiguration": {
     "Paths": {
       "Chain": "Chain",
