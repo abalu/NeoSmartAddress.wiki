@@ -360,6 +360,16 @@ This means you are running a private neo blockchain on your device. I hope it fe
 Type: `help`
 ![neo_cli_help](https://github.com/abalu/NeoSmartAddress/blob/master/img/NEO_CLI_HELP.PNG)
 
+This list shows you all the commands which are now available to you.
+
+Ready for the next great thing? Let us get access to some assets.
+Type: <br/>
+`open wallet neo-privnet.wallet`<br/>
+Password is:
+`coz`
+
+
+
 ### GETTING THINGS RUNNING
 Docker-compose up NEO 
 Linking everything together
