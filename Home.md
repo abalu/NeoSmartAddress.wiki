@@ -352,6 +352,14 @@ I am always happy to see this small friend again "neo>"
 
 So here we have also the neo-cli running inside this container and we don't have to install it.
 
+Note this little friend down here - It shows you the progress of the privatenet. 
+This is also known as the block height of the blockchain. <br/>
+![running_blocks](https://github.com/abalu/NeoSmartAddress/blob/master/img/neopythn_connected.PNG)<br/>
+This means you are running a private neo blockchain on your device. I hope it feels great ;D
+
+Type: `help`
+![neo_cli_help](https://github.com/abalu/NeoSmartAddress/blob/master/img/NEO_CLI_HELP.PNG)
+
 ### GETTING THINGS RUNNING
 Docker-compose up NEO 
 Linking everything together
