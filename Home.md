@@ -398,7 +398,9 @@ Let's move on and deploy a Smart Contract on this stage.
 
 ### Deploying a Smart Contract to the CityOfZion neo-privatenet 
 
-Testinvoking a Smart Contract
+### Testinvoking a Smart Contract
+
+### Development basics & design aspects
 
 ### WRITING & DESIGNING 
 What is a Smart Contract?
