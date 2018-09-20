@@ -386,9 +386,11 @@ Password is:
 
 Now let's open the NEO-GUI and let it synch to our running Blockchain.
 As described before, just right after startup, your NEO-GUI should connect to the 4 Nodes and start synching.
-You are ready to go when all numbers in the lower left corner are equal.
-Select Wallet -
-
+You are ready to go when all the numbers in the lower left corner are equal.
+Click "Wallet" -> "Open Wallet Database", browse to the wallet1.json and type password "one".
+Now you should be able to see the balance and transaction that you just sent. 
+Since NEO needs just one confirmation - it is already there - what else ;D <br/>
+![wallet1](https://github.com/abalu/NeoSmartAddress/blob/master/img/wallet1.PNG)<br/>
 
 ### GETTING THINGS RUNNING
 Docker-compose up NEO 
