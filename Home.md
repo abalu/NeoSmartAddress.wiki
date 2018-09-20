@@ -313,6 +313,17 @@ Now let's bring up the docker container so that we can see this in live in actio
 
 ### Docker up the NEO privatenet
 
+Get a copy of this 
+neo-private-docker <br/>
+  Link: [Github: neo-privatenet-docker](https://github.com/CityOfZion/neo-privatenet-docker) <br/>
+  Link: [Docker: neo-privatenet-docker](https://hub.docker.com/r/cityofzion/neo-privatenet/)
+
+Clone or download it. Open your CLI and navigate into the root folder.
+Type 
+`docker run --rm -d --name neo-privatenet -p 20333-20336:20333-20336/tcp -p 30333-30336:30333-30336/tcp cityofzion/neo-privatenet`
+
+Something like this should happen and take quite a while:
+![docker_run](https://github.com/abalu/NeoSmartAddress/blob/master/img/docker_run.PNG)
 
 
 ### GETTING THINGS RUNNING
