@@ -367,8 +367,9 @@ Type: <br/>
 `open wallet neo-privnet.wallet`<br/>
 Password is:
 `coz`
+Type: `wallet`
 
-
+![loggedintowallet](https://github.com/abalu/NeoSmartAddress/blob/master/img/logged%20in%20to%20wallet.PNG)
 
 ### GETTING THINGS RUNNING
 Docker-compose up NEO 
