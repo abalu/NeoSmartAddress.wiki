@@ -392,24 +392,18 @@ Now you should be able to see the balance and transaction that you just sent.
 Since NEO needs just one confirmation - it is already there - what else ;D <br/>
 ![wallet1](https://github.com/abalu/NeoSmartAddress/blob/master/img/wallet1.PNG)<br/>
 
-### GETTING THINGS RUNNING
-Docker-compose up NEO 
-Linking everything together
-Generating a Wallet
+Congratulation - you have successfully set up the CityOfZion neo-privatenet!
+I am sure you will be able to find out yourself how to stop it.
+Let's move on and deploy a Smart Contract on this stage. 
 
-### WRITING & DESIGNING 
-What is a Smart Contract
-Designing a Smart Contract
-Writing a Smart Contract
+### Deploying a Smart Contract to the CityOfZion neo-privatenet 
 
-### RUNNING YOUR CODE
-
-Building your SmartContract
-
-
-Deploying a Smart Contract
 Testinvoking a Smart Contract
 
+### WRITING & DESIGNING 
+What is a Smart Contract?
+Designing a Smart Contract?
+Writing a Smart Contract?
 
 
 If you like to dive deeper, there are a lot of documentation that you can find on every step that I will mention.
