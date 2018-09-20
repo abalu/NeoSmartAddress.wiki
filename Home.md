@@ -239,8 +239,15 @@ Download the latest Version of the Neo-Gui from here: [Neo-Gui](https://github.c
 The client itself does not require an installation. After downloading and unzipping the files to a directory of your choice, double-click on neo-gui.exe that opens the client.
 
 I got this prompt when I opened the NEO GUI the first time.
-![neon debugger](https://github.com/abalu/NeoSmartAddress/blob/master/img/onchain.PNG)
+![neo gui promt](https://github.com/abalu/NeoSmartAddress/blob/master/img/onchain.PNG)<br/>
 Click "yes" to install the certificates.
+
+The client must be fully synchronized with the blockchain before it can be used. The lower left corner shows the number of synchronized blocks as well as the total number of blocks (see picture below). These numbers are constantly updated.
+![neo-gui](https://github.com/abalu/NeoSmartAddress/blob/master/img/neo-gui.PNG)
+
+
+
+
 
 ### GETTING THINGS RUNNING
 Docker-compose up NEO 
