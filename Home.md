@@ -385,6 +385,10 @@ Password is:
 `coz`
 
 Now let's open the NEO-GUI and let it synch to our running Blockchain.
+As described before, just right after startup, your NEO-GUI should connect to the 4 Nodes and start synching.
+You are ready to go when all numbers in the lower left corner are equal.
+Select Wallet -
+
 
 ### GETTING THINGS RUNNING
 Docker-compose up NEO 
