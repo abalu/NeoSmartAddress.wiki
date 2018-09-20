@@ -233,8 +233,14 @@ Within the Docker-Tool Box, you will find Kitematic. It is a Windows Desktop GUI
 <br/>
 Here you can find everything that you need to get started with the Docker-Toolbox: https://docs.docker.com/toolbox/toolbox_install_windows/
 
-Install NEO GUI
-Install NEO CLI
+### Install NEO GUI
+Download the latest Version of the Neo-Gui from here: [Neo-Gui](https://github.com/neo-project/neo-gui/releases)
+ 
+The client itself does not require an installation. After downloading and unzipping the files to a directory of your choice, double-click on neo-gui.exe that opens the client.
+
+I got this prompt when I opened the NEO GUI the first time.
+![neon debugger](https://github.com/abalu/NeoSmartAddress/blob/master/img/onchain.PNG)
+Click "yes" to install the certificates.
 
 ### GETTING THINGS RUNNING
 Docker-compose up NEO 
