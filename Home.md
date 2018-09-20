@@ -214,7 +214,7 @@ In this tutorial, the cityofzion/neo-privatenet stage consists of:
   Link: [Github: neo-gui](https://github.com/neo-project/neo-gui/releases)
 
 ### Let's start at the bottom - install Docker
-If you are new to Docker, I have bad news and good news for you!<br/>vvvv
+If you are new to Docker, I have bad news and good news for you!<br/>
 The bad news is: you are late ;D <br/>
 The good news though is: you are lucky ;D It hasn't ever been easier to run Docker, stable on Windows than nowadays. 
 
@@ -239,13 +239,43 @@ Download the latest Version of the Neo-Gui from here: [Neo-Gui](https://github.c
 The client itself does not require an installation. After downloading and unzipping the files to a directory of your choice, double-click on neo-gui.exe that opens the client.
 
 I got this prompt when I opened the NEO GUI the first time.
-![neo gui promt](https://github.com/abalu/NeoSmartAddress/blob/master/img/onchain.PNG)<br/>
+![neo gui prompt](https://github.com/abalu/NeoSmartAddress/blob/master/img/onchain.PNG)<br/>
 Click "yes" to install the certificates.
 
-The client must be fully synchronized with the blockchain before it can be used. The lower left corner shows the number of synchronized blocks as well as the total number of blocks (see picture below). These numbers are constantly updated.
+The NEO GUI comes preconfigured for the NEO mainnet. For switching that configuration to testnet or to the local privatenet you have to edit the content of two files:  config.json and a protocol.json
+You will find them in the NEO Root folder. As you will recognize that there are also config.mainnet.json, config.testnet.json, protocol.mainnet.json and protocol.testnet.json. These files serve as a backup for you if you mess up something with the configuration. The filename indicates which content you have to put into the two files (config.json and a protocol.json) depending on which net you want to connect to.  
+
+To make it work with your docker-privatenet you will have to edit the two files like this:<br/>
+config.json
+`{
+  "ApplicationConfiguration": {
+    "Paths": {
+      "Chain": "Chain",
+      "Notifications": "Notifications"
+    },
+    "P2P": {
+      "Port": 20333,
+      "WsPort": 10333
+    },
+    "RPC": {
+      "Port": 30333,
+      "SslCert": "",
+      "SslCertPassword": ""
+    },
+	"DataDirectoryPath": "ChainTestNet",
+    "CertCachePath": "Certs",
+    "NodePort": 20333,
+    "WsPort": 20334,
+    "UriPrefix": [ "https://localhost:20332" ],
+    "SslCert": "",
+    "SslCertPassword": "",
+  }
+}`
+
+No matter on which stage you are operating on the client must be fully synchronized with the blockchain before it can be used. The lower left corner shows the number of synchronized blocks as well as the total number of blocks (see picture below). These numbers are constantly updated since the Blockchain Data is downloaded and saved to the \Chain folder. 
+If you switch between stages, you have to remove or displace this Chain data, otherwise the NEO GUI will not work properly.
 ![neo-gui](https://github.com/abalu/NeoSmartAddress/blob/master/img/neo-gui.PNG)
-
-
+ 
 
 
 
