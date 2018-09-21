@@ -497,7 +497,9 @@ Finally we get this:<br/>
 ```
 <br/>
 Looks nice, but we have expected the public key. What is this? <br/>
-`#\xba\'\x03\xc52c\xe8\xd6\xe5"\xdc2 39\xdc\xd8\xee\xe9`<br/>
+
+``#\xba\'\x03\xc52c\xe8\xd6\xe5"\xdc2 39\xdc\xd8\xee\xe9``
+<br/>
 It is the Script hash of the wallet - this means just an other way of writing the public key. <br/>
 So let's see if this is the correct one. <br/>
 Type: `wallet` <br/>
