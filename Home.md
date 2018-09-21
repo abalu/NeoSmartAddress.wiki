@@ -154,9 +154,10 @@ Try to publish the project again.
 And then I got another error: One file was banned from access by my local security setup (it was \NEO-Debugger\Forms\MainForm.resx). To allow for Visual Studio to access the file, I had to navigate to the file within Windows Explorer, right-click the file and correct the local properties to allow the access of the file.
 After that, I was finally able to publish the project.
 
-3) Change `PATH` System variable of neon <br/>
-After you have successfully published the neo-debugger-tools you will have to change the System variable PATH of you existing neon to the one that lies within the neo-debugger-tools. It will look similar to this: `C:\projects\neo-debugger-tools-master\NEO-Compiler\bin\Release\`
-You can check if you did it right with writing `neon` to you CLI. 
+3) Change `PATH` System variable of `neon` <br/>
+After you have successfully published the neo-debugger-tools you will have to change the System variable `PATH` of you existing neon to the one that lies within the neo-debugger-tools. <br/>
+It will look similar to this: `C:\projects\neo-debugger-tools-master\NEO-Compiler\bin\Release\`<br/>
+You can check if you did it right with writing `neon` to you CLI. <br/>
 If it worked it tells you that you neon compile has debugger support now. 
 ![neon debugger](https://github.com/abalu/NeoSmartAddress/blob/master/img/neon_debugger.PNG)
 
