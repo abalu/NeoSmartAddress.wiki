@@ -439,8 +439,8 @@ Because: string = `07`, bool=`01`, int = `02`<br/>
 <br/>
 What type does your `Main` return? <br/> This is your Return Type. <br/> 
 For example `public static` **object** `Main ()` <br/> 
-This means the Return Type is 05<br/>
-Because: object = 05  <br/> 
+This means the Return Type is `05`<br/>
+Because: **object** = `05`  <br/> 
 
 ### Testinvoking a Smart Contract
 This tutorial is only sexy if you are finally able to invoke your deployed Smart-Contract.
