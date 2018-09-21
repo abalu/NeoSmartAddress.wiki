@@ -399,7 +399,7 @@ Let's move on and deploy a Smart Contract on this stage.
 * Open the NEO-GUI <br/>
 * Log-in to a Wallet that holds enough GAS, as described before<br/>
 * Click `Advanced` and select -> `Deploy Contract...` to display the `Deploy Contract` dialog box.<br/>
-* Click `Load` from the dialog box and select your compiled SmartContract `*.avm` file from your Visual Studio project. You should find it in the subfolder `\bin\Release\*avm.`<br/>
+* Click `Load` from the dialog box and select your compiled SmartContract `*.avm` file from your Visual Studio project. <br/>You should find it in the subfolder `\bin\Release\*avm.`<br/>
 ![deploywithneogui](https://github.com/abalu/NeoSmartAddress/blob/master/img/deploy.PNG)<br/>
 <br/>
 * Open the NEO-GUI 
