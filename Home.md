@@ -408,9 +408,15 @@ Let's move on and deploy a Smart Contract on this stage.
 * Check the Checkbox `Need Storage` if your Smart-Contract will Store Data (Yes, if your Code contains `Storage.Put` or `Storage.Get`)
 * Check the Checkbox `Need Dyncall` if your Smart-Contract needs dynamic invocation. 
 * Copy the Script Hash - You need it to invoke and find the Smart Contract on the Blockchain.
-* Hit `Deploy`
+* Hit `Deploy`<br/>
 
+![deploystep3](https://github.com/abalu/NeoSmartAddress/blob/master/img/deploy3.PNG) 
 
+* To complete the deployment, click `Test` and then `Invoke` on next dialog box.
+* Finally the NEO-GUI will give you the Transaction (TXID) of your deployment. 
+* As soon as the Transaction it is confirmed, your Smart-Contract is available for invokes on the Blockchain. You can see it also in the Transaction History of your wallet. 
+
+![deploystep4](https://github.com/abalu/NeoSmartAddress/blob/master/img/deploy_neo_gui.PNG)
 
 ### Parameters and Return Types
 
