@@ -416,7 +416,7 @@ Type: `config sc-events on`
 
 `neo> testinvoke 0xa25433f681e3a937d48affda5ed06a37449a8612 create ['myNeoSmartAddress', 'myPublicAdress']`
 Here is what you will get as output
-`[I 180921 19:15:43 EventHub:71] [test_mode][SmartContract.Storage.Get] [a25433f681e3a937d48affda5ed06a37449a8612] ["b'myPublicAdress' -> bytearray(b'')"]
+```[I 180921 19:15:43 EventHub:71] [test_mode][SmartContract.Storage.Get] [a25433f681e3a937d48affda5ed06a37449a8612] ["b'myPublicAdress' -> bytearray(b'')"]
 [I 180921 19:15:43 EventHub:71] [test_mode][SmartContract.Storage.Get] [a25433f681e3a937d48affda5ed06a37449a8612] ["b'myNeoSmartAddress' -> bytearray(b'')"]
 [I 180921 19:15:43 EventHub:71] [test_mode][SmartContract.Storage.Put] [a25433f681e3a937d48affda5ed06a37449a8612] ["b'myNeoSmartAddress' -> bytearray(b'myPublicAdress')"]
 [I 180921 19:15:43 EventHub:71] [test_mode][SmartContract.Storage.Put] [a25433f681e3a937d48affda5ed06a37449a8612] ["b'myPublicAdress' -> bytearray(b'myNeoSmartAddress')"]
@@ -433,14 +433,14 @@ Invoke TX fee: 0.0001
 
 Enter your password to continue and invoke on the network
 
-[password]> ***`
+[password]> ***```
 
 And then...
-`neo> [I 180921 19:16:27 EventHub:89] [SmartContract.Storage.Get][9518] [a25433f681e3a937d48affda5ed06a37449a8612] [tx 8d9d36a0c211a5842d42ecde5b414e02f0ba0617649f4cde374d8710c864abbd] ["b'myPublicAdress' -> bytearray(b'')"]
+```neo> [I 180921 19:16:27 EventHub:89] [SmartContract.Storage.Get][9518] [a25433f681e3a937d48affda5ed06a37449a8612] [tx 8d9d36a0c211a5842d42ecde5b414e02f0ba0617649f4cde374d8710c864abbd] ["b'myPublicAdress' -> bytearray(b'')"]
 [I 180921 19:16:27 EventHub:89] [SmartContract.Storage.Get][9518] [a25433f681e3a937d48affda5ed06a37449a8612] [tx 8d9d36a0c211a5842d42ecde5b414e02f0ba0617649f4cde374d8710c864abbd] ["b'myNeoSmartAddress' -> bytearray(b'')"]
 [I 180921 19:16:27 EventHub:89] [SmartContract.Storage.Put][9518] [a25433f681e3a937d48affda5ed06a37449a8612] [tx 8d9d36a0c211a5842d42ecde5b414e02f0ba0617649f4cde374d8710c864abbd] ["b'myNeoSmartAddress' -> bytearray(b'myPublicAdress')"]
 [I 180921 19:16:27 EventHub:89] [SmartContract.Storage.Put][9518] [a25433f681e3a937d48affda5ed06a37449a8612] [tx 8d9d36a0c211a5842d42ecde5b414e02f0ba0617649f4cde374d8710c864abbd] ["b'myPublicAdress' -> bytearray(b'myNeoSmartAddress')"]
-[I 180921 19:16:27 EventHub:89] [SmartContract.Execution.Success][9518] [a25433f681e3a937d48affda5ed06a37449a8612] [tx 8d9d36a0c211a5842d42ecde5b414e02f0ba0617649f4cde374d8710c864abbd] [1]`
+[I 180921 19:16:27 EventHub:89] [SmartContract.Execution.Success][9518] [a25433f681e3a937d48affda5ed06a37449a8612] [tx 8d9d36a0c211a5842d42ecde5b414e02f0ba0617649f4cde374d8710c864abbd] [1]```
 
 
 ### Development basics & design aspects
