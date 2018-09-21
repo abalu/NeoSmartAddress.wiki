@@ -405,6 +405,16 @@ Let's move on and deploy a Smart Contract on this stage.
 
 * Fill in the Information form. All fields are mandatory.<br/>
 * Now the Metadata fields: they are the most important part of this dialog box.<br/>
+* Check the Checkbox `Need Storage` if your Smart-Contract will Store Data (Yes, if your Code contains `Storage.Put` or `Storage.Get`)
+* Check the Checkbox `Need Dyncall` if your Smart-Contract needs dynamic invokation. 
+* Copy the Script Hash - You need it to invoke and find the Smart Contract on the Blockchain.
+* Hit `Deploy`
+
+
+
+
+### Parameters and Return Types
+
 The Parameter list defines what input types your Smart-Contract will accept. The Return Type tells what data type will the Smart-Contract-Invoker get back as a result of his call. The types are defined as 2 hexadecimal characters for each parameter. Later in this tutorial, I will provide the lookup list for the params and return types. <br/>
 To identify the Parameter list and the Return Type that you have to type in here, you have to take a look at the invocation start point of your Smart-Contract. This is usually the `Main` method. <br/>
 The types that are written inside the () of your `Main` define your Parameter List. For example: (string, bool, int) -> the mapping is string = 07, bool=01, int = 02 <br/>This means you need to fill in the Parameter List the following: 070102. <br/>
