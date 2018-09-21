@@ -376,7 +376,7 @@ Ok, so let's spend some tokens!
 If you navigate to the neo-privatenet-docker-master folder you will find a "wallets" folder.
 Inside of that folder you will find 4 Wallets that have been already bootstrapped to the blockchain and you can use just right now. The passwords of the wallets are: "one", "two", "three", "four" - according to the named wallet.
 
-Let's send some tokens to wallet 1
+Let's send some tokens to wallet 1<br/>
 Type:  `send neo AKkkumHbBipZ46UMZJoFynJMXzSRnBvKcs 10000`<br/>
 Password is:
 `coz`<br/>
