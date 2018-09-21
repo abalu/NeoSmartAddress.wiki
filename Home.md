@@ -347,7 +347,7 @@ Ok now, as we have been asked to call it - do it - type:<br/>
 
 Boom! NEO CLI!<br/>
 ![neo cli](https://github.com/abalu/NeoSmartAddress/blob/master/img/neo_cli.PNG)
-I am always happy to see this small friend again `neo>`
+I am always happy to see this small friend `neo>` again.
 
 So here we have also the neo-cli running inside this container and we don't have to install it.
 
