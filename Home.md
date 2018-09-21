@@ -312,7 +312,7 @@ It has many functionalities you should discover at this stage.
 My time will not allow writing about them in more details here.
 Now let's bring up the docker container so that we can see this in live in action. 
 
-### Docker up the NEO privatenet
+### Docker run the NEO privatenet
 
 Get a copy of this 
 neo-private-docker <br/>
