@@ -415,18 +415,21 @@ And here is how you do it..
 Type: `config sc-events on` <br/>
 And then let's invoke it.
 This doesn't look very complicated, but you have to be very accurate with the params that you pass in, otherwise you will get empty Results. I spent  a whole day figuring out what i was doing wrong 🥇 <br/>
-`testinvoke 0xa25433f681e3a937d48affda5ed06a37449a8612 create ['myNeoSmartAddress', 'myPublicAdress']` <br/>
+`testinvoke ScriptHashOfContract create ['myNeoSmartAddress', 'myPublicAdress']` <br/>
+So in our case this looks like this:
+`testinvoke 0x12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0 create ['mine', 'AK2nJJpJr6o664CWJKi1QRXjqeic2zRp8y']`
 Here is what you will get as output
-```[I 180921 19:15:43 EventHub:71] [test_mode][SmartContract.Storage.Get] [a25433f681e3a937d48affda5ed06a37449a8612] ["b'myPublicAdress' -> bytearray(b'')"]
-[I 180921 19:15:43 EventHub:71] [test_mode][SmartContract.Storage.Get] [a25433f681e3a937d48affda5ed06a37449a8612] ["b'myNeoSmartAddress' -> bytearray(b'')"]
-[I 180921 19:15:43 EventHub:71] [test_mode][SmartContract.Storage.Put] [a25433f681e3a937d48affda5ed06a37449a8612] ["b'myNeoSmartAddress' -> bytearray(b'myPublicAdress')"]
-[I 180921 19:15:43 EventHub:71] [test_mode][SmartContract.Storage.Put] [a25433f681e3a937d48affda5ed06a37449a8612] ["b'myPublicAdress' -> bytearray(b'myNeoSmartAddress')"]
-[I 180921 19:15:43 EventHub:71] [test_mode][SmartContract.Execution.Success] [a25433f681e3a937d48affda5ed06a37449a8612] [1]
-Used 2.36 Gas
+```
+[I 180921 20:00:49 EventHub:71] [test_mode][SmartContract.Storage.Get] [12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0] ['AK2nJJpJr6o664CWJKi1QRXjqeic2zRp8y -> 0']
+[I 180921 20:00:49 EventHub:71] [test_mode][SmartContract.Storage.Get] [12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0] ["b'mine' -> bytearray(b'')"]
+[I 180921 20:00:49 EventHub:71] [test_mode][SmartContract.Storage.Put] [12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0] ['b\'mine\' -> bytearray(b\'#\\xba\\\'\\x03\\xc52c\\xe8\\xd6\\xe5"\\xdc2 39\\xdc\\xd8\\xee\\xe9\')']
+[I 180921 20:00:49 EventHub:71] [test_mode][SmartContract.Storage.Put] [12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0] ['AK2nJJpJr6o664CWJKi1QRXjqeic2zRp8y -> 1701734765']
+[I 180921 20:00:49 EventHub:71] [test_mode][SmartContract.Execution.Success] [12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0] [1]
+Used 2.498 Gas
 
 -------------------------------------------------------------------------------------------------------------------------------------
 Test invoke successful
-Total operations: 223
+Total operations: 137
 Results ['1']
 Invoke TX GAS cost: 0.0
 Invoke TX fee: 0.0001
@@ -440,11 +443,17 @@ Enter your password to continue and invoke on the network
 And then...
 
 ```
-neo> [I 180921 19:16:27 EventHub:89] [SmartContract.Storage.Get][9518] [a25433f681e3a937d48affda5ed06a37449a8612] [tx 8d9d36a0c211a5842d42ecde5b414e02f0ba0617649f4cde374d8710c864abbd] ["b'myPublicAdress' -> bytearray(b'')"]
-[I 180921 19:16:27 EventHub:89] [SmartContract.Storage.Get][9518] [a25433f681e3a937d48affda5ed06a37449a8612] [tx 8d9d36a0c211a5842d42ecde5b414e02f0ba0617649f4cde374d8710c864abbd] ["b'myNeoSmartAddress' -> bytearray(b'')"]
-[I 180921 19:16:27 EventHub:89] [SmartContract.Storage.Put][9518] [a25433f681e3a937d48affda5ed06a37449a8612] [tx 8d9d36a0c211a5842d42ecde5b414e02f0ba0617649f4cde374d8710c864abbd] ["b'myNeoSmartAddress' -> bytearray(b'myPublicAdress')"]
-[I 180921 19:16:27 EventHub:89] [SmartContract.Storage.Put][9518] [a25433f681e3a937d48affda5ed06a37449a8612] [tx 8d9d36a0c211a5842d42ecde5b414e02f0ba0617649f4cde374d8710c864abbd] ["b'myPublicAdress' -> bytearray(b'myNeoSmartAddress')"]
-[I 180921 19:16:27 EventHub:89] [SmartContract.Execution.Success][9518] [a25433f681e3a937d48affda5ed06a37449a8612] [tx 8d9d36a0c211a5842d42ecde5b414e02f0ba0617649f4cde374d8710c864abbd] [1]
+[I 180921 20:01:15 Transaction:613] Verifying transaction: b'7794a73bc9d18942a662ee84da35f5459dad03df24ebcfd88c30f5c5ad2c799d'
+[I 180921 20:01:15 EventHub:89] [SmartContract.Verification.Success][9405] [e9c05a105da0874cfa2d36b58285adec68f764b5] [tx 7794a73bc9d18942a662ee84da35f5459dad03df24ebcfd88c30f5c5ad2c799d] [True]
+Relayed Tx: 7794a73bc9d18942a662ee84da35f5459dad03df24ebcfd88c30f5c5ad2c799d
+```
+Andi finally the..
+```
+[I 180921 20:01:41 EventHub:89] [SmartContract.Storage.Get][9406] [12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0] [tx 7794a73bc9d18942a662ee84da35f5459dad03df24ebcfd88c30f5c5ad2c799d] ['AK2nJJpJr6o664CWJKi1QRXjqeic2zRp8y -> 0']
+[I 180921 20:01:41 EventHub:89] [SmartContract.Storage.Get][9406] [12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0] [tx 7794a73bc9d18942a662ee84da35f5459dad03df24ebcfd88c30f5c5ad2c799d] ["b'mine' -> bytearray(b'')"]
+[I 180921 20:01:41 EventHub:89] [SmartContract.Storage.Put][9406] [12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0] [tx 7794a73bc9d18942a662ee84da35f5459dad03df24ebcfd88c30f5c5ad2c799d] ['b\'mine\' -> bytearray(b\'#\\xba\\\'\\x03\\xc52c\\xe8\\xd6\\xe5"\\xdc2 39\\xdc\\xd8\\xee\\xe9\')']
+[I 180921 20:01:41 EventHub:89] [SmartContract.Storage.Put][9406] [12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0] [tx 7794a73bc9d18942a662ee84da35f5459dad03df24ebcfd88c30f5c5ad2c799d] ['AK2nJJpJr6o664CWJKi1QRXjqeic2zRp8y -> 1701734765']
+[I 180921 20:01:41 EventHub:89] [SmartContract.Execution.Success][9406] [12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0] [tx 7794a73bc9d18942a662ee84da35f5459dad03df24ebcfd88c30f5c5ad2c799d] [1]
 ```
 
 
