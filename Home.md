@@ -412,7 +412,7 @@ Let's move on and deploy a Smart Contract on this stage.
 This tutorial is only sexy if you are finally able to invoke your deployed Smart-Contract.
 And here is how you do it..
 
-Type: `config sc-events on`
+Type: `config sc-events on` <br/>
 And then let's invoke it.
 This doesn't look very complicated, but you have to be very accurate with the params that you pass in, otherwise you will get empty Results. I spent  a whole day figuring out what i was doing wrong 🥇 <br/>
 `testinvoke 0xa25433f681e3a937d48affda5ed06a37449a8612 create ['myNeoSmartAddress', 'myPublicAdress']` <br/>
