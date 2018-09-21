@@ -395,7 +395,7 @@ Congratulation - you have successfully set up the CityOfZion neo-privatenet!
 I am sure you will be able to find out for yourself how to stop it (p.e. docker kill).
 Let's move on and deploy a Smart Contract on this stage. 
 
-### Deploying a Smart Contract to the CityOfZion neo-privatenet 
+### Deploying a Smart Contract to the CityOfZion neo-privatenet with NEO-GUI
 * Open the NEO-GUI <br/>
 * Log-in to a Wallet that holds enough GAS, as described before<br/>
 * Click `Advanced` and select -> `Deploy Contract...` to display the `Deploy Contract` dialog box.<br/>
