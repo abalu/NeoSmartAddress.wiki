@@ -339,7 +339,7 @@ Thank you metachris, you are a genius.
 
 You can simply try: `screen -ls` and see what you get.
 
-Type the following to make reset the Chain-Data: <br/>
+Type the following to reset the Chain-Data: <br/>
 `rm -rf root/.neopython/Chains/privnet*`
 
 Ok now, as we have been asked to call it - do it - type:<br/>
