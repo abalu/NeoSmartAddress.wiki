@@ -395,6 +395,12 @@ I am sure you will be able to find out yourself how to stop it.
 Let's move on and deploy a Smart Contract on this stage. 
 
 ### Deploying a Smart Contract to the CityOfZion neo-privatenet 
+Open the NEO-GUI <br/>
+Log-in to a Wallet that holds enough GAS, as described before<br/>
+Click "Advanced" and select -> "Deploy Contract..." to display the "Deploy Contract" dialog box.<br/>
+![deploywithneogui](https://github.com/abalu/NeoSmartAddress/blob/master/img/deploy.PNG)<br/>
+Click "Load" from the dialog box and select your compiled SmartContract *.avm file from your Visual Studio project. You should find it in the subfolder \bin\Release\*avm.
+![deploystep2](https://github.com/abalu/NeoSmartAddress/blob/master/img/deploy2.PNG)
 
 ### Testinvoking a Smart Contract
 
