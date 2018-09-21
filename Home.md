@@ -414,8 +414,8 @@ And here is how you do it..
 
 Type: `config sc-events on`
 And then let's invoke it.
-This doesn't look very complicated, but you have to be very accurate with the params that you pass in, otherwise you will get empty Results. I spent  a whole day figuring out what i was doing wrong 🥇 
-`neo> testinvoke 0xa25433f681e3a937d48affda5ed06a37449a8612 create ['myNeoSmartAddress', 'myPublicAdress']` <br/>
+This doesn't look very complicated, but you have to be very accurate with the params that you pass in, otherwise you will get empty Results. I spent  a whole day figuring out what i was doing wrong 🥇 <br/>
+`testinvoke 0xa25433f681e3a937d48affda5ed06a37449a8612 create ['myNeoSmartAddress', 'myPublicAdress']` <br/>
 Here is what you will get as output
 ```[I 180921 19:15:43 EventHub:71] [test_mode][SmartContract.Storage.Get] [a25433f681e3a937d48affda5ed06a37449a8612] ["b'myPublicAdress' -> bytearray(b'')"]
 [I 180921 19:15:43 EventHub:71] [test_mode][SmartContract.Storage.Get] [a25433f681e3a937d48affda5ed06a37449a8612] ["b'myNeoSmartAddress' -> bytearray(b'')"]
