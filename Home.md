@@ -418,6 +418,8 @@ Let's move on and deploy a Smart Contract on this stage.
 
 ![deploystep4](https://github.com/abalu/NeoSmartAddress/blob/master/img/deploy_neo_gui.PNG)
 
+Note! Once your Smart-Contract is deployed it can't be changed anymore.
+
 ### Parameters and Return Types
 
 The Parameter list defines what input types your Smart-Contract will accept. The Return Type tells what data type will the Smart-Contract-Invoker get back as a result of his call. The types are defined as 2 hexadecimal characters for each parameter. Here is a lookup list for the params and return types. <br/>
@@ -447,18 +449,23 @@ For example `public static` **object** `Main ()` <br/>
 This means the Return Type is `05`<br/>
 Because: **object** = `05`  <br/> 
 
-### Testinvoking a Smart Contract
-This tutorial is only sexy if you are finally able to invoke your deployed Smart-Contract.
-And here is how you do it..
+### Testinvoking a Smart Contract from the NEO-CLI
+This tutorial is only sexy if you are finally able to invoke your deployed Smart-Contract.<br/>
+And here is how you do it..<br/>
 
+Turn on the SmartContractEvent logging. It will allow you to see exactly what is happening when you testinvoke the Smart-Contract.<br/>
 Type: `config sc-events on` <br/>
-And then let's invoke it.<br/>
-This doesn't look very complicated, but you have to be very accurate with the params that you pass in, otherwise you will get empty Results. I spent  a whole day figuring out what i was doing wrong 🥇 <br/>
 
+And now let's invoke the Smart-Contract.<br/>
+This doesn't look very complicated, but you have to be very accurate with the params that you pass in, otherwise you will get empty Results. Believe me, I spent a whole day figuring out what I was doing wrong 🥇 <br/>
+The command patterns is: `testinvoke {contract_hash} param1 param2..` <br/>
+So in the case of the SmartAddress Smart-Contract this means:<br/>
 `testinvoke ScriptHashOfContract create ['myNeoSmartAddress', 'myPublicAdress']` <br/>
 
-So in our case this looks like this:<br/>
+When i put everything together it looks like this:<br/>
 `testinvoke 0x12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0 create ['mine', 'AK2nJJpJr6o664CWJKi1QRXjqeic2zRp8y']`<br/>
+
+In the first place, the invoke is only done locally. It will not be run on the network until you input your password. If you do not want to invoke on the network, you can simply input an incorrect password and it will cancel. 
 
 Here is what you will get as output<br/>
 ```
@@ -481,15 +488,21 @@ Enter your password to continue and invoke on the network
 
 [password]> ***
 ```
+<br/>
+We can see that the Test-Invocation was successful, that the parameters have been parsed correctly and the Result-Set is 1, that means that the Contract will return `true` when we invoke it. <br/>
+When test invoking with `sc-events on` we see the SmartContract.Execution.Success event, and also that the event was done in `test_mode`.
 
-And then...
+So since we really want to execute this on the Chain and Store our alias in the Smart-Contract, we type the PW: `coz`. <br/>
+And then we get this..
 
 ```
 [I 180921 20:01:15 Transaction:613] Verifying transaction: b'7794a73bc9d18942a662ee84da35f5459dad03df24ebcfd88c30f5c5ad2c799d'
 [I 180921 20:01:15 EventHub:89] [SmartContract.Verification.Success][9405] [e9c05a105da0874cfa2d36b58285adec68f764b5] [tx 7794a73bc9d18942a662ee84da35f5459dad03df24ebcfd88c30f5c5ad2c799d] [True]
 Relayed Tx: 7794a73bc9d18942a662ee84da35f5459dad03df24ebcfd88c30f5c5ad2c799d
 ```
-Andi finally the..
+What we see here is the SmartContract.Verification.Success event. This tells us that the TX was signed correctly and will pass Verification.  At the bottom we get the InvocationTransaction as "Relayed Tx", which we can use to look up the Invocation, telling us that our request has been sent to the Blockchain for confirmation during consensus.
+<br/>
+With `sc-events on` we can just wait for the first confirmation because itt will produce one more output:<br/>
 ```
 [I 180921 20:01:41 EventHub:89] [SmartContract.Storage.Get][9406] [12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0] [tx 7794a73bc9d18942a662ee84da35f5459dad03df24ebcfd88c30f5c5ad2c799d] ['AK2nJJpJr6o664CWJKi1QRXjqeic2zRp8y -> 0']
 [I 180921 20:01:41 EventHub:89] [SmartContract.Storage.Get][9406] [12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0] [tx 7794a73bc9d18942a662ee84da35f5459dad03df24ebcfd88c30f5c5ad2c799d] ["b'mine' -> bytearray(b'')"]
@@ -497,8 +510,10 @@ Andi finally the..
 [I 180921 20:01:41 EventHub:89] [SmartContract.Storage.Put][9406] [12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0] [tx 7794a73bc9d18942a662ee84da35f5459dad03df24ebcfd88c30f5c5ad2c799d] ['AK2nJJpJr6o664CWJKi1QRXjqeic2zRp8y -> 1701734765']
 [I 180921 20:01:41 EventHub:89] [SmartContract.Execution.Success][9406] [12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0] [tx 7794a73bc9d18942a662ee84da35f5459dad03df24ebcfd88c30f5c5ad2c799d] [1]
 ```
-
-Great! So let's do another invocation and try to get the public address of the prior stored SmartAddress with the `read` operation. <br/>
+After the TX has been processed by the network, we get details of what has been done and the SmartContract.Execution.Success in real-mode ;D<br/>
+The last signs `[1]` indicate that the return of the Smart-Contract is `true`.
+<br/>
+Great!Looks like we have just stored our first NEOSmartAddress. So let's do another invocation and try to get the public address with the `read` operation. <br/>
 `testinvoke 0x12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0 read ['mine']`<br/>
 Here is what we get: <br/>
 ```
@@ -527,7 +542,7 @@ We see that the request is valid and enter the password. <br/>
 Relayed Tx: 2a4e01f7676e507529700328d39106e3ebc0da8eb1db6692451b20a482e801d5
 ```
 <br/>
-And again we have to wait for the process.<br/>
+We get the Verification.Success and wait for the confirmation.<br/>
 Finally we get this:<br/>
 
 ```
@@ -539,17 +554,18 @@ Looks nice, but we have expected the public key. What is this? <br/>
 
 ``#\xba\'\x03\xc52c\xe8\xd6\xe5"\xdc2 39\xdc\xd8\xee\xe9``
 <br/>
-It is the Script hash of the wallet - this means just an other way of writing the public key. <br/>
-So let's see if this is the correct one. <br/>
+It is the Script hash of the address - this means just an other way of writing it <br/>
+So let's check if this is the correct one. <br/>
 Type: `wallet` <br/>
-The first line of the result is where you can find the Script Hash.<br/>
-It should look like this: <br/>
+The first line of the result is where you can find the Script Hash of the wallet.<br/>
+And it looks like this: <br/>
 `[I 180921 20:11:55 UserWallet:538] Script hash b'#\xba\'\x03\xc52c\xe8\xd6\xe5"\xdc2 39\xdc\xd8\xee\xe9' <class 'bytes'>`
 <br/> 
 Nice! <br/>
-We have successfully invoked our own deployed contract on our neo privatenet. <br/>
-I hope you feel as happy as I do at this point.<br/>
+We have successfully invoked our own deployed contract on our neo privatenet from CLI. <br/>
+I hope you feel as happy as I do, when i get at this point.<br/>
 
+### Testinvoking a Smart Contract from the NEO-GUI
 
 
 ### Development basics & design aspects
