@@ -365,8 +365,8 @@ This list shows you all the commands which are now available to you.
 Ready for the next great thing? Let us get access to some assets.
 Type: <br/>
 `open wallet neo-privnet.wallet`<br/>
-Password is:
-`coz`
+Password is:<br/>
+`coz`<br/>
 Type: `wallet`
 
 ![loggedintowallet](https://github.com/abalu/NeoSmartAddress/blob/master/img/logged%20in%20to%20wallet.PNG)
@@ -378,10 +378,10 @@ Inside of that folder you will find 4 Wallets that have been already bootstrappe
 
 Let's send some tokens to wallet 1
 Type:  `send neo AKkkumHbBipZ46UMZJoFynJMXzSRnBvKcs 10000`<br/>
-Password is:
-`coz`
+Password is:<br/>
+`coz`<br/>
 Type: `send gas AKkkumHbBipZ46UMZJoFynJMXzSRnBvKcs 10000`<br/>
-Password is:
+Password is:<br/>
 `coz`
 
 Now let's open the NEO-GUI and let it synch to our running Blockchain.
