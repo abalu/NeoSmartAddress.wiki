@@ -401,7 +401,7 @@ Let's move on and deploy a Smart Contract on this stage.
 * Click `Advanced` and select -> `Deploy Contract...` to display the `Deploy Contract` dialog box.<br/>
 * Click `Load` from the dialog box and select your compiled SmartContract `*.avm` file from your Visual Studio project. <br/>You should find it in the subfolder `\bin\Release\*avm.`<br/>
 <br/>
-![deploywithneogui](https://github.com/abalu/NeoSmartAddress/blob/master/img/deploy.PNG)<br/>
+![deploywithneogui](https://github.com/abalu/NeoSmartAddress/blob/master/img/deploy.PNG)
 <br/>
 * Fill in the Information form. All fields are mandatory.<br/>
 * Now the Metadata fields: they are the most important part of this dialog box.<br/>
