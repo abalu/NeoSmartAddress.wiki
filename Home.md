@@ -400,10 +400,12 @@ Let's move on and deploy a Smart Contract on this stage.
 * Log-in to a Wallet that holds enough GAS, as described before<br/>
 * Click `Advanced` and select -> `Deploy Contract...` to display the `Deploy Contract` dialog box.<br/>
 * Click `Load` from the dialog box and select your compiled SmartContract `*.avm` file from your Visual Studio project. <br/>You should find it in the subfolder `\bin\Release\*avm.`<br/>
+<br/>
 ![deploywithneogui](https://github.com/abalu/NeoSmartAddress/blob/master/img/deploy.PNG)<br/>
 <br/>
-* Open the NEO-GUI 
-
+* Fill in the Information form. All fields are mandatory.<br/>
+* Now the Metadata fields: they are the most important part of this dialog box.<br/>
+The Parameter list defines what input types your Smart-Contract will accept. The Return Type tells what data type will the Smart-Contract-Invoker get back as a result of his call. The types are defined as 2 hexadecimal characters for each parameter. Later in this tutorial, I will provide the lookup list for the params and return types. To identify the Parameter list and the Return Type that you have to type in here, you have to take a look at the invocation start point of your Smart-Contract. This is usually the `Main` method.                       
 
 ![deploystep2](https://github.com/abalu/NeoSmartAddress/blob/master/img/deploy22.PNG)
 
