@@ -91,23 +91,23 @@ Installation method:
 2) Open the Visual Studio Project file 
 ![Smart Contract Plugin](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_neo_compiler.PNG)
  
-3) Right-click on the "neon" project in Visual Studio and click "publish"
+3) Right-click on the `neon` project in Visual Studio and click `publish`
 ![Publish Neon](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_publish.PNG)
 
 The publishing process should look like this
 ![Publish Neon](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_publish%20(2).PNG)
 
-If this succeeded you should find the neon App in the subfolder of the project like this (probably you will have a "Release" folder instead of the here shown "Debug" folder - later more about that).
+If this succeeded you should find the neon App in the subfolder of the project like this (probably you will have a `Release` folder instead of the here shown `Debug` folder - later more about that).
 ![Neon](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_publish_neon_exe.PNG)
 
-4) Add a System PATH variable that points to this neon App
-If you open the Command Line Interface and type "neon" you will discover that neon is still unknown to your machine. To register it you will have to add an entry at the bottom of the PATH System variable
+4) Add a System `PATH` variable that points to this neon App
+If you open the Command Line Interface and type "neon" you will discover that neon is still unknown to your machine. To register it you will have to add an entry at the bottom of the `PATH` System variable
 
 ![neon unknown](https://github.com/abalu/NeoSmartAddress/blob/master/img/neon_variable_not_set.PNG)
 
-The Path to your neon App should look pretty much like this: C:\projects\neo-compiler-master\neo-compiler-master\neon\bin\Release\netcoreapp2.0\publish\
+The Path to your neon App should look pretty much like this: `C:\projects\neo-compiler-master\neo-compiler-master\neon\bin\Release\netcoreapp2.0\publish\`
 
-If you have done this properly you will get this output when you type "neon" again at the CLI: 
+If you have done this properly you will get this output when you type `neon` again at the CLI: 
 ![neon known](https://github.com/abalu/NeoSmartAddress/blob/master/img/neon_variable_set.PNG)
 
 If you have problems with this step I would advise you to watch this Video, I which 
@@ -131,7 +131,7 @@ Now you can find a .avm file in your repository. This is the compiled Smart Cont
 At this point, you have a running configuration - that feels great for sure. 
 You have almost finished the setup of the local stage. 
 There is just one more thing I would recommend to install for really confident development on your local machine.
-The neo-debugger-tools brought to us by CityOfZion. 
+The neo-debugger-tools brought to us by `CityOfZion`. 
 
 ### Installing the neo-debugger-tools
 ![coz](https://miro.medium.com/fit/c/240/240/1*QTU0dFkZDptKwGtVBykDlQ.jpeg)
@@ -143,38 +143,38 @@ Download: [Neo-Debugger-Tools from GitHub](https://github.com/Relfos/neo-debugge
 
 2) Publish the project with Visual Studio<br/>
 Right-click on the project and hit publish. 
-At this step, I had some troubles because my Visual Studio refused to compile "unsafe" code. I got a bunch of messages that said: "Unsafe code may only appear if compiling with /unsafe". 
+At this step, I had some troubles because my Visual Studio refused to compile `unsafe` code. I got a bunch of messages that said: "Unsafe code may only appear if compiling with `/unsafe`". 
 What does /unsafe mean? 
-The C# programming language doesn't allow you to work with pointers by default, without using the "unsafe" keyword to define an unsafe context. Unsafe code is handled outside of the Common Language Runtime. For invokes of native functions using pointers out of the context of the Common Language Runtime, you will need to use the "unsafe" keyword.    
-So how can we run "unsafe" code in Visual Studio?
+The C# programming language doesn't allow you to work with pointers by default, without using the `unsafe` keyword to define an unsafe context. Unsafe code is handled outside of the Common Language Runtime. For invokes of native functions using pointers out of the context of the Common Language Runtime, you will need to use the "unsafe" keyword.    
+So how can we run `unsafe` code in Visual Studio?
 Open the project's properties and select the Build property page. 
-Check the "Allow unsafe code" checkbox.
+Check the `Allow unsafe code` checkbox.
 Try to publish the project again. 
 ![unsafe_code](https://github.com/abalu/NeoSmartAddress/blob/master/img/unsafe_code.png)
 And then I got another error: One file was banned from access by my local security setup (it was \NEO-Debugger\Forms\MainForm.resx). To allow for Visual Studio to access the file, I had to navigate to the file within Windows Explorer, right-click the file and correct the local properties to allow the access of the file.
 After that, I was finally able to publish the project.
 
-3) Change PATH System variable of neon <br/>
-After you have successfully published the neo-debugger-tools you will have to change the System variable PATH of you existing neon to the one that lies within the neo-debugger-tools. It will look similar to this: C:\projects\neo-debugger-tools-master\NEO-Compiler\bin\Release\
-You can check if you did it right with writing "neon" to you CLI. 
+3) Change `PATH` System variable of neon <br/>
+After you have successfully published the neo-debugger-tools you will have to change the System variable PATH of you existing neon to the one that lies within the neo-debugger-tools. It will look similar to this: `C:\projects\neo-debugger-tools-master\NEO-Compiler\bin\Release\`
+You can check if you did it right with writing `neon` to you CLI. 
 If it worked it tells you that you neon compile has debugger support now. 
 ![neon debugger](https://github.com/abalu/NeoSmartAddress/blob/master/img/neon_debugger.PNG)
 
 4) Restart Visual Studio and publish your project with debug configuration <br/>
 ![vs_debug_config](https://github.com/abalu/NeoSmartAddress/blob/master/img/vs_debug_mode.PNG) <br/>
 Now that the neon compiler of the neo-debugger-tools is used, it will generate a map for the neo-debugger gui (neod) when you publish your project under debug settings.
-You can find the map in the *.debug.json file of the \bin\Debug\ build.   
-In the provided NeoSmartAddress Smart Contract you can find the map under the following path NeoSmartAddress\bin\Debug\NeoSmartAddress.debug
+You can find the map in the `*.debug.json` file of the `\bin\Debug\` build.   
+In the provided NeoSmartAddress Smart Contract you can find the map under the following path `NeoSmartAddress\bin\Debug\NeoSmartAddress.debug`
 
 5) Open neo-debugger and load the .avm <br/>
-To start the Neo Debugger navigate to \neo-debugger-tools-master\NEO-Debugger\bin\Release\ and double click the neod Application. Open you compiled Smart Contract .avm file (File -> Open..).
+To start the Neo Debugger navigate to `\neo-debugger-tools-master\NEO-Debugger\bin\Release\` and double click the neod Application. Open you compiled Smart Contract .avm file (File -> Open..).
 You should now get this view.
 ![vs_debug_config](https://github.com/abalu/NeoSmartAddress/blob/master/img/Neo_Debugger.PNG)
 
 6) Have fun exploring the UI <br/>
 Congratulations! At this point, you have set up everything that you will need to develop valid Smart Contracts. With the Neo-Debugger you are able to test and debug them right on your local machine, without the need of deploying to a Blockchain-Network beforehand. How cool is that? 
 In my opinion, you can not skip this step!
-The Neo-Debugger allows you to run and step into the execution of your code. It provides you insights into the storage of the Smart Contract and you can even view the assembler code ( Debug -> Source -> Assembly) that is, in the end, the version of the code that the Chain will execute. It gives you options to handle CheckWitness and Triggers (more about that in the following chapters). Take your time and dive deeper into this great and essential tool. 
+The Neo-Debugger allows you to run and step into the execution of your code. It provides you insights into the storage of the Smart Contract and you can even view the assembler code (`Debug -> Source -> Assembly`) that is, in the end, the version of the code that the Chain will execute. It gives you options to handle CheckWitness and Triggers (more about that in the following chapters). Take your time and dive deeper into this great and essential tool. 
 
 If you could not follow my description I recommend you to watch this video in which Nikolaj-K explains this part of the installation very accurate: 
 [![video](http://img.youtube.com/vi/KnPHIaEsgtA/0.jpg)](https://www.youtube.com/watch?v=KnPHIaEsgtA)
@@ -242,8 +242,8 @@ I got this prompt when I opened the NEO GUI the first time.
 ![neo gui prompt](https://github.com/abalu/NeoSmartAddress/blob/master/img/onchain.PNG)<br/>
 Click "yes" to install the certificates.
 
-The NEO GUI comes preconfigured for the NEO mainnet. For switching that configuration to testnet or to the local privatenet you have to edit the content of two files:  config.json and a protocol.json
-You will find them in the NEO Root folder. As you will recognize that there are also config.mainnet.json, config.testnet.json, protocol.mainnet.json and protocol.testnet.json. These files serve as a backup for you if you mess up something with the configuration. The filename indicates which content you have to put into the two files (config.json and a protocol.json) depending on which net you want to connect to.  
+The NEO GUI comes preconfigured for the NEO mainnet. For switching that configuration to testnet or to the local privatenet you have to edit the content of two files:  `config.json` and a `protocol.json`
+You will find them in the NEO Root folder. As you will recognize that there are also `config.mainnet.json`, `config.testnet.json`, `protocol.mainnet.json` and `protocol.testnet.json`. These files serve as a backup for you if you mess up something with the configuration. The filename indicates which content you have to put into the two files (`config.json` and a `protocol.json`) depending on which net you want to connect to.  
 
 To make it work with your docker-privatenet you will have to edit the two files like this:<br/>
 ### config.json
@@ -302,8 +302,8 @@ To make it work with your docker-privatenet you will have to edit the two files 
 }
 ```
 
-No matter on which stage you are operating on the client must be fully synchronized with the blockchain before it can be used. The lower left corner shows the number of synchronized blocks as well as the total number of blocks (see picture below). These numbers are constantly updated since the Blockchain Data is downloaded and saved to the \Chain folder. 
-If you switch between stages, you have to remove or displace this Chain data, otherwise the NEO GUI will not work properly. Also, delete the old peers.dat from the root folder.
+No matter on which stage you are operating on the client must be fully synchronized with the blockchain before it can be used. The lower left corner shows the number of synchronized blocks as well as the total number of blocks (see picture below). These numbers are constantly updated since the Blockchain Data is downloaded and saved to the `\Chain` folder. 
+If you switch between stages, you have to remove or displace this Chain data, otherwise the NEO GUI will not work properly. Also, delete the old `peers.dat` from the root folder.
 ![neo-gui](https://github.com/abalu/NeoSmartAddress/blob/master/img/neo-gui.PNG)
  
 Congratulations! Your NEO-GUI is ready to run on the COZ privatenet. 
@@ -371,8 +371,8 @@ Type: `wallet`
 
 Note the balance! All NEO and a lot of NEOGas is your's.
 Ok, so let's spend some tokens!
-If you navigate to the neo-privatenet-docker-master folder you will find a "wallets" folder.
-Inside of that folder you will find 4 Wallets that have been already bootstrapped to the blockchain and you can use just right now. The passwords of the wallets are: "one", "two", "three", "four" - according to the named wallet.
+If you navigate to the `neo-privatenet-docker-master` folder you will find a `wallets` folder.
+Inside of that folder you will find 4 Wallets that have been already bootstrapped to the blockchain and you can use just right now. The passwords of the wallets are: `one`, `two`, `three`, `four` - according to the named wallet.
 
 Let's send some tokens to wallet 1<br/>
 Type:  `send neo AKkkumHbBipZ46UMZJoFynJMXzSRnBvKcs 10000`<br/>
@@ -385,7 +385,7 @@ Password is:
 Now let's open the NEO-GUI and let it synch to our running Blockchain.
 As described before, just right after startup, your NEO-GUI should connect to the 4 Nodes and start synching.
 You are ready to go when all the numbers in the lower left corner are equal.
-Click "Wallet" -> "Open Wallet Database", browse to the wallet1.json and type password "one".
+Click `Wallet` -> `Open Wallet Database`, browse to the `wallet1.json` and type password `one`.
 Now you should be able to see the balance and transaction that you just sent. 
 Since NEO needs just one confirmation - it is already there - what else ;D <br/>
 ![wallet1](https://github.com/abalu/NeoSmartAddress/blob/master/img/wallet1.PNG)<br/>
@@ -397,8 +397,8 @@ Let's move on and deploy a Smart Contract on this stage.
 ### Deploying a Smart Contract to the CityOfZion neo-privatenet 
 * Open the NEO-GUI <br/>
 * Log-in to a Wallet that holds enough GAS, as described before<br/>
-* Click `Advanced` and select -> "`Deploy Contract...`" to display the "Deploy Contract" dialog box.<br/>
-* Click "Load" from the dialog box and select your compiled SmartContract *.avm file from your Visual Studio project. You should find it in the subfolder \bin\Release\*avm.<br/>
+* Click `Advanced` and select -> `Deploy Contract...` to display the `Deploy Contract` dialog box.<br/>
+* Click `Load` from the dialog box and select your compiled SmartContract `*.avm` file from your Visual Studio project. You should find it in the subfolder `\bin\Release\*avm.`<br/>
 ![deploywithneogui](https://github.com/abalu/NeoSmartAddress/blob/master/img/deploy.PNG)<br/>
 <br/>
 * Open the NEO-GUI 
