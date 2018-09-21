@@ -507,8 +507,9 @@ The first line of the result is where you can find the Script Hash.<br/>
 It should look like this: <br/>
 `[I 180921 20:11:55 UserWallet:538] Script hash b'#\xba\'\x03\xc52c\xe8\xd6\xe5"\xdc2 39\xdc\xd8\xee\xe9' <class 'bytes'>`
 <br/> 
-Nice! We have successfully invoked our own deployed contract on our neo privatenet. 
-I hope you feel as happy as I do at this point.
+Nice! <br/>
+We have successfully invoked our own deployed contract on our neo privatenet. <br/>
+I hope you feel as happy as I do at this point.<br/>
 
 
 
