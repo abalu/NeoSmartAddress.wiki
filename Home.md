@@ -175,14 +175,14 @@ You should now get this view.
 6) Have fun exploring the UI <br/>
 Congratulations! At this point, you have set up everything that you will need to develop valid Smart Contracts. With the Neo-Debugger you are able to test and debug them right on your local machine, without the need of deploying to a Blockchain-Network beforehand. How cool is that? 
 In my opinion, you can not skip this step!
-The Neo-Debugger allows you to run and step into the execution of your code. It provides you insights into the storage of the Smart Contract and you can even view the assembler code (`Debug -> Source -> Assembly`) that is, in the end, the version of the code that the Chain will execute. It gives you options to handle CheckWitness and Triggers (more about that in the following chapters). Take your time and dive deeper into this great and essential tool. 
+The Neo-Debugger allows you to run and step into the execution of your code. It provides you insights into the storage of the Smart Contract and you can even view the assembler code (`Debug -> Source -> Assembly`) that is, in the end, the version of the code that the Chain will execute. It gives you options to handle `CheckWitness` and `Triggers` (more about that in the following chapters). Take your time and dive deeper into this great and essential tool. 
 
 If you could not follow my description I recommend you to watch this video in which Nikolaj-K explains this part of the installation very accurate: 
 [![video](http://img.youtube.com/vi/KnPHIaEsgtA/0.jpg)](https://www.youtube.com/watch?v=KnPHIaEsgtA)
 
 ### Pro-hint: Quick Cycle Edit-Compile-Debugging of C#.NEO Smart Contracts
 There is one more hack that you can set up to save time when writing Smart Contracts with Visual Studio.
-Basically, you can set up your VS project to open the compiled .avm file within the neo-debugger when you run it. 
+Basically, you can set up your VS project to open the compiled `.avm` file within the neo-debugger when you run it. 
 
 How to accomplish this is very good explained in this video of Michael Herman:
 [![video](http://img.youtube.com/vi/cXBzuuve36Q/0.jpg)](https://www.youtube.com/watch?v=cXBzuuve36Q)
@@ -347,7 +347,7 @@ Ok now, as we have been asked to call it - do it - type:<br/>
 
 Boom! NEO CLI!<br/>
 ![neo cli](https://github.com/abalu/NeoSmartAddress/blob/master/img/neo_cli.PNG)
-I am always happy to see this small friend again "neo>"
+I am always happy to see this small friend again `neo>`
 
 So here we have also the neo-cli running inside this container and we don't have to install it.
 
