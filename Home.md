@@ -415,9 +415,12 @@ And here is how you do it..
 Type: `config sc-events on` <br/>
 And then let's invoke it.<br/>
 This doesn't look very complicated, but you have to be very accurate with the params that you pass in, otherwise you will get empty Results. I spent  a whole day figuring out what i was doing wrong 🥇 <br/>
+
 `testinvoke ScriptHashOfContract create ['myNeoSmartAddress', 'myPublicAdress']` <br/>
+
 So in our case this looks like this:<br/>
 `testinvoke 0x12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0 create ['mine', 'AK2nJJpJr6o664CWJKi1QRXjqeic2zRp8y']`<br/>
+
 Here is what you will get as output<br/>
 ```
 [I 180921 20:00:49 EventHub:71] [test_mode][SmartContract.Storage.Get] [12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0] ['AK2nJJpJr6o664CWJKi1QRXjqeic2zRp8y -> 0']
