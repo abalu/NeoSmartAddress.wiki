@@ -405,7 +405,7 @@ Let's move on and deploy a Smart Contract on this stage.
 * Open the NEO-GUI 
 
 
-![deploystep2](https://github.com/abalu/NeoSmartAddress/blob/master/img/deploy2.PNG)
+![deploystep2](https://github.com/abalu/NeoSmartAddress/blob/master/img/deploy22.PNG)
 
 
 ### Testinvoking a Smart Contract
