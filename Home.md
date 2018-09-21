@@ -415,11 +415,32 @@ Let's move on and deploy a Smart Contract on this stage.
 
 ### Parameters and Return Types
 
-The Parameter list defines what input types your Smart-Contract will accept. The Return Type tells what data type will the Smart-Contract-Invoker get back as a result of his call. The types are defined as 2 hexadecimal characters for each parameter. Later in this tutorial, I will provide the lookup list for the params and return types. <br/>
-To identify the Parameter list and the Return Type that you have to type in here, you have to take a look at the invocation start point of your Smart-Contract. This is usually the `Main` method. <br/>
-The types that are written inside the () of your `Main` define your Parameter List. For example: (string, bool, int) -> the mapping is string = 07, bool=01, int = 02 <br/>This means you need to fill in the Parameter List the following: 070102. <br/>
-What type does your `Main` return? <br/> This is your Return Type. <br/> For example `public static **object** Main ()` -> the mapping for object=05 <br/> This means the Return Type is 05.  
+The Parameter list defines what input types your Smart-Contract will accept. The Return Type tells what data type will the Smart-Contract-Invoker get back as a result of his call. The types are defined as 2 hexadecimal characters for each parameter. Here is a lookup list for the params and return types. <br/>
 
+| Value | Parameter / Return Type       |
+|-------|-------------------------------|
+| 00    | Signature                     |
+| 01    | Boolean                       |
+| 02    | Integer                       |
+| 03    | Hash 160 (160-bit hash value) |
+| 04    | Hash 256 (256-bit hash value) |
+| 05    | Byte Array or Object          |
+| 06    | PublicKey                     |
+| 07    | String                        |
+| 10    | Array                         |
+| f0    | InteropInterface              |
+| ff    | Void                          |
+
+To identify the Parameter list and the Return Type that you need to provide, you have to take a look at the invocation start point of your Smart-Contract. This is your `Main` method. <br/>
+The types that are written inside the () of your `Main` define your Parameter List. <br/>
+For example: `(string, bool, int)` <br/>
+Will result in: `070102` <br/>
+Because: string = `07`, bool=`01`, int = `02`<br/>
+<br/>
+What type does your `Main` return? <br/> This is your Return Type. <br/> 
+For example `public static` **object** `Main ()` <br/> 
+This means the Return Type is 05<br/>
+Because: object = 05  <br/> 
 
 ### Testinvoking a Smart Contract
 This tutorial is only sexy if you are finally able to invoke your deployed Smart-Contract.
