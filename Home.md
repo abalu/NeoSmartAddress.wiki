@@ -336,8 +336,7 @@ You should get this:
 Cheer! It says we have neo-python installed inside the container - yes!<br/>
 Thank you metachris, you are a genius.
 
-You can simply try: <br/>
-`screen -ls`<br/>
+You can simply try: `screen -ls`<br/>
 and see what you get.
 
 Type the following to make reset the Chain-Data: <br/>
