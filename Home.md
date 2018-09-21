@@ -490,6 +490,7 @@ Relayed Tx: 2a4e01f7676e507529700328d39106e3ebc0da8eb1db6692451b20a482e801d5
 <br/>
 And again we have to wait for the process.<br/>
 Finally we get this:<br/>
+
 ```
 [I 180921 20:09:39 EventHub:89] [SmartContract.Storage.Get][9431] [12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0] [tx 2a4e01f7676e507529700328d39106e3ebc0da8eb1db6692451b20a482e801d5] ['b\'mine\' -> bytearray(b\'#\\xba\\\'\\x03\\xc52c\\xe8\\xd6\\xe5"\\xdc2 39\\xdc\\xd8\\xee\\xe9\')']
 [I 180921 20:09:39 EventHub:89] [SmartContract.Execution.Success][9431] [12ff8b4749bdf2553d90bcd5992a4ff8629ebdb0] [tx 2a4e01f7676e507529700328d39106e3ebc0da8eb1db6692451b20a482e801d5] [b'#\xba\'\x03\xc52c\xe8\xd6\xe5"\xdc2 39\xdc\xd8\xee\xe9']
