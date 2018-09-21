@@ -407,7 +407,41 @@ Let's move on and deploy a Smart Contract on this stage.
 
 ![deploystep2](https://github.com/abalu/NeoSmartAddress/blob/master/img/deploy2.PNG)
 
+
 ### Testinvoking a Smart Contract
+This tutorial is only sexy if you are finally able to invoke your deployed Smart-Contract.
+And here is how you do it..
+
+Type: `config sc-events on`
+
+`neo> testinvoke 0xa25433f681e3a937d48affda5ed06a37449a8612 create ['myNeoSmartAddress', 'myPublicAdress']`
+Here is what you will get as output
+`[I 180921 19:15:43 EventHub:71] [test_mode][SmartContract.Storage.Get] [a25433f681e3a937d48affda5ed06a37449a8612] ["b'myPublicAdress' -> bytearray(b'')"]
+[I 180921 19:15:43 EventHub:71] [test_mode][SmartContract.Storage.Get] [a25433f681e3a937d48affda5ed06a37449a8612] ["b'myNeoSmartAddress' -> bytearray(b'')"]
+[I 180921 19:15:43 EventHub:71] [test_mode][SmartContract.Storage.Put] [a25433f681e3a937d48affda5ed06a37449a8612] ["b'myNeoSmartAddress' -> bytearray(b'myPublicAdress')"]
+[I 180921 19:15:43 EventHub:71] [test_mode][SmartContract.Storage.Put] [a25433f681e3a937d48affda5ed06a37449a8612] ["b'myPublicAdress' -> bytearray(b'myNeoSmartAddress')"]
+[I 180921 19:15:43 EventHub:71] [test_mode][SmartContract.Execution.Success] [a25433f681e3a937d48affda5ed06a37449a8612] [1]
+Used 2.36 Gas
+
+-------------------------------------------------------------------------------------------------------------------------------------
+Test invoke successful
+Total operations: 223
+Results ['1']
+Invoke TX GAS cost: 0.0
+Invoke TX fee: 0.0001
+-------------------------------------------------------------------------------------------------------------------------------------
+
+Enter your password to continue and invoke on the network
+
+[password]> ***`
+
+And then...
+`neo> [I 180921 19:16:27 EventHub:89] [SmartContract.Storage.Get][9518] [a25433f681e3a937d48affda5ed06a37449a8612] [tx 8d9d36a0c211a5842d42ecde5b414e02f0ba0617649f4cde374d8710c864abbd] ["b'myPublicAdress' -> bytearray(b'')"]
+[I 180921 19:16:27 EventHub:89] [SmartContract.Storage.Get][9518] [a25433f681e3a937d48affda5ed06a37449a8612] [tx 8d9d36a0c211a5842d42ecde5b414e02f0ba0617649f4cde374d8710c864abbd] ["b'myNeoSmartAddress' -> bytearray(b'')"]
+[I 180921 19:16:27 EventHub:89] [SmartContract.Storage.Put][9518] [a25433f681e3a937d48affda5ed06a37449a8612] [tx 8d9d36a0c211a5842d42ecde5b414e02f0ba0617649f4cde374d8710c864abbd] ["b'myNeoSmartAddress' -> bytearray(b'myPublicAdress')"]
+[I 180921 19:16:27 EventHub:89] [SmartContract.Storage.Put][9518] [a25433f681e3a937d48affda5ed06a37449a8612] [tx 8d9d36a0c211a5842d42ecde5b414e02f0ba0617649f4cde374d8710c864abbd] ["b'myPublicAdress' -> bytearray(b'myNeoSmartAddress')"]
+[I 180921 19:16:27 EventHub:89] [SmartContract.Execution.Success][9518] [a25433f681e3a937d48affda5ed06a37449a8612] [tx 8d9d36a0c211a5842d42ecde5b414e02f0ba0617649f4cde374d8710c864abbd] [1]`
+
 
 ### Development basics & design aspects
 
