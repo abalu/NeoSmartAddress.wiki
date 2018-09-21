@@ -392,7 +392,7 @@ Since NEO needs just one confirmation - it is already there - what else ;D <br/>
 ![wallet1](https://github.com/abalu/NeoSmartAddress/blob/master/img/wallet1.PNG)<br/>
 
 Congratulation - you have successfully set up the CityOfZion neo-privatenet!
-I am sure you will be able to find out yourself how to stop it.
+I am sure you will be able to find out for yourself how to stop it (p.e. docker kill).
 Let's move on and deploy a Smart Contract on this stage. 
 
 ### Deploying a Smart Contract to the CityOfZion neo-privatenet 
@@ -404,12 +404,11 @@ Let's move on and deploy a Smart Contract on this stage.
 ![deploystep2](https://github.com/abalu/NeoSmartAddress/blob/master/img/deploy22.PNG)
 
 * Fill in the Information form. All fields are mandatory.<br/>
-* Now the Metadata fields: they are the most important part of this dialog box.<br/>
+* Now the Metadata fields: they are the most important part of this dialog box. Find an explanation of this data right in the next section.<br/>
 * Check the Checkbox `Need Storage` if your Smart-Contract will Store Data (Yes, if your Code contains `Storage.Put` or `Storage.Get`)
-* Check the Checkbox `Need Dyncall` if your Smart-Contract needs dynamic invokation. 
+* Check the Checkbox `Need Dyncall` if your Smart-Contract needs dynamic invocation. 
 * Copy the Script Hash - You need it to invoke and find the Smart Contract on the Blockchain.
 * Hit `Deploy`
-
 
 
 
