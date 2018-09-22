@@ -605,7 +605,7 @@ In my opinion, Smart-Contracts can best leverage their value when they process d
 
 ### So what?
 Why can't someone steal your house or apartment? Because it is publicly known that it belongs to you and this is provable through a central instance. It will not prevent a criminal to break into your house and steal your ice-cream, but he can't steal your house. To steal it he has to reveal his identity and you need to confirm at the central instance that you want to transfer the ownership to him. What if your money and other things you own would have the same characteristics?
-If no one can steal your money because it's publicly known that it is yours? It is attached to your identity? I don't mean that it is just deposited somewhere only you have access to, I mean it like your money has your face stamped on it. If you had your own everywhere accepted currency. No one could steal it, because only you in person can access and pay with it.   
+If no one can steal your money because it's publicly known that it is yours? Simply spoken it is attached to your identity. I don't mean that it is just deposited somewhere only you have access to, I mean it like your money has your face stamped on it. If you had your own everywhere accepted currency. No one could steal it, because only you in person can access and pay with it.   
 No central instance can accomplish that, but a blockchain powered decentralized and digital economy of the future can.       
 
 
