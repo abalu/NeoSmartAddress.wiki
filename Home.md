@@ -1,7 +1,5 @@
 # NEO Smart Contract Tutorial
 
-Status: Work in progress
-
 ## How to write Neo Smart Contracts - A complete step-by-step guide
 
 ### Goals, purpose, assumptions..
