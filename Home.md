@@ -583,8 +583,8 @@ At this point, I have to tell you, that sometimes it's difficult to set the righ
 ![neo-gui-invoke3](https://github.com/abalu/NeoSmartAddress/blob/master/img/neo-gui-invoke3.PNG)
 
 ### How to access the "NEO Testnet"?
+tbd soon
 
-### Development basics & design aspects
 
 ### How to write a Smart-Contract?
 ### Why?
@@ -610,9 +610,9 @@ Why can't someone steal your house or apartment? Because it is publicly known th
 If no one can steal you money because it's publicly known that it is yours? It is attached to your identity? I don't mean that it is just deposited somewhere only you have access to, I mean it like your money has your face stamped on it. If you had your own everywhere accepted currency. No one could steal it, because only you in person can access and pay with it.   
 No central instance can accomplish that, but a blockchain powered decentralized and digital economy of the future can.       
 
+
 Designing a Smart Contract?
 Writing a Smart Contract?
+### Development basics & design aspects
 
-
-If you like to dive deeper, there are a lot of documentation that you can find on every step that I will mention.
 
