@@ -554,7 +554,7 @@ Looks nice, but we have expected the public key. What is this? <br/>
 
 ``#\xba\'\x03\xc52c\xe8\xd6\xe5"\xdc2 39\xdc\xd8\xee\xe9``
 <br/>
-It is the Script hash of the address - this means just an other way of writing it <br/>
+It is the Script Hash of the address - this means just an other way of writing it. <br/>
 So let's check if this is the correct one. <br/>
 Type: `wallet` <br/>
 The first line of the result is where you can find the Script Hash of the wallet.<br/>
@@ -566,6 +566,21 @@ We have successfully invoked our own deployed contract on our neo privatenet fro
 I hope you feel as happy as I do, when i get at this point.<br/>
 
 ### Testinvoking a Smart Contract from the NEO-GUI
+At this point, I have to tell you, that sometimes it's difficult to set the right parameters with the NEO-GUI. That's why invokes work better from prompt, but still, let's have a look how it works with the NEO-GUI.
+
+* Select `Advanced` -> `Invoke Contract..` <>br/>
+![neo-gui-invoke](https://github.com/abalu/NeoSmartAddress/blob/master/img/neo-gui-invoke.PNG)
+
+* Fill in the Script Hash of the Contract to load the Parameter-Settings.
+![neo-gui-invoke1](https://github.com/abalu/NeoSmartAddress/blob/master/img/neo-gui-invoke1.PNG)
+
+* Click on the three dots "..." to open the dialog window for Parameter configuration.
+* Set the Parameter you need
+![neo-gui-invoke2](https://github.com/abalu/NeoSmartAddress/blob/master/img/neo-gui-invoke2.PNG)
+
+* When you are ready, click Test to see the Result-Set of the Test-Invoke. If everything is satisfying, click invoke to perform the invocation on the network.  
+* Finally you get a TXID.
+![neo-gui-invoke3](https://github.com/abalu/NeoSmartAddress/blob/master/img/neo-gui-invoke3.PNG)
 
 
 ### Development basics & design aspects
