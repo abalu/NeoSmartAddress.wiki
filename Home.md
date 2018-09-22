@@ -608,6 +608,7 @@ Why can't someone steal your house or apartment? Because it is publicly known th
 If no one can steal your money because it's publicly known that it is yours? Simply spoken it is attached to your identity and I don't mean that it is just deposited somewhere only you have access to, I mean your face is stamped directly on the coins and bills. If you have your own, everywhere accepted, currency, then no one could steal it, because only you in person can access it and use it for payments.   
 No central instance can accomplish that. 
 A blockchain powered decentralized and digital economy of the future probably could and possibly will one day.       
+Much easier than that is to start handling your already digitized things, today, of course.  
 
 Designing a Smart Contract?
 Writing a Smart Contract?
