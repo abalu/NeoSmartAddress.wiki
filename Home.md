@@ -327,7 +327,7 @@ Something like this should happen and take quite a while:
 After the container is up and running, you can open Kitematic from the Docker Toolbox. It will give you a nice UI view of the docker-container and provide some nice features like open a bash inside the container by clicking, watch the containers log and so on. 
 But for this tutorial, we will stay at the Win CLI.
 
-To jump into the Container and open a bash type:<br/>
+To jump into the Container and open a bash, type:<br/>
 `docker exec -it neo-privatenet /bin/bash`
  
 You should get this: 
