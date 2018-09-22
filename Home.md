@@ -587,20 +587,25 @@ At this point, I have to tell you, that sometimes it's difficult to set the righ
 ### Development basics & design aspects
 
 ### How to write a Smart-Contract?
+### Why?
 Start with why, a smart guy taught us, so let's follow his advice.<br/>
 Why would someone write a Smart-Contract? <br/>
 To explain that you need to know what a Smart-Contract is. <br/>
+### What?
 So, what is a Smart Contract?<br/>
 A Smart-Contract is a piece of code that runs on a Blockchain.<br/>
 The invocations of the published code are trackable, irreversible and decentralized. No third party is needed in between the stakeholders, what ensures that no information is captured and manipulated by a middleman. The immutability and reliability of the code is inherent by the system. The store of the chain holds an indubitable and provable truth.
 Smart encryption enables the pseudonymization of the stakeholder. Smart-Contracts can be self executing and follow an implemented process. So, trust becomes designable and finally programmable with a Smart-Contract. Decentralizing trust at the same time means decentralizing responsibility.<br/>
 
+### Why again?
 So why would someone write a Smart-Contract?<br/>
 The answer could not be more varied. To change the world? To depict the truth? To decentralize trust? To free the flow of information? To free herself from influencers? To free the world from influencers? To save the world? To create an programmable business? To build the smart economy. <br/>
 
+### What for?
 What are good use-cases for Smart-Contracts?
 In my opinion Smart-Contracts can best leverage their value when they process digital assets and digitizable artifacts in useful manner. Digital assets include digital files (audio, video, music, books, documents,..), digital spaces (advertising space, communities), digital storage, digital profiles, digital identities, software and solutions, digital communication (mail, messaging, ..), digital money (crypto,..). Digitizable artifacts mean everything that is being digitized: IOT & tangibles, hardware and devices, cars, votings, mowing machines, your heater, your fridge, toys, apartments, your identity, ...
 
+### So what?
 Why can't someone steal your house or apartment? Because it is publicly known that it belongs to you and this is provable trough a central instance. It will not prevent a criminal to break into your house and steal your ice-cream, but he can't steal your house. To steal it he has to reveal his identity and you need to confirm at the central instance that you want to transfer the ownership to him. What if your money and other things you own would have the same characteristics?
 If no one can steal you money because it's publicly known that it is yours? It is attached to your identity? I don't mean that it is just deposited somewhere only you have access to, I mean it like your money has your face stamped on it. If you had your own everywhere accepted currency. No one could steal it, because only you in person can access and pay with it.   
 No central instance can accomplish that, but a blockchain powered decentralized and digital economy of the future can.       
