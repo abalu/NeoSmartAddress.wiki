@@ -647,11 +647,13 @@ public static object Main(string operation, params object[] args)
 The Main is the Smart-Contract invocation point.
 In the Smart-Contract deployment, you need to specify the parameters and returns types of the Smart-Contract as described above. Smart-Contract parameters are byte types and in this case, the parameters are 0710 and return type is 05.<br/>
 Here is why: <br/>
-"`public static` **object** `Main`" indicates that the invoked method will return an object type an this is listed as 05.<br/>
+"`public static` **object** `Main`" indicates that the invoked method will return an **object** type an this is listed as 05.<br/>
 As input Parameters this is specified: "`(`**string** `operation, params` **object[]** `args)`".
-A string is 07 and an array is 10. No matter how many Parameters you have just put them together in the right / desired sequence. 
+A **string** is 07 and an **array** is 10. No matter how many Parameters you have just put them together in the right / desired sequence. 
 
-
+At the next line, you will find a `switch (operation)`.
+The Smart-Contract accepts the operations as strings. We put the string into a switch-selection statement that chooses a single switch section to execute from a list of candidates based on the pattern match with the match expression ("operation"). It is basically a simplified expression of several elseif sections. 
+So this is the control center of the Smart-Contract. It's the only way in from outside to the executing contents. All our functions are private, so access from any other thinkable way is excluded and this is very important. This design pattern you should definitely use, to secure your Smart-Contract from undesirable calls.  
 
 
 
