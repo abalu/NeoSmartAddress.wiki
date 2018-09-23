@@ -615,14 +615,14 @@ tbd soon
 
 ### Writing a Smart Contract?
 Ok, so let's become techier again. 
-In this section, we will line by line go through the code of the NEOSmartAddress Code and see what it does. 
+In this section, we will line by line go through the code of the NEOSmartAddress Code and see what it does. <br/>
 What will you learn from this section: 
 * Smart-Contract invocation point
 * Design of operations
 * Caller validation
 * Storage & Storage context (Put, Delete)
 
-Ok, here we go. 
+Ok, here we go. <br/>
 The Main
 ```csharp
 public static object Main(string operation, params object[] args)
@@ -644,6 +644,16 @@ public static object Main(string operation, params object[] args)
             }
         }
 ```
+The Main is the Smart-Contract invocation point.
+In the Smart-Contract deployment, you need to specify the parameters and returns types of the Smart-Contract as described above. Smart-Contract parameters are byte types and in this case, the parameters are 0710 and return type is 05.<br/>
+Here is why: <br/>
+`public static` **object** `Main` indicates that the invoked method will return an object type an this is listed as 05<br/>
+As input Parameters this is specified: (**string** operation, params **object[]** args).
+A string is 07 and an array is 10. No matter how many Parameters you have just put them together in the right / desired sequence. 
+
+
+
+
 
 ### Development basics & design aspects
 
