@@ -580,7 +580,7 @@ At this point, I have to tell you, that sometimes it's difficult to set the righ
 * Finally you get a TXID.
 ![neo-gui-invoke3](https://github.com/abalu/NeoSmartAddress/blob/master/img/neo-gui-invoke3.PNG)
 
-### How to access the "NEO Testnet"?
+How to access the "NEO Testnet"?
 tbd soon
 
 
@@ -601,7 +601,7 @@ The answer could not be more varied. To change the world? To depict the truth? T
 
 ### What for?
 What are good use-cases for Smart-Contracts?
-In my opinion, Smart-Contracts can best leverage their value when they process digital assets and digitizable artifacts in a useful manner. Digital assets include digital files (audio, video, music, books, documents,..), digital spaces (advertising space, communities), digital storage, digital profiles, digital identities, software and solutions, digital communication (mail, messaging, ..), digital money (crypto,..). Digitizable artifacts mean everything that is being digitized: IOT & tangibles, hardware, devices, cars, votings, mowing machines, your heater, your fridge, toys, apartments, your identity, ...
+In my opinion, Smart-Contracts can best leverage their value when they process digital assets and digitizable artifacts in a useful manner. Digital assets include digital files & digital arts (audio, video, music, books, documents, designs, layouts..), digital spaces (advertising space, communities), digital storage, digital profiles, digital identities, software and solutions, digital communication (mail, messaging, ..), digital money (crypto,..). Digitizable artifacts mean everything that is being digitized: IOT & tangibles, hardware, devices, cars, votings, mowing machines, your heater, your fridge, toys, apartments, your identity, ...
 
 ### So what?
 Why can't someone steal your house or apartment? Because it is publicly known that it belongs to you and this is provable through a central instance. It will not prevent a criminal to break into your house and steal your ice-cream, but he can't steal your house. To steal it he has to reveal his identity and you need to confirm at the central instance that you want to transfer the ownership to him. What if your money and other things you own would have the same characteristics?
@@ -611,7 +611,38 @@ A blockchain powered decentralized and digital economy of the future probably co
 Much easier than that is to start handling your already digitized things, today, of course.  
 
 Designing a Smart Contract?
-Writing a Smart Contract?
+tbd soon
+
+### Writing a Smart Contract?
+Ok, so let's become techier again. 
+In this section, we will line by line go through the code of the NEOSmartAddress Code and see what it does. 
+What will you learn from this section: 
+* Smart-Contract invocation point
+* Design of operations
+* Caller validation
+* Storage & Storage context (Put, Delete)
+
+Ok, here we go. 
+The Main
+```  public static object Main(string operation, params object[] args)
+        {
+            switch (operation)
+            {
+                case "create":
+                    return Create((string)args[0], (byte[])args[1]); 	// Create a NeoSmartAddress (string) for the given NeoAddress (byte[])
+                case "read":
+                    return Read((string)args[0]); 						// Get Neo-Address by NeoSmartAddress(string)
+                case "update":
+                    return Update((string)args[0], (string)args[1]);	// Change the NeoSmartAddress at 1 (string) to the given new NeoSmarAddress (string)
+                case "delete":
+                    return Delete((string)args[0]);                     // Delete the NeoSmartAddress (string) for the given NeoAddress (byte[])
+                case "isFree":
+                    return IsFree((string)args[0]);						// Check if the given NeoSmartAddress (string) is free
+                default:
+                    return false;
+            }
+        }```
+
 ### Development basics & design aspects
 
 
