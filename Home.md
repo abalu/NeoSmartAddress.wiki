@@ -624,7 +624,7 @@ What will you learn from this section:
 
 Ok, here we go. 
 The Main
-```  
+```csharp
 public static object Main(string operation, params object[] args)
         {
             switch (operation)
