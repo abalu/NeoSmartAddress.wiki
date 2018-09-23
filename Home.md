@@ -8,7 +8,7 @@
   * [Table of contents](#table-of-contents)
     + [Goals, purpose, assumptions..](#goals--purpose--assumptions)
     + [NeoSmartAddress](#neosmartaddress)
-    + [NeoGasLiquid (advanced Smart Contract)](#neogasliquid--advanced-smart-contract)
+    + [NeoGasLiquid (advanced Smart Contract)](#neogasliquid-advanced-smart-contract)
     + [NEO Blockchain - NEO and GAS](#neo-blockchain---neo-and-gas)
   * [Developing Stages (local, neo-privatenet, neo-testnet, neo-mainnet)](#developing-stages--local--neo-privatenet--neo-testnet--neo-mainnet-)
   * [How to set up the "local stage"](#how-to-set-up-the--local-stage-)
