@@ -685,6 +685,4 @@ Script hash b'#\xba\'\x03\xc52c\xe8\xd6\xe5"\xdc2 39\xdc\xd8\xee\xe9'
     ]
 ```
 
-### Development basics & design aspects
-
 
