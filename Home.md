@@ -660,17 +660,30 @@ Create
 ```csharp 
 private static bool Create(string neoSmartAddress, byte[] neoAddress)
         {
-            if (!Runtime.CheckWitness(neoAddress)) return false;                    
-            byte[] free = Storage.Get(Storage.CurrentContext, neoAddress);	 		
-            if (free != null) return false;                                         
-            free = Storage.Get(Storage.CurrentContext, neoSmartAddress); 			
-            if (free != null) return false;											
-            Storage.Put(Storage.CurrentContext, neoSmartAddress, neoAddress);       
-            Storage.Put(Storage.CurrentContext, neoAddress, neoSmartAddress);		
+            if (!Runtime.CheckWitness(neoAddress)) return false;
+            byte[] free = Storage.Get(Storage.CurrentContext, neoAddress);
+            if (free != null) return false;
+            free = Storage.Get(Storage.CurrentContext, neoSmartAddress);
+            if (free != null) return false;
+            Storage.Put(Storage.CurrentContext, neoSmartAddress, neoAddress);
+            Storage.Put(Storage.CurrentContext, neoAddress, neoSmartAddress);	
             return true;
         }
 ```
-
+The create functions has two input parameters: the desired NEOSmartAddress (string) and the Neo-Address as byte[] for the Wallet Address the alias should be stored for. 
+The first thing we want to check is if the owner of neoAddress is the caller of this method because otherwise, we will not allow creating a NEOSmartAddress. Thankfully there is a validation function:<br/>
+`boa.blockchain.vm.Neo.Runtime.CheckWitness`
+This method accepts a single parameter: the address that you would like to validate. All three representation formats  (Script Hash, Public Key, Address) of the wallet will work the same. <br/>  
+Here is an example of the three representations of the same Walet-Address:                 
+```
+Script hash b'#\xba\'\x03\xc52c\xe8\xd6\xe5"\xdc2 39\xdc\xd8\xee\xe9'
+"public_keys": [
+        {
+            "Address": "AK2nJJpJr6o664CWJKi1QRXjqeic2zRp8y",
+            "Public Key": "031a6c6fbbdf02ca351745fa86b9ba5a9452d785ac4f7fc2b7548ca2a46c4fcf4a"
+        }
+    ]
+```
 
 ### Development basics & design aspects
 
