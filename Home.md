@@ -630,15 +630,15 @@ public static object Main(string operation, params object[] args)
             switch (operation)
             {
                 case "create":
-                    return Create((string)args[0], (byte[])args[1]); 	
+                    return Create((string)args[0], (byte[])args[1]);
                 case "read":
-                    return Read((string)args[0]); 						
+                    return Read((string)args[0]);
                 case "update":
-                    return Update((string)args[0], (string)args[1]);	
+                    return Update((string)args[0], (string)args[1]);
                 case "delete":
-                    return Delete((string)args[0]);                     
+                    return Delete((string)args[0]);     
                 case "isFree":
-                    return IsFree((string)args[0]);						
+                    return IsFree((string)args[0]);
                 default:
                     return false;
             }
