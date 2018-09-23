@@ -2,6 +2,40 @@
 
 ## How to write Neo Smart Contracts - A complete step-by-step guide
 
+## Table of contents
+  * [How to write Neo Smart Contracts - A complete step-by-step guide](#how-to-write-neo-smart-contracts---a-complete-step-by-step-guide)
+    + [Goals, purpose, assumptions..](#goals--purpose--assumptions)
+    + [NeoSmartAddress](#neosmartaddress)
+    + [NeoGasLiquid (advanced Smart Contract)](#neogasliquid--advanced-smart-contract-)
+    + [NEO Blockchain - NEO and GAS](#neo-blockchain---neo-and-gas)
+  * [Developing Stages (local, neo-privatenet, neo-testnet, neo-mainnet)](#developing-stages--local--neo-privatenet--neo-testnet--neo-mainnet-)
+  * [How to set up the "local stage"](#how-to-set-up-the--local-stage-)
+    + [Visual Studio 2017](#visual-studio-2017)
+    + [NeoContractPlugin](#neocontractplugin)
+    + [Install the neo-compiler](#install-the-neo-compiler)
+    + [Create a project](#create-a-project)
+    + [Installing the neo-debugger-tools](#installing-the-neo-debugger-tools)
+    + [Pro-hint: Quick Cycle Edit-Compile-Debugging of C#.NEO Smart Contracts](#pro-hint--quick-cycle-edit-compile-debugging-of-c-neo-smart-contracts)
+  * [How to set up the CityOfZion neo-privatenet?](#how-to-set-up-the-cityofzion-neo-privatenet-)
+    + [Let's start at the bottom - install Docker](#let-s-start-at-the-bottom---install-docker)
+    + [Install Docker-Tool Box (optional)](#install-docker-tool-box--optional-)
+    + [Install NEO GUI](#install-neo-gui)
+    + [config.json](#configjson)
+    + [protocol.json](#protocoljson)
+    + [Docker run the NEO privatenet](#docker-run-the-neo-privatenet)
+    + [Deploying a Smart Contract to the CityOfZion neo-privatenet with NEO-GUI](#deploying-a-smart-contract-to-the-cityofzion-neo-privatenet-with-neo-gui)
+    + [Parameters and Return Types](#parameters-and-return-types)
+    + [Testinvoking a Smart Contract from the NEO-CLI](#testinvoking-a-smart-contract-from-the-neo-cli)
+    + [Testinvoking a Smart Contract from the NEO-GUI](#testinvoking-a-smart-contract-from-the-neo-gui)
+  * [How to write a Smart-Contract?](#how-to-write-a-smart-contract-)
+    + [Why?](#why-)
+    + [What?](#what-)
+    + [Why again?](#why-again-)
+    + [What for?](#what-for-)
+    + [So what?](#so-what-)
+    + [Writing a Smart Contract?](#writing-a-smart-contract-)
+
+
 ### Goals, purpose, assumptions..
 This tutorial is a step-by-step guide to start writing Smart Contracts for the NEO Blockchain.  Getting the own code running on a Blockchain can be a brain-stretching and complex task. This tutorial should give you an easy-to-follow documentation to start developing NEO Smart Contracts as fast as possible. I will explain every facet of the process, 
 to ease the entry barrier. My goal is to put together a complete guide that describes the easiest way a beginner can take to dive into this new technology. Let me know if I left something out, so that I can fill the gap. 
