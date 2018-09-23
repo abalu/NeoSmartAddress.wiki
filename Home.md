@@ -656,6 +656,21 @@ The Smart-Contract accepts the operations as strings. We put the string into a s
 So this is the control center of the Smart-Contract. It's the only way in from outside to the executing contents. All our functions are private, so access from any other thinkable way is excluded and this is very important. This design pattern you should definitely use, to secure your Smart-Contract from undesirable calls.  
 
 
+Create
+```csharp 
+private static bool Create(string neoSmartAddress, byte[] neoAddress)
+        {
+            if (!Runtime.CheckWitness(neoAddress)) return false;                    
+            byte[] free = Storage.Get(Storage.CurrentContext, neoAddress);	 		
+            if (free != null) return false;                                         
+            free = Storage.Get(Storage.CurrentContext, neoSmartAddress); 			
+            if (free != null) return false;											
+            Storage.Put(Storage.CurrentContext, neoSmartAddress, neoAddress);       
+            Storage.Put(Storage.CurrentContext, neoAddress, neoSmartAddress);		
+            return true;
+        }
+```
+
 
 ### Development basics & design aspects
 
