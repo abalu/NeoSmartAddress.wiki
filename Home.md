@@ -624,24 +624,26 @@ What will you learn from this section:
 
 Ok, here we go. 
 The Main
-```  public static object Main(string operation, params object[] args)
+```  
+public static object Main(string operation, params object[] args)
         {
             switch (operation)
             {
                 case "create":
-                    return Create((string)args[0], (byte[])args[1]); 	// Create a NeoSmartAddress (string) for the given NeoAddress (byte[])
+                    return Create((string)args[0], (byte[])args[1]); 	
                 case "read":
-                    return Read((string)args[0]); 						// Get Neo-Address by NeoSmartAddress(string)
+                    return Read((string)args[0]); 						
                 case "update":
-                    return Update((string)args[0], (string)args[1]);	// Change the NeoSmartAddress at 1 (string) to the given new NeoSmarAddress (string)
+                    return Update((string)args[0], (string)args[1]);	
                 case "delete":
-                    return Delete((string)args[0]);                     // Delete the NeoSmartAddress (string) for the given NeoAddress (byte[])
+                    return Delete((string)args[0]);                     
                 case "isFree":
-                    return IsFree((string)args[0]);						// Check if the given NeoSmartAddress (string) is free
+                    return IsFree((string)args[0]);						
                 default:
                     return false;
             }
-        }```
+        }
+```
 
 ### Development basics & design aspects
 
