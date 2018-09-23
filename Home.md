@@ -584,7 +584,7 @@ How to access the "NEO Testnet"?
 tbd soon
 
 
-### How to write a Smart-Contract?
+## How to write a Smart-Contract?
 ### Why?
 Start with why a smart guy taught us, so let's follow his advice.<br/>
 Why would someone write a Smart-Contract? <br/>
