@@ -6,7 +6,7 @@
 - [NEO Smart Contract Tutorial](#neo-smart-contract-tutorial)
   * [How to write Neo Smart Contracts - A complete step-by-step guide](#how-to-write-neo-smart-contracts---a-complete-step-by-step-guide)
   * [Table of contents](#table-of-contents)
-    + [Goals, purpose, assumptions..](#goals--purpose--assumptions)
+    + [Goals, purpose, assumptions..](#goals-purpose-assumptions)
     + [NeoSmartAddress](#neosmartaddress)
     + [NeoGasLiquid (advanced Smart Contract)](#neogasliquid-advanced-smart-contract)
     + [NEO Blockchain - NEO and GAS](#neo-blockchain---neo-and-gas)
