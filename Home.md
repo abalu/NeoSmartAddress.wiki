@@ -615,7 +615,7 @@ tbd soon
 
 ### Writing a Smart Contract?
 Ok, so let's become techier again. 
-In this section, we will line by line go through the code of the NEOSmartAddress Code and see what it does. <br/>
+In this section, we will line by line go through the code of the NEOSmartAddress Code and analyze what it does. You will recognize that the operations follow the four basic functions of persistent storage (CRUD - create, read, update, and delete). If you want to write advanced code, you need to know the elementary.<br/>
 What will you learn from this section: 
 * Smart-Contract invocation point
 * Design of operations
