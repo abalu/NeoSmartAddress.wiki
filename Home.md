@@ -3,7 +3,6 @@
 ## How to write Neo Smart Contracts - A complete step-by-step guide
 
 ## Table of contents
-  * [How to write Neo Smart Contracts - A complete step-by-step guide](#how-to-write-neo-smart-contracts---a-complete-step-by-step-guide)
     + [Goals, purpose, assumptions..](#goals--purpose--assumptions)
     + [NeoSmartAddress](#neosmartaddress)
     + [NeoGasLiquid (advanced Smart Contract)](#neogasliquid--advanced-smart-contract-)
@@ -33,8 +32,7 @@
     + [Why again?](#why-again-)
     + [What for?](#what-for-)
     + [So what?](#so-what-)
-    + [Writing a Smart Contract?](#writing-a-smart-contract-)
-
+    + [Writing a basic Smart Contract?](#writing-a-basic-smart-contract-)
 
 ### Goals, purpose, assumptions..
 This tutorial is a step-by-step guide to start writing Smart Contracts for the NEO Blockchain.  Getting the own code running on a Blockchain can be a brain-stretching and complex task. This tutorial should give you an easy-to-follow documentation to start developing NEO Smart Contracts as fast as possible. I will explain every facet of the process, 
@@ -647,7 +645,7 @@ Much easier than that is to start handling your already digitized things, today,
 Designing a Smart Contract?
 tbd soon
 
-### Writing a Smart Contract?
+### Writing a basic Smart Contract?
 Ok, so let's become techier again. 
 In this section, we will line by line go through the code of the NEOSmartAddress Code and analyze what it does. You will recognize that the operations follow the four basic functions of persistent storage (CRUD - create, read, update, and delete). If you want to write advanced code, you need to know the elementary.<br/>
 What will you learn from this section: 
