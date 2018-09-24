@@ -770,7 +770,7 @@ The Update function changes the actual NEOSmartAddress to a new one. It returns 
         }
 ```<br/>
 Here is what happens per line: <br/>
-```csharp
+
 // Check if new neoSmartAddress is free
 // The desired neoSmartAddress is already taken - return false
 // Get the owner of the neoSmartAddressFrom
@@ -779,4 +779,4 @@ Here is what happens per line: <br/>
 // Update store	
 // Update store	
 // Delete old Address
-```
+
