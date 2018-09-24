@@ -658,7 +658,7 @@ What will you learn from this section:
 * Storage & Storage context (Put, Delete)
 
 Ok, here we go. <br/>
-The Main
+### The Main
 ```csharp
 public static object Main(string operation, params object[] args)
         {
@@ -691,7 +691,7 @@ The Smart-Contract accepts the operations as strings. We put the string into a s
 So this is the control center of the Smart-Contract. It's the only way in from outside to the executing contents. All our functions are private, so access from any other thinkable way is excluded and this is very important. This design pattern you should definitely use, to secure your Smart-Contract from undesirable calls.  
 
 
-Create
+### Create
 ```csharp 
 private static bool Create(string neoSmartAddress, byte[] neoAddress)
         {
@@ -719,5 +719,17 @@ Script hash b'#\xba\'\x03\xc52c\xe8\xd6\xe5"\xdc2 39\xdc\xd8\xee\xe9'
         }
     ]
 ```
+
+Storage<br/>
+Namespace: `Neo.SmartContract.Framework.Services.Neo`
+Assembly: `Neo.SmartContract.Framework`
+At the next Line `Storage.Get(Storage.CurrentContext, neoAddress);` gets the store of the given neoAddress inside of the Smart-Contract. With that call we want to check if a NEOSmartAddress is already stored for the given neoAddress.  
+The Storage Class provides a possibility to persistent data in the store of a Smart-Contract. Precisely we are able to store key-value pairs in this form:<br/>
+`(byte[], byte[])`<br/>
+`(string, byte[])`<br/>
+`(byte[], string)`<br/>
+`(string, string)`<br/>
+
+
 
 
