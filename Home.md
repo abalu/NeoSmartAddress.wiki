@@ -734,7 +734,7 @@ As you may notice there is also the Storage.CurrentContext property. It returns 
 
 **What is happening in the rest of the create() lines?**<br/>
 ```
-// Check if the neoAddress has already created a neoSmartAddress (use update instead of create)
+// Check if the neoAddress has already created a neoSmartAddress (use update instead)
 // Get the store of the desired neoSmartAddress
 // Check if the neoSmartAddress is already taken
 // Save the desired neoSmartAddress for given neoAddress
