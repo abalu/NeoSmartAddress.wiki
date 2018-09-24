@@ -735,3 +735,6 @@ As you may notice there is also the Storage.CurrentContext property. It returns 
 // Save the desired neoSmartAddress for given neoAddress
 // Save the neoSmartAddress also to the key of neoAddress 
 ```
+
+**Doubling the Storage at the last two lines? Why's that?**
+When a NEOSmartAddress is created in this Smart-Contract the final Store will look like this:<br/>
