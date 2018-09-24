@@ -811,4 +811,4 @@ Here is what happens line by line: <br/>
 ```
 At this point we need to delete both key-value pairs to clear up the store.
 
-**Writing an advanced Smart Contract?**
+### Writing an advanced Smart Contract?
