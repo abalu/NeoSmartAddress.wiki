@@ -700,7 +700,8 @@ private static bool Create(string neoSmartAddress, byte[] neoAddress)
             return true;
         }
 ```
-The create functions has two input parameters: the desired NEOSmartAddress (string) and the Neo-Address as byte[] for the Wallet Address the alias should be stored for. 
+The create functions has two input parameters: the desired NEOSmartAddress (string) and the Neo-Address as byte[] for the Wallet Address the alias should be stored for. <br/>
+**Runtime.CheckWitness**<br/>
 The first thing we want to check is if the owner of neoAddress is the caller of this method because otherwise, we will not allow creating a NEOSmartAddress. Thankfully there is a validation function:<br/>
 `boa.blockchain.vm.Neo.Runtime.CheckWitness`
 This method accepts a single parameter: the address that you would like to validate. All three representation formats  (Script Hash, Public Key, Address) of the wallet will work the same. <br/>  
