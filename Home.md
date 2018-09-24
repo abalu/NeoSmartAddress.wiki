@@ -751,7 +751,7 @@ Returns the `neoAddress (byte[])` for the given `neoSmartAddress (string)` and i
             return Storage.Get(Storage.CurrentContext, neoSmartAddress);
         }
 ```
-<br/>
+
 ### Update<br/>
 The Update function changes the actual NEOSmartAddress to a new one. It returns true if everything went good, and false instead. Here is the Code:<br/>
 ```csharp
