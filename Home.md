@@ -754,12 +754,12 @@ Returns the `neoAddress (byte[])` for the given `neoSmartAddress (string)` and i
 ```csharp
     private static bool Update(string neoSmartAddressFrom, string neoSmartAddressTo)
         {
-            byte[] neoAddress = Storage.Get(Storage.CurrentContext, neoSmartAddressTo); 
+            byte[] neoAddress = Storage.Get(Storage.CurrentContext, neoSmartAddressTo);
             if (neoAddress != null) return false;
             neoAddress = Storage.Get(Storage.CurrentContext, neoSmartAddressFrom);
             if (neoAddress == null) return false;
             if (!Runtime.CheckWitness(neoAddress)) return false;
-            Storage.Put(Storage.CurrentContext, neoSmartAddressTo, neoAddress);			
+            Storage.Put(Storage.CurrentContext, neoSmartAddressTo, neoAddress);
             Storage.Put(Storage.CurrentContext, neoAddress, neoSmartAddressTo);
             Storage.Delete(Storage.CurrentContext, neoSmartAddressFrom);
             return true;
