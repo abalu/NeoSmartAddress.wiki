@@ -751,7 +751,8 @@ Returns the `neoAddress (byte[])` for the given `neoSmartAddress (string)` and i
         }
 ```
 
-### Update
+### Update<br/>
+The Update function changes the actual NEOSmartAddress to a new one. It returns true if everything went good, and false instead. Here is the Code:<br/>
 ```csharp
     private static bool Update(string neoSmartAddressFrom, string neoSmartAddressTo)
         {
@@ -765,4 +766,15 @@ Returns the `neoAddress (byte[])` for the given `neoSmartAddress (string)` and i
             Storage.Delete(Storage.CurrentContext, neoSmartAddressFrom);
             return true;
         }
+```<br/>
+Here is what happens per line: <br/>
+```csharp
+// Check if new neoSmartAddress is free
+// The desired neoSmartAddress is already taken - return false
+// Get the owner of the neoSmartAddressFrom
+// If actual neoSmartAddress is empty no owner was found - return false
+// Check if the owner of neoAddress is the caller of this function
+// Update store	
+// Update store	
+// Delete old Address
 ```
