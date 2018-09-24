@@ -744,10 +744,11 @@ We need to access the data from both directions. It's obvious that we want to pe
 
 ### Read  
 Returns the `neoAddress (byte[])` for the given `neoSmartAddress (string)` and is simple as this:<br/>
+
 ```csharp
    private static byte[] Read(string neoSmartAddress)
         {
-            return Storage.Get(Storage.CurrentContext, neoSmartAddress); 	
+            return Storage.Get(Storage.CurrentContext, neoSmartAddress);
         }
 ```
 <br/>
