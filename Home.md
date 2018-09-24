@@ -787,7 +787,6 @@ Here is what happens line by line: <br/>
 If you throw just a fast look on the Code you'll probably notice that we store two values, but we delete only one. This is because we update the existing value directly with `Storage.Put(Storage.CurrentContext, neoAddress, neoSmartAddressTo);`. So there is no need to delete two values.
 
 ###  Delete
-<br/>
 The Delete function deletes an NEOSmartAddress. It returns true if everything went good, and false instead. 
 Here is the Code:<br/>
 ```csharp
