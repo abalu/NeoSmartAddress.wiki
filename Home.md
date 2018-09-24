@@ -724,12 +724,12 @@ Script hash b'#\xba\'\x03\xc52c\xe8\xd6\xe5"\xdc2 39\xdc\xd8\xee\xe9'
 Namespace: `Neo.SmartContract.Framework.Services.Neo`<br/>
 Assembly: `Neo.SmartContract.Framework`<br/>
 At the next Line `Storage.Get(Storage.CurrentContext, neoAddress);` gets the store of the given neoAddress inside of the Smart-Contract. With that call we want to check if a NEOSmartAddress is already stored for the given neoAddress.  
-The Storage Class provides a possibility to persistent data in the store of a Smart-Contract. Precisely we are able to store key-value pairs in this form:<br/>
+The Storage Class provides us the possibility to persistent data in the store of a Smart-Contract. Precisely we are able to store key-value pairs in this form:<br/>
 `(byte[], byte[])`<br/>
 `(string, byte[])`<br/>
 `(byte[], string)`<br/>
 `(string, string)`<br/>
 
-
+As you may notice there is also the Storage.CurrentContext property. It returns the current store context. If you write advanced Smart-Contracts that interoperate with each other, you can share the Storages among themselves with this property. A Smart-Contract could invoke another one and pass in the Storage-Context as an Input-Parameter. The other Smart-Contract then could perform CRUD functions on that passed Storage.   
 
 
