@@ -615,9 +615,6 @@ At this point, I have to tell you, that sometimes it's difficult to set the righ
 * Finally you get a TXID.
 ![neo-gui-invoke3](https://github.com/abalu/NeoSmartAddress/blob/master/img/neo-gui-invoke3.PNG)
 
-How to access the "NEO Testnet"?
-tbd soon
-
 
 ## How to write a Smart-Contract?
 ### Why?
@@ -645,8 +642,6 @@ No central instance can accomplish that.
 A blockchain powered decentralized and digital economy of the future probably could and possibly will one day.       
 Much easier than that is to start handling your already digitized things, today, of course.  
 
-Designing a Smart Contract?
-tbd soon
 
 ### Writing a basic Smart Contract?
 Ok, so let's become techier again. 
