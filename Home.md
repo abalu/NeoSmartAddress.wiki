@@ -741,11 +741,27 @@ When a NEOSmartAddress is created in this Smart-Contract the final Store will lo
 ![Storage](https://github.com/abalu/NeoSmartAddress/blob/master/img/storage.PNG)<br/>
 We need to access the data from both directions. It's obvious that we want to perform a read() with the NEOSmartAddress, because this is the whole purpose of the Smart-Contract. But we also want to ensure that one neoAddress is able to register only one NEOSmartAddress. For that, we need to check if it already has registered one before we allow the registration of a new one. I believe that access by key is much faster than browsing through the whole data to find one value and because of that, it's perfectly acceptable to double the storage. At least I believe it is the better decision since computing power on the chain is the most expensive part.  
 
-**Read**  
+### Read  
 Returns the `neoAddress (byte[])` for the given `neoSmartAddress (string)` and is simple as this:<br/>
 ```csharp
    private static byte[] Read(string neoSmartAddress)
         {
             return Storage.Get(Storage.CurrentContext, neoSmartAddress); 	
+        }
+```
+
+### Update
+```csharp
+    private static bool Update(string neoSmartAddressFrom, string neoSmartAddressTo)
+        {
+            byte[] neoAddress = Storage.Get(Storage.CurrentContext, neoSmartAddressTo); 
+            if (neoAddress != null) return false;
+            neoAddress = Storage.Get(Storage.CurrentContext, neoSmartAddressFrom);
+            if (neoAddress == null) return false;
+            if (!Runtime.CheckWitness(neoAddress)) return false;
+            Storage.Put(Storage.CurrentContext, neoSmartAddressTo, neoAddress);			
+            Storage.Put(Storage.CurrentContext, neoAddress, neoSmartAddressTo);
+            Storage.Delete(Storage.CurrentContext, neoSmartAddressFrom);
+            return true;
         }
 ```
