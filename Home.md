@@ -752,7 +752,6 @@ Returns the `neoAddress (byte[])` for the given `neoSmartAddress (string)` and i
         }
 ```
 <br/>
-
 ### Update<br/>
 The Update function changes the actual NEOSmartAddress to a new one. It returns true if everything went good, and false instead. Here is the Code:<br/>
 ```csharp
@@ -770,7 +769,7 @@ The Update function changes the actual NEOSmartAddress to a new one. It returns 
         }
 ```
 Here is what happens per line: <br/>
-
+```csharp
 // Check if new neoSmartAddress is free
 // The desired neoSmartAddress is already taken - return false
 // Get the owner of the neoSmartAddressFrom
@@ -779,4 +778,4 @@ Here is what happens per line: <br/>
 // Update store	
 // Update store	
 // Delete old Address
-
+```
