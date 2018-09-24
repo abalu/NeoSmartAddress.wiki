@@ -768,14 +768,43 @@ The Update function changes the actual NEOSmartAddress to a new one. It returns 
             return true;
         }
 ```
-Here is what happens per line: <br/>
+Here is what happens line by line: <br/>
 ```
 // Check if new neoSmartAddress is free
 // The desired neoSmartAddress is already taken - return false
 // Get the owner of the neoSmartAddressFrom
-// If actual neoSmartAddress is empty no owner was found - return false
+// If actual neoSmartAddress is empty no owner was found / invalid input - return false
 // Check if the owner of neoAddress is the caller of this function
 // Update store	
 // Update store	
 // Delete old Address
+// return true;
 ```
+If you throw just a fast look on the Code you'll probably notice that we store two values, but we delete only one. This is because we update the existing value directly with `Storage.Put(Storage.CurrentContext, neoAddress, neoSmartAddressTo);`. So there is no need to delete two values.
+
+###  Delete <br/>
+The Delete function deletes an NEOSmartAddress. It returns true if everything went good, and false instead. 
+Here is the Code:<br/>
+```csharp
+private static bool Delete(string neoSmartAddress)
+        {
+            byte[] ownerOfNeoSmartAddress = Storage.Get(Storage.CurrentContext, neoSmartAddress);
+            if (ownerOfNeoSmartAddress == null) return false;
+            if (!Runtime.CheckWitness(ownerOfNeoSmartAddress)) return false;
+            Storage.Delete(Storage.CurrentContext, neoSmartAddress);
+            Storage.Delete(Storage.CurrentContext, ownerOfNeoSmartAddress);
+            return true;
+        }
+```
+Here is what happens line by line: <br/>
+```
+// Get the owner of the neoSmartAddress
+// Can not be deleted if neoSmartAddress is not taken - return false
+// Check if the owner of neoSmartAddress is the caller of this function - else return false
+// Delete from store 
+// Delete from store 
+// return true;
+```
+At this point we need to delete both key-value pairs to clear up the store.
+
+  
