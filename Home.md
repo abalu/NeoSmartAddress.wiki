@@ -736,6 +736,7 @@ As you may notice there is also the Storage.CurrentContext property. It returns 
 // Save the neoSmartAddress also to the key of neoAddress 
 ```
 
-**Doubling the Storage at the last two lines? Why's that?**
+**Doubling the Storage at the last two lines? Why's that?**<br/>
 When a NEOSmartAddress is created in this Smart-Contract the final Store will look like this:<br/>
-![Storage](https://github.com/abalu/NeoSmartAddress/blob/master/img/storage.PNG)
+![Storage](https://github.com/abalu/NeoSmartAddress/blob/master/img/storage.PNG)<br/>
+We need to access the data from both directions. It's obvious that we want to perform a read() with the NEOSmartAddress, because this is the whole purpose of the Smart-Contract. But we also want to ensure that one neoAddress is able to register only one NEOSmartAddress. For that, we need to check if it already has registered one before we allow the registration of a new one. I believe that access by key is much faster than browsing through the whole data to find one value and because of that, it's perfectly acceptable to double the storage. At least I believe it is the better decision since computing power on the chain is the most expensive part.       
