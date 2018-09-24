@@ -732,7 +732,7 @@ The Storage Class provides us the possibility to persistent data in the store of
 
 As you may notice there is also the Storage.CurrentContext property. It returns the current store context. If you write advanced Smart-Contracts that interoperate with each other, you can share the Storages among themselves with this property. A Smart-Contract could invoke another one and pass in the Storage-Context as an Input-Parameter. The other Smart-Contract then could perform CRUD functions on that passed Storage. <br/>  
 
-**What is happening in the rest of the create() lines? **<br/>
+**What is happening in the rest of the create() lines?**<br/>
 ```
 // Check if the neoAddress has already created a neoSmartAddress (use update instead of create)
 // Get the store of the desired neoSmartAddress
