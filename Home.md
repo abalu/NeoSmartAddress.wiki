@@ -754,7 +754,7 @@ Returns the `neoAddress (byte[])` for the given `neoSmartAddress (string)` and i
 <br/>
 ### Update<br/>
 The Update function changes the actual NEOSmartAddress to a new one. It returns true if everything went good, and false instead. Here is the Code:<br/>
-
+```csharp
     private static bool Update(string neoSmartAddressFrom, string neoSmartAddressTo)
         {
             byte[] neoAddress = Storage.Get(Storage.CurrentContext, neoSmartAddressTo);
@@ -767,7 +767,7 @@ The Update function changes the actual NEOSmartAddress to a new one. It returns 
             Storage.Delete(Storage.CurrentContext, neoSmartAddressFrom);
             return true;
         }
-
+```
 Here is what happens per line: <br/>
 
 // Check if new neoSmartAddress is free
