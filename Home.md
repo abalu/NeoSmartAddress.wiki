@@ -738,3 +738,4 @@ As you may notice there is also the Storage.CurrentContext property. It returns 
 
 **Doubling the Storage at the last two lines? Why's that?**
 When a NEOSmartAddress is created in this Smart-Contract the final Store will look like this:<br/>
+![Storage](https://github.com/abalu/NeoSmartAddress/blob/master/img/storage.PNG)
