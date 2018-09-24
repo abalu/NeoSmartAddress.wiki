@@ -720,9 +720,9 @@ Script hash b'#\xba\'\x03\xc52c\xe8\xd6\xe5"\xdc2 39\xdc\xd8\xee\xe9'
     ]
 ```
 
-Storage<br/>
-Namespace: `Neo.SmartContract.Framework.Services.Neo`
-Assembly: `Neo.SmartContract.Framework`
+**Storage**<br/>
+Namespace: `Neo.SmartContract.Framework.Services.Neo`<br/>
+Assembly: `Neo.SmartContract.Framework`<br/>
 At the next Line `Storage.Get(Storage.CurrentContext, neoAddress);` gets the store of the given neoAddress inside of the Smart-Contract. With that call we want to check if a NEOSmartAddress is already stored for the given neoAddress.  
 The Storage Class provides a possibility to persistent data in the store of a Smart-Contract. Precisely we are able to store key-value pairs in this form:<br/>
 `(byte[], byte[])`<br/>
