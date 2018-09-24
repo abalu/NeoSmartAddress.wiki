@@ -55,7 +55,7 @@ For this tutorial, I wrote two Smart Contracts. One is simple and one is advance
 
 ### NeoSmartAddress
 ![smartAddressLogo](https://github.com/abalu/NeoSmartAddress/blob/master/img/smartAddress.PNG)
-The NeoSmartAddress contract is simple but powerful. If you invoke the NeoSmartAddress contract from your wallet, you can create an alias for your public-key / wallet address. Every dApp or exchange that supports the NeoSmartAddress can then read your public address if the alias is provided. Precisely that means: everyone that invokes the NeoSmartAddress contract by passing the `read` operation and the given alias can get the belonging public address back from the Smart Contract. Every Neo-Address can only register one identical SmartAddress. You need to be signed-in to the wallet for which you want to create the NeoSmartAddress.  
+The NeoSmartAddress contract is simple but powerful. If you invoke the NeoSmartAddress contract from your wallet, you can create an alias for your public-key / wallet address. Every dApp or exchange that supports the NeoSmartAddress can then read your public address if the alias is provided. Precisely that means: everyone that invokes the NeoSmartAddress contract by passing the `read` operation and the given alias can get the belonging public address back from the Smart-Contract. Every NEO-Address can only register one identical NEOSmartAddress. You need to be signed-in to the wallet for which you want to create the NeoSmartAddress.  
 
 This has a lot of advantages over the actual public key: 
 * NEO user doesn't need to copy-paste public keys from ..where-ever.. anymore
