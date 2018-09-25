@@ -820,7 +820,7 @@ In this section, I would like to address a few key points that are very useful w
 * Designing the State Machine
 * Runtime.Trigger (Verification, Application)
 
-### Admin Features and owner control
+### Admin Features / Owner Control
 We have learned that Smart-Contracts are immutable. 
 But this does not mean that we can not foresee dynamic parts by design.
 As the owner of the Smart-Contract, you probably want to have some admin features to accomplish control or updates to some parts of the Contract. Maybe you want to adopt some "fees", change the state of the Smart-Contract, enable and disable features and so on. You are the one who has to decide what those actions should be. <br/>
