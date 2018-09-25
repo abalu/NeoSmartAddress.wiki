@@ -819,7 +819,19 @@ In this section, I would like to address a few key points that are very useful w
 * Runtime.Trigger (Verification, Application)
 
 ### Runtime.Trigger
-The trigger is the mechanism that triggers the execution of your Smart-Contract. <br/>
+The Runtime.Trigger is the mechanism that triggers the execution of your Smart-Contract. 
+The purpose of your Smart-Contract defines the trigger that has to be used. 
+There are four triggers:
+* Application
+* Verification
+* AppliactionR
+* VerificationR
+
+### Application
+"An application trigger is used to invoke the contract as a verification function, which can accept multiple parameters, change the blockchain status, and return values of any type." (http://docs.neo.org)
+If you write an Application you want to perform CRUD operations on the Storage and return any data type based on the processed given input. I have demonstrated the trigger's behavior in the invoking section of NEOSmartAddress. The trigger is triggered when the invocation is sent First it confirms the transaction, then executes the Smart-Contract and finally delivers the SmartContract.Execution.Success message. 
+ 
+
 As mentioned before the Main function is the invocation point of the Smart-Contract.
-In the NEOSmartAddress Smart-Contract, only one type (Application) of 4 existing triggers is used. Since this is the case we don't need to care about it 
-There are 4 types of Trigger:
+You can access the trigger from inside the Main function and check which trigger type has invoked the Smart-Contract.
+
