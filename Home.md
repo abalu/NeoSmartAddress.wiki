@@ -830,8 +830,8 @@ So how can this be accomplished?
 
 First you need to store the a public key, address or script hash of the future admin in the Smart-Contract like this:
 ```csharp
-       //Admin Hash
-        private static readonly byte[] Admin = "AK2nJJpJr6o664CWJKi1QRXjqeic2zRp8y".ToScriptHash();
+//Admin Hash
+private static readonly byte[] Admin = "AK2nJJpJr6o664CWJKi1QRXjqeic2zRp8y".ToScriptHash();
 ```
 
 Then in the Application trigger, you can put all admin functions inside such a condition: 
