@@ -814,8 +814,9 @@ At this point we need to delete both key-value pairs to clear up the store.
 
 ### Writing an advanced Smart Contract?
 In this section, I would like to address a few key points that are very useful when a Smart-Contract grows wings. 
-* Designing the Statemachine
 * Admin Features and owner control
+* Designing the State Machine
 * Runtime.Trigger (Verification, Application)
+
 
 
