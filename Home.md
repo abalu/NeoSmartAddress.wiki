@@ -35,13 +35,15 @@
     + [Why again?](#why-again)
     + [What for?](#what-for)
     + [So what?](#so-what)
-    + [Writing a basic Smart Contract?](#writing-a-basic-smart-contract)
+  * [Writing a basic Smart Contract?](#writing-a-basic-smart-contract)
     + [The Main](#the-main)
     + [Create](#create)
     + [Read](#read)
     + [Update<br/>](#update)
     + [Delete <br/>](#delete)
-    + [Writing an advanced Smart-Contract?](#writing-an-advanced-smart-contract)
+  * [Writing an advanced Smart-Contract?](#writing-an-advanced-smart-contract)
+    + [Runtime.Trigger](#runtimetrigger)
+    + [Application](#application)
 
 ### Goals, purpose, assumptions..
 This tutorial is a step-by-step guide to start writing Smart Contracts for the NEO Blockchain.  Getting the own code running on a Blockchain can be a brain-stretching and complex task. This tutorial should give you an easy-to-follow documentation to start developing NEO Smart Contracts as fast as possible. I will explain every facet of the process, 
