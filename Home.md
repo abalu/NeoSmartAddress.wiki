@@ -818,5 +818,8 @@ In this section, I would like to address a few key points that are very useful w
 * Designing the State Machine
 * Runtime.Trigger (Verification, Application)
 
-
-
+### Runtime.Trigger
+The trigger is the mechanism that triggers the execution of your Smart-Contract. <br/>
+As mentioned before the Main function is the invocation point of the Smart-Contract.
+In the NEOSmartAddress Smart-Contract, only one type (Application) of 4 existing triggers is used. Since this is the case we don't need to care about it 
+There are 4 types of Trigger:
