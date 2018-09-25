@@ -648,7 +648,7 @@ A blockchain powered decentralized and digital economy of the future probably co
 Much easier than that is to start handling your already digitized things, today, of course.  
 
 
-### Writing a basic Smart Contract?
+## Writing a basic Smart Contract?
 Ok, so let's become techier again. 
 In this section, we will line by line go through the code of the NEOSmartAddress Code and analyze what it does. You will recognize that the operations follow the four basic functions of persistent storage (CRUD - create, read, update, and delete). If you want to write advanced code, you need to know the elementary.<br/>
 What will you learn from this section: 
@@ -812,7 +812,7 @@ Here is what happens line by line: <br/>
 ```
 At this point we need to delete both key-value pairs to clear up the store.
 
-### Writing an advanced Smart Contract?
+## Writing an advanced Smart Contract?
 In this section, I would like to address a few key points that are very useful when a Smart-Contract grows wings. 
 * Admin Features and owner control
 * Designing the State Machine
@@ -831,7 +831,5 @@ There are four triggers:
 "An application trigger is used to invoke the contract as a verification function, which can accept multiple parameters, change the blockchain status, and return values of any type." (http://docs.neo.org)
 If you write an Application you want to perform CRUD operations on the Storage and return any data type based on the processed given input. I have demonstrated the trigger's behavior in the invoking section of NEOSmartAddress. The trigger is triggered when the invocation is sent First it confirms the transaction, then executes the Smart-Contract and finally delivers the SmartContract.Execution.Success message. 
  
-
 As mentioned before the Main function is the invocation point of the Smart-Contract.
 You can access the trigger from inside the Main function and check which trigger type has invoked the Smart-Contract.
-
