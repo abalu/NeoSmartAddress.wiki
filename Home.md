@@ -42,6 +42,8 @@
     + [Update<br/>](#update)
     + [Delete <br/>](#delete)
   * [Writing an advanced Smart-Contract?](#writing-an-advanced-smart-contract)
+    + [Admin Features / Owner Control](#admin-features---owner-control)
+    + [Designing the State Machine](#designing-the-state-machine)
     + [Runtime.Trigger](#runtimetrigger)
     + [Application](#application)
 
