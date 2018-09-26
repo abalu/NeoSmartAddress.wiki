@@ -828,20 +828,20 @@ But this does not mean that we can not foresee dynamic parts by design.
 As the owner of the Smart-Contract, you probably want to have some admin features to accomplish control or updates to some parts of the Contract. Maybe you want to adopt set fees, change the state of the Smart-Contract, enable and disable features and so on. You are the one who has to decide what those actions should be. <br/>
 So how can this be accomplished?
 
-First you need to store the a public key, address or script hash of the future admin in the Smart-Contract like this:
+First store the a public key, address or script hash of the admin in your Smart-Contract like this:
 ```csharp
 //Admin Hash
 private static readonly byte[] Admin = "AK2nJJpJr6o664CWJKi1QRXjqeic2zRp8y".ToScriptHash();
 ```
 
-Then in the Application trigger, you can put all admin functions inside such a condition: 
+Inside the invocation part, you can then put the admin functions and executions inside a condition that checks that the caller is the admin: 
 ```csharp
 if (Runtime.CheckWitness(Admin))
             {
                       ...
             }
 ```
-Of course, you can use this pattern to specify more roles and addresses to control the Smart-Contract during lifetime. 
+Of course, you can use this pattern to specify more roles or groups and addresses to control the Smart-Contract during it's lifetime. 
 
 ### Designing the State Machine
 
