@@ -825,7 +825,7 @@ In this section, I would like to address a few key points that are very useful w
 ### Admin Features / Owner Control
 We have learned that Smart-Contracts are immutable. 
 But this does not mean that we can not foresee dynamic parts by design.
-As the owner of the Smart-Contract, you probably want to have some admin features to accomplish control or updates to some parts of the Contract. Maybe you want to adopt some "fees", change the state of the Smart-Contract, enable and disable features and so on. You are the one who has to decide what those actions should be. <br/>
+As the owner of the Smart-Contract, you probably want to have some admin features to accomplish control or updates to some parts of the Contract. Maybe you want to adopt set fees, change the state of the Smart-Contract, enable and disable features and so on. You are the one who has to decide what those actions should be. <br/>
 So how can this be accomplished?
 
 First you need to store the a public key, address or script hash of the future admin in the Smart-Contract like this:
