@@ -844,10 +844,10 @@ if (Runtime.CheckWitness(Admin))
 Of course, you can use this pattern to specify more roles or groups and addresses to control the Smart-Contract during it's lifetime. 
 
 ### Designing the State Machine
-For an owner of a Smart-Contract, it could be useful to have the ability to put Smart-Contracts into different states (e.g. active, deactivated, pending...). States could differ by the possibilities of callable operations. If the Smart-Contract becomes obsolete, you may want to deactivate it, so that no operations are callable anymore (e.g. except an ‘reactivation’ for the owner – just in case 😉)
-This means you design what operations should be possible at which state. Drawing a State Machine can help through the design process, if this becomes more complicated.
+For an owner of a Smart-Contract, it could be useful to have the ability to put Smart-Contracts into different states (e.g. active, deactivated, pending...). States could differ by the possibilities of callable operations. If the Smart-Contract becomes obsolete, you may want to deactivate it, so that no operations are callable anymore (e.g. except a ‘reactivation’ for the owner – just in case 😉)
+This means you design what operations should be possible at which state. Drawing a State Machine can help through the design process if this becomes more complicated.
 
-So how wuld this be realized in code?<br/>
+So how would this be realized in code?<br/>
 First you need to define your States like this:<br/>
 ```csharp
  /* Contract States 
@@ -858,7 +858,7 @@ private static readonly byte[] Initial = { };         // at this state "initiali
 private static readonly byte[] Active = { 0x01 };     // all operations open
 private static readonly byte[] Inactive = { 0x02 };   // suspended - only limited actions
 ```
-Then in
+Then in the Admin operations sections 
 ```
  // *** Admin Operations ***
 if (!Runtime.CheckWitness(Admin))
