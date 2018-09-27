@@ -844,6 +844,8 @@ if (Runtime.CheckWitness(Admin))
 Of course, you can use this pattern to specify more roles or groups and addresses to control the Smart-Contract during it's lifetime. 
 
 ### Designing the State Machine
+For an owner of a Smart-Contract, it could be useful to have the ability to put Smart-Contracts into different states (e.g. active, deactivated, pending...). States could differ by the possibilities of callable operations. If the Smart-Contract becomes obsolete, you may want to deactivate it, so that no operations are callable anymore (e.g. except an ‘reactivation’ for the owner – just in case 😉)
+This means you design what operations should be possible at which state. Drawing a State Machine can help through the design process, if this becomes more complicated.
 
 ### Runtime.Trigger
 The Runtime.Trigger is the mechanism that triggers the execution of your Smart-Contract. 
