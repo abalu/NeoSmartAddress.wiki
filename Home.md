@@ -42,7 +42,7 @@
     + [Update<br/>](#update)
     + [Delete <br/>](#delete)
   * [Writing an advanced Smart-Contract?](#writing-an-advanced-smart-contract)
-    + [Admin Features / Owner Control](#admin-features---owner-control)
+    + [Admin Features / Owner Control](#admin-features--owner-control)
     + [Designing the State Machine](#designing-the-state-machine)
     + [Runtime.Trigger](#runtimetrigger)
     + [Application](#application)
@@ -886,10 +886,10 @@ private static byte[] GetState()
         }
 ```
 And then you can validate the state wherever you need to like this:
-
 ```csharp
  if (GetState() != Active) return false;
 ```
+You can use this code pattern also for designing a digital process that is executed within the Smart-Contract. Usually, one that involves more parties and generates trust between them. Every state could hold its tasks that can be executed to move to the next state. The invokers are able to track the status of the process and have clear insights into the irreversible truth on the chain.    
 
 ### Runtime.Trigger
 The Runtime.Trigger is the mechanism that triggers the execution of your Smart-Contract. 
