@@ -878,7 +878,7 @@ if (!Runtime.CheckWitness(Admin))
            }
    }
 ```
-You could have an function like this to get the actual State:
+You could have an function like this to get the actual state:
 ```csharp
 private static byte[] GetState()
         {
