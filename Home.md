@@ -902,7 +902,7 @@ There are four triggers:
 
 ### Application
 "An application trigger is used to invoke the contract as a verification function, which can accept multiple parameters, change the blockchain status, and return values of any type." (http://docs.neo.org)
-If you write an Application you want to perform CRUD operations on the Storage and return any data type based on the processed given input. I have demonstrated the trigger's behavior in the invoking section of NEOSmartAddress. The trigger is triggered when the invocation is sent First it confirms the transaction, then executes the Smart-Contract and finally delivers the SmartContract.Execution.Success message. 
+If you use an `Application` trigger you want to perform CRUD operations on the storage and return any data type based on the processed given input. I have demonstrated the trigger's behavior in the invoking section of NEOSmartAddress. The trigger is triggered when the invocation is sent. The `Application` trigger first confirms the transaction, then executes the Smart-Contract and finally delivers the SmartContract.Execution.Success message. 
  
-As mentioned before the Main function is the invocation point of the Smart-Contract.
-You can access the trigger from inside the Main function and check which trigger type has invoked the Smart-Contract.
+As mentioned before the main function is the invocation point of the Smart-Contract.
+You can access the trigger from inside the main function and check which trigger type has invoked the Smart-Contract.
