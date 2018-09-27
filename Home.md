@@ -858,8 +858,8 @@ private static readonly byte[] Initial = { };         // at this state "initiali
 private static readonly byte[] Active = { 0x01 };     // all operations open
 private static readonly byte[] Inactive = { 0x02 };   // suspended - only limited actions
 ```
-Then in the Admin operations sections 
-```
+Then in the Admin operations sections you can put the state to the Storage like this:
+```csharp
  // *** Admin Operations ***
 if (!Runtime.CheckWitness(Admin))
    {
