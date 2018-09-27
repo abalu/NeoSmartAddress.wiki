@@ -848,7 +848,7 @@ For an owner of a Smart-Contract, it could be useful to have the ability to put 
 This means you design what operations should be possible at which state. Drawing a State Machine can help through the design process if this becomes more complicated.
 
 So how would this be realized in code?<br/>
-First you need to define your States like this:<br/>
+First you need to define your desired states like this:<br/>
 ```csharp
  /* Contract States 
   * A state of the Smart-Contract is put to the Neo.Storage
