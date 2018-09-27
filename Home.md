@@ -847,25 +847,36 @@ Of course, you can use this pattern to specify more roles or groups and addresse
 For an owner of a Smart-Contract, it could be useful to have the ability to put Smart-Contracts into different states (e.g. active, deactivated, pending...). States could differ by the possibilities of callable operations. If the Smart-Contract becomes obsolete, you may want to deactivate it, so that no operations are callable anymore (e.g. except an ‘reactivation’ for the owner – just in case 😉)
 This means you design what operations should be possible at which state. Drawing a State Machine can help through the design process, if this becomes more complicated.
 
-So how wuld this be realized in code?
+So how wuld this be realized in code?<br/>
+First you need to define your States like this:<br/>
+```csharp
+ /* Contract States 
+  * A state of the Smart-Contract is put to the Neo.Storage
+  * The Owner is able to turn the Smart-Contract into inactive state
+  */
+private static readonly byte[] Initial = { };         // at this state "initialize" is the only callable operation
+private static readonly byte[] Active = { 0x01 };     // all operations open
+private static readonly byte[] Inactive = { 0x02 };   // suspended - only limited actions
+```
+Then in
 ```
  // *** Admin Operations ***
-                if (!Runtime.CheckWitness(Admin))
-                {
-                    Runtime.Log("Owner verification failed");
-                    return false;
-                } else {
-                       if (operation == "suspend")
-                       {
-                         Storage.Put(Context(), "state", Inactive);
-                         return true;
-                       }
-                        if (operation == "continue")
-                       {
-                        Storage.Put(Context(), "state", Active);
-                        return true;
-                        }
-                }
+if (!Runtime.CheckWitness(Admin))
+   {
+    Runtime.Log("Owner verification failed");
+    return false;
+    } else {
+           if (operation == "suspend")
+           {
+           Storage.Put(Context(), "state", Inactive);
+           return true;
+           }
+           if (operation == "continue")
+           {
+           Storage.Put(Context(), "state", Active);
+           return true;
+           }
+   }
 ```
 
 ### Runtime.Trigger
