@@ -878,6 +878,18 @@ if (!Runtime.CheckWitness(Admin))
            }
    }
 ```
+You could have an function like this to get the actual State:
+```csharp
+private static byte[] GetState()
+        {
+            return Storage.Get(Context(), "state");
+        }
+```
+And then you can validate the state wherever you need to like this:
+
+```csharp
+ if (GetState() != Active) return false;
+```
 
 ### Runtime.Trigger
 The Runtime.Trigger is the mechanism that triggers the execution of your Smart-Contract. 
