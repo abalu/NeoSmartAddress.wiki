@@ -914,7 +914,7 @@ It will probably look similar to this:
 ```csharp
 public static bool Main(byte[] signature)
 {
-    if (Runtime.Trigger == TriggerType.Verification) //check it trigger is verification
+    if (Runtime.Trigger == TriggerType.Verification) //check if trigger is verification
     {
             var transaction = (Transaction)ExecutionEngine.ScriptContainer;
             if (IsWithdrawingAsset(transaction)) 
