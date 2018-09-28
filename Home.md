@@ -906,3 +906,24 @@ If you use an `Application` trigger you want to perform CRUD operations on the s
  
 As mentioned before the main function is the invocation point of the Smart-Contract.
 You can access the trigger from inside the main function and check which trigger type has invoked the Smart-Contract.
+
+### Verification
+The verification trigger is triggered when sending a transfer. It is not invoked with an InvokationTransaction and returns a boolean value, indicating the success of the transaction.  When you use it in an exclusive way your Main function will have the return type boolean. 
+It will look like this:
+
+```csharp
+public static bool Main(byte[] signature)
+{
+    if (Runtime.Trigger == TriggerType.Verification) //check it trigger is verification
+    {
+            var transaction = (Transaction)ExecutionEngine.ScriptContainer;
+            if (IsWithdrawingAsset(transaction)) 
+            {
+              //proceed withdrawal 
+              return true;
+            }
+            else
+                return false;
+    }  
+}
+```
