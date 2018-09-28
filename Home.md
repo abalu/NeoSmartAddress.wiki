@@ -908,8 +908,8 @@ As mentioned before the main function is the invocation point of the Smart-Contr
 You can access the trigger from inside the main function and check which trigger type has invoked the Smart-Contract.
 
 ### Verification
-The verification trigger is triggered when sending a transfer. It is not invoked with an InvokationTransaction and returns a boolean value, indicating the success of the transaction.  When you use it in an exclusive way your Main function will have the return type boolean. 
-It will look like this:
+The verification trigger is triggered when sending a transfer. It is not invoked with an InvokationTransaction and returns a boolean value, indicating the success of the transaction.  When you use it in an exclusive way your Main function will have the return type boolean. <br/>
+It will probably look similar to this:
 
 ```csharp
 public static bool Main(byte[] signature)
