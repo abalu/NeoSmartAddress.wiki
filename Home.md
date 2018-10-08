@@ -152,7 +152,7 @@ The Path to your neon App should look pretty much like this: `C:\projects\neo-co
 If you have done this properly you will get this output when you type `neon` again at the CLI: 
 ![neon known](https://github.com/abalu/NeoSmartAddress/blob/master/img/neon_variable_set.PNG)
 
-If you have problems with this step I would advise you to watch this Video, I which 
+If you have problems with this step I would advise you to watch this Video, in which 
 Nikolaj-K explains this part of the installation part very accurate:
 [![video](http://img.youtube.com/vi/Qte-x6Nc2Kc/0.jpg)](https://www.youtube.com/watch?v=Qte-x6Nc2Kc)
 
@@ -532,7 +532,7 @@ Enter your password to continue and invoke on the network
 ```
 <br/>
 We can see that the Test-Invocation was successful, that the parameters have been parsed correctly and the Result-Set is 1, that means that the Contract will return `true` when we invoke it. <br/>
-When test invoking with `sc-events on` we see the SmartContract.Execution.Success event, and also that the event was done in `test_mode`.
+When test-invoking with `sc-events on` we see the SmartContract.Execution.Success event, and also that the event was done in `test_mode`.
 
 So since we really want to execute this on the Chain and Store our alias in the Smart-Contract, we type the PW: `coz`. <br/>
 And then we get this..
@@ -650,7 +650,6 @@ If no one can steal your money because it's publicly known that it is yours? Sim
 No central instance can accomplish that. 
 A blockchain powered decentralized and digital economy of the future probably could and possibly will one day.       
 Much easier than that is to start handling your already digitized things, today, of course.  
-
 
 ## Writing a basic Smart Contract?
 Ok, so let's become techier again. 
