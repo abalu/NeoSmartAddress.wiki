@@ -963,7 +963,6 @@ public static object Main(string operation, params object[] args)
             if (Runtime.Trigger == TriggerType.Verification) //Verification Set   
             {
                 // ContractTransaction received
-               
                 //Withdraw asset
                 //get the transaction
                 var transaction = (Transaction)ExecutionEngine.ScriptContainer;
@@ -974,7 +973,9 @@ public static object Main(string operation, params object[] args)
 
                 // Verify the outputs 
                 var transactionOutputs = transaction.GetOutputs();
-                ...
+               
+                ... //proceed transaction
+
             } else if (Runtime.Trigger == TriggerType.Application) //Application Set
             {
                 // InvocationTransaction received
@@ -986,8 +987,11 @@ public static object Main(string operation, params object[] args)
                         Runtime.Log("Owner verification failed");
                         return false;
                     }
-                     ...
+
+               ... //proceed application
                 }
               }
           }
 ```
+<br/>
+Thank you for reading! I hope you enjoyed it!
