@@ -46,6 +46,9 @@
     + [Designing the State Machine](#designing-the-state-machine)
     + [Runtime.Trigger](#runtimetrigger)
     + [Application](#application)
+    + [Verification](#verificationr)
+    + [VerificationR](#verificationr)
+    + [ApplicationR](#applicationr)
 
 ### Goals, purpose, assumptions..
 This tutorial is a step-by-step guide to start writing Smart Contracts for the NEO Blockchain.  Getting the own code running on a Blockchain can be a brain-stretching and complex task. This tutorial should give you an easy-to-follow documentation to start developing NEO Smart Contracts as fast as possible. I will explain every facet of the process, 
