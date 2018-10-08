@@ -73,7 +73,7 @@ Of course, it also carries risks and has some downsides:
 * Invoking the Smart Contract will cost a small fee.   
 
 Evolution steps:
-We could probably think of extending this Smart Contract to provide more ability for restrictions so that one could for exaple decide over the wallets that are allowed to get back the public Address for the given address.          
+We could probably think of extending this Smart Contract to provide more ability for restrictions so that one could for example decide over the wallets that are allowed to get back the public Address for the given address.          
 
 ### NeoGasLiquid (advanced Smart Contract)
 ![NGL_Logo](https://github.com/abalu/NeoSmartAddress/blob/master/img/ngl_logo.PNG)
@@ -235,7 +235,7 @@ If your Smart Contract is ready and you plan to deploy it, then you should move 
 * You have full control over all nodes, wallets and assets of the private neo-chain. 
 How cool is that? 
 * 100M NEO and lots of GAS under your fingertips, running real consensus and producing block after block fully accessible on your machine.     
-* Thanks to docker - if something runs out of hand, you can easily set back everything to the intial state ;D
+* Thanks to docker - if something runs out of hand, you can easily set back everything to the initial state ;D
 * Move the universe and influence this journey with your ideas. Master the challenge and become a pioneer of this great project.   
 
 ![privnet tools](https://github.com/abalu/NeoSmartAddress/blob/master/img/toolset_privnet.PNG)
@@ -272,7 +272,7 @@ Here you can find everything that you need to get started with docker: https://d
  
 ### Install Docker-Tool Box (optional)
 If you are new to Docker and you are used to graphical interfaces the Docker Tool Box could make your first steps easier.
-Within the Docker-Tool Box, you will find Kitematic. It is a Windows Desktop GUI for docker. It allows you to start, stop, pause containers by clicking. It shows you the container logs and let's you easily open a CLI inside a container.    
+Within the Docker-Tool Box, you will find Kitematic. It is a Windows Desktop GUI for docker. It allows you to start, stop, pause containers by clicking. It shows you the container logs and lets you easily open a CLI inside a container.    
 <br/>
 Here you can find everything that you need to get started with the Docker-Toolbox: https://docs.docker.com/toolbox/toolbox_install_windows/
 
@@ -286,7 +286,7 @@ I got this prompt when I opened the NEO GUI the first time.
 Click "yes" to install the certificates.
 
 The NEO GUI comes preconfigured for the NEO mainnet. For switching that configuration to testnet or to the local privatenet you have to edit the content of two files:  `config.json` and a `protocol.json`
-You will find them in the NEO Root folder. As you will recognize that there are also `config.mainnet.json`, `config.testnet.json`, `protocol.mainnet.json` and `protocol.testnet.json`. These files serve as a backup for you if you mess up something with the configuration. The filename indicates which content you have to put into the two files (`config.json` and a `protocol.json`) depending on which net you want to connect to.  
+You will find them in the NEO Root folder. As you will recognize that there are also `config.mainnet.json`, `config.testnet.json`, `protocol.mainnet.json` and `protocol.testnet.json`. These files serve as a backup for you if you mess up something with the configuration. The filename indicates which content you have to put into the two files (`config.json` and a `protocol.json`) depending on which network you want to connect to.  
 
 To make it work with your docker-privatenet you will have to edit the two files like this:<br/>
 ### config.json
@@ -415,7 +415,7 @@ Type: `wallet`
 Note the balance! All NEO and a lot of NEOGas is your's.
 Ok, so let's spend some tokens!
 If you navigate to the `neo-privatenet-docker-master` folder you will find a `wallets` folder.
-Inside of that folder you will find 4 Wallets that have been already bootstrapped to the blockchain and you can use just right now. The passwords of the wallets are: `one`, `two`, `three`, `four` - according to the named wallet.
+Inside of that folder, you will find 4 Wallets that have been already bootstrapped to the blockchain and you can use just right now. The passwords of the wallets are: `one`, `two`, `three`, `four` - according to the named wallet.
 
 Let's send some tokens to wallet 2<br/>
 Type:  `send neo AWLYWXB8C9Lt1nHdDZJnC5cpYJjgRDLk17 10000`<br/>
@@ -495,7 +495,7 @@ Because: **object** = `05`  <br/>
 This tutorial is only sexy if you are finally able to invoke your deployed Smart-Contract.<br/>
 And here is how you do it..<br/>
 
-Turn on the SmartContractEvent logging. It will allow you to see exactly what is happening when you testinvoke the Smart-Contract.<br/>
+Turn on the SmartContractEvent logging. It will allow you to see exactly what is happening when you test invoke the Smart-Contract.<br/>
 Type: `config sc-events on` <br/>
 
 And now let's invoke the Smart-Contract.<br/>
@@ -633,7 +633,7 @@ To explain that you need to know what a Smart-Contract is. <br/>
 ### What?
 So, what is a Smart Contract?<br/>
 A Smart-Contract is a piece of code that runs on a Blockchain.<br/>
-The invocations of the published code are trackable, irreversible and decentralized. No third party is needed in between the stakeholders, what ensures that no information is captured and manipulated by a middleman. The immutability and reliability of the code are inherent in the system. The store of the chain holds an indubitable and provable truth.
+The invocations of the published code are trackable, irreversible and decentralized. No third party is needed between the stakeholders, what ensures that no information is captured and manipulated by a middleman. The immutability and reliability of the code are inherent in the system. The store of the chain holds an indubitable and provable truth.
 Smart encryption enables the pseudonymization of the stakeholder. Smart-Contracts can be self-executing and follow an implemented process. So, trust becomes designable and finally programmable with a Smart-Contract. Decentralizing trust at the same time means decentralizing responsibility.<br/>
 
 ### Why again?
@@ -791,7 +791,7 @@ Here is what happens line by line: <br/>
 If you throw just a fast look on the Code you'll probably notice that we store two values, but we delete only one. This is because we update the existing value directly with `Storage.Put(Storage.CurrentContext, neoAddress, neoSmartAddressTo);`. So there is no need to delete two values.
 
 ###  Delete
-The Delete function deletes an NEOSmartAddress. It returns true if everything went good, and false instead. 
+The Delete function deletes a NEOSmartAddress. It returns true if everything went good, and false instead. 
 Here is the Code:<br/>
 ```csharp
 private static bool Delete(string neoSmartAddress)
@@ -827,7 +827,7 @@ But this does not mean that we can not foresee dynamic parts by design.
 As the owner of the Smart-Contract, you probably want to have some admin features to accomplish control or updates to some parts of the Contract. Maybe you want to adopt set fees, change the state of the Smart-Contract, enable and disable features and so on. You are the one who has to decide what those actions should be. <br/>
 So how can this be accomplished?
 
-First store the a public key, address or script hash of the admin in your Smart-Contract like this:
+First store the public key, address or script hash of the admin in your Smart-Contract like this:
 ```csharp
 //Admin Hash
 private static readonly byte[] Admin = "AK2nJJpJr6o664CWJKi1QRXjqeic2zRp8y".ToScriptHash();
@@ -840,7 +840,7 @@ if (Runtime.CheckWitness(Admin))
                       ...
             }
 ```
-Of course, you can use this pattern to specify more roles or groups and addresses to control the Smart-Contract during it's lifetime. 
+Of course, you can use this pattern to specify more roles or groups and addresses to control the Smart-Contract during its lifetime. 
 
 ### Designing the State Machine
 For an owner of a Smart-Contract, it could be useful to have the ability to put Smart-Contracts into different states (e.g. active, deactivated, pending...). States could differ by the possibilities of callable operations. If the Smart-Contract becomes obsolete, you may want to deactivate it, so that no operations are callable anymore (e.g. except a ‘reactivation’ for the owner – just in case 😉)
