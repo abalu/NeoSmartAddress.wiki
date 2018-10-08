@@ -931,7 +931,7 @@ public static bool Main(byte[] signature)
 Now it becomes a little bit more complicated!
 With the two Trigger mentioned above "there is no way for smart contracts to refuse a transfer, or to modify the states of the blockchain while accepting a transfer" ([Proposal for NEP-7](https://github.com/neo-project/proposals/blob/597f0dc53a80bbedb14974c8168f8df288c1d82e/nep-7.mediawiki)).
 <br/>
-VerificationR has the same return type as the Verification Trigger (boolean) and behaves same as the Verification Trigger. The only difference is that it is being invoked because someone or something specified your Smart-Contract as a target of an output of the transaction. 
+VerificationR has the same return type (boolean) and behaves same as the Verification trigger. The only difference is that it is being invoked because someone or something specified your Smart-Contract as a target of an output of the transaction. 
 <br/>
 So, for example, this Trigger is activated automatically when something or someone tries to send assets to your Smart-Contract. Then you can "catch" the Trigger event and handle it the way you need to and return a boolean value that indicates the validity of the transaction.
 <br/>
@@ -940,8 +940,54 @@ VerificationR will call the main function of your Smart-Contract like this:<br/>
 So you should foresee a method that looks like this to handle the call:<br/>
 `public bool receiving()`<br/>
 
-I have to confess that I have not used this Trigger myself and I plan to document it here after my first try.
+I have to confess that I have not used this trigger myself and I plan to document it here after my first try.
 
 ### ApplicationR
+ApplicationR differs from the Application trigger because it accepts no parameter.
+It is triggered when a transaction is processed which has the `received` function as the target output. 
+ApplicationR will call the main function of your Smart-Contract like this:<br/>
+`main("received", new object[0]);` <br/>
+So you should foresee a method that looks like this to handle the call:<br/>
+`public byte[] received()`<br/>
+<br/>
 
+I have to confess that I have not used this trigger myself and I plan to document it here after my first try.
 
+### Mixing triggers in one Smart-Contract
+Yes, this is possible! <br/>
+You can put Application and Verification trigger in one Smart-Contract like this: <br/>
+
+```csharp
+public static object Main(string operation, params object[] args)
+        {
+            if (Runtime.Trigger == TriggerType.Verification) //Verification Set   
+            {
+                // ContractTransaction received
+               
+                //Withdraw asset
+                //get the transaction
+                var transaction = (Transaction)ExecutionEngine.ScriptContainer;
+                if (!IsWithdrawingAsset(transaction)) return false;
+
+                // Get the withdrawal destination address
+                var destinationAddress = GetTransactionDestinationAddress(transaction);
+
+                // Verify the outputs 
+                var transactionOutputs = transaction.GetOutputs();
+                ...
+            } else if (Runtime.Trigger == TriggerType.Application) //Application Set
+            {
+                // InvocationTransaction received
+                // *** Initialization ***
+                if (operation == "initialize")
+                {
+                    if (!Runtime.CheckWitness(Admin))
+                    {
+                        Runtime.Log("Owner verification failed");
+                        return false;
+                    }
+                     ...
+                }
+              }
+          }
+```
