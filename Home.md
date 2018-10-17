@@ -10,6 +10,12 @@
     + [NeoSmartAddress](#neosmartaddress)
     + [NeoGasLiquid (advanced Smart Contract)](#neogasliquid-advanced-smart-contract)
     + [NEO Blockchain - NEO and GAS](#neo-blockchain---neo-and-gas)
+  * [How to write a Smart-Contract?](#how-to-write-a-smart-contract)
+    + [Why?](#why)
+    + [What?](#what)
+    + [Why again?](#why-again)
+    + [What for?](#what-for)
+    + [So what?](#so-what)
   * [Developing Stages (local, neo-privatenet, neo-testnet, neo-mainnet)](#developing-stages--local--neo-privatenet--neo-testnet--neo-mainnet-)
   * [How to set up the "local stage"](#how-to-set-up-the--local-stage)
     + [Visual Studio 2017](#visual-studio-2017)
@@ -29,12 +35,6 @@
     + [Parameters and Return Types](#parameters-and-return-types)
     + [Testinvoking a Smart Contract from the NEO-CLI](#testinvoking-a-smart-contract-from-the-neo-cli)
     + [Testinvoking a Smart Contract from the NEO-GUI](#testinvoking-a-smart-contract-from-the-neo-gui)
-  * [How to write a Smart-Contract?](#how-to-write-a-smart-contract)
-    + [Why?](#why)
-    + [What?](#what)
-    + [Why again?](#why-again)
-    + [What for?](#what-for)
-    + [So what?](#so-what)
   * [Writing a basic Smart Contract?](#writing-a-basic-smart-contract)
     + [The Main](#the-main)
     + [Create](#create)
@@ -87,6 +87,32 @@ https://github.com/abalu/neogasliquid
 ### NEO Blockchain - NEO and GAS
 NEO is the governing Coin of the NEO Smart Economy. For staking NEO in a personal Wallet you will receive GAS as a reward. GAS is the Token that powers the NEO Blockchain, the Utility-Token. Users of the Blockchain pay fees in GAS to deploy and run NEO Smart Contracts, since the computing resources consumed by the contract need to be paid. GAS is generated at a rate of 8 GAS per Block of the NEO Blockchain and is equally distributed to the NEO holders. The rate of production is reduced by 1 token for every 2 million blocks generated. Currently, about two Blocks in a minute are generated.
 If you launch your own ICO on the NEO Blockchain, then your Token is called NEP-5 (NEO Enhancement Proposal) Token.
+
+## How to write a Smart-Contract?
+### Why?
+Start with why a smart guy taught us, so let's follow his advice.<br/>
+Why would someone write a Smart-Contract? <br/>
+To explain that you need to know what a Smart-Contract is. <br/>
+### What?
+So, what is a Smart Contract?<br/>
+A Smart-Contract is a piece of code that runs on a Blockchain.<br/>
+The invocations of the published code are trackable, irreversible and decentralized. No third party is needed between the stakeholders, what ensures that no information is captured and manipulated by a middleman. The immutability and reliability of the code are inherent in the system. The store of the chain holds an indubitable and provable truth.
+Smart encryption enables the pseudonymization of the stakeholder. Smart-Contracts can be self-executing and follow an implemented process. So, trust becomes designable and finally programmable with a Smart-Contract. Decentralizing trust at the same time means decentralizing responsibility.<br/>
+
+### Why again?
+So why would someone write a Smart-Contract?<br/>
+The answer could not be more varied. To change the world? To depict the truth? To decentralize trust? To free the flow of information? To free herself from influencers? To free the world from influencers? To save the world? To create a programmable business? To build the smart economy. <br/>
+
+### What for?
+What are good use-cases for Smart-Contracts?
+In my opinion, Smart-Contracts can best leverage their value when they process digital assets and digitizable artifacts in a useful manner. Digital assets include digital files & digital arts (audio, video, music, books, documents, designs, layouts..), digital spaces (advertising space, communities), digital storage, digital profiles, digital identities, software and solutions, digital communication (mail, messaging, ..), digital money (crypto,..). Digitizable artifacts mean everything that is being digitized: IOT & tangibles, hardware, devices, cars, votings, mowing machines, your heater, your fridge, toys, apartments, your identity, ...
+
+### So what?
+Why can't someone steal your house or apartment? Because it is publicly known that it belongs to you and this is provable through a central instance. It will not prevent a criminal to break into your house and steal your ice-cream, but he can't steal your house. To steal it he has to reveal his identity and you need to confirm at the central instance that you want to transfer the ownership to him. What if your money and other things you own would have the same characteristics?
+If no one can steal your money because it's publicly known that it is yours? Simply spoken it is attached to your identity and I don't mean that it is just deposited somewhere only you have access to, I mean your face is stamped directly on the coins and bills. If you have your own, everywhere accepted, currency, then no one could steal it, because only you in person can access it and use it for payments.   
+No central instance can accomplish that. 
+A blockchain powered decentralized and digital economy of the future probably could and possibly will one day.       
+Much easier than that is to start handling your already digitized things, today, of course.  
 
 ## Developing Stages (local, neo-privatenet, neo-testnet, neo-mainnet)  
 If you decide to write a Neo Smart Contract, then you will be very happy to discover that smart people in the NEO community (CityOfZion members) have prepared tools that will help you to develop on your local machine. IMHO you need to start there. It will allow keeping your developing cycles as short as possible (write, compile, test run). 
@@ -628,35 +654,7 @@ At this point, I have to tell you, that sometimes it's difficult to set the righ
 * Finally you get a TXID.
 ![neo-gui-invoke3](https://github.com/abalu/NeoSmartAddress/blob/master/img/neo-gui-invoke3.PNG)
 
-
-## How to write a Smart-Contract?
-### Why?
-Start with why a smart guy taught us, so let's follow his advice.<br/>
-Why would someone write a Smart-Contract? <br/>
-To explain that you need to know what a Smart-Contract is. <br/>
-### What?
-So, what is a Smart Contract?<br/>
-A Smart-Contract is a piece of code that runs on a Blockchain.<br/>
-The invocations of the published code are trackable, irreversible and decentralized. No third party is needed between the stakeholders, what ensures that no information is captured and manipulated by a middleman. The immutability and reliability of the code are inherent in the system. The store of the chain holds an indubitable and provable truth.
-Smart encryption enables the pseudonymization of the stakeholder. Smart-Contracts can be self-executing and follow an implemented process. So, trust becomes designable and finally programmable with a Smart-Contract. Decentralizing trust at the same time means decentralizing responsibility.<br/>
-
-### Why again?
-So why would someone write a Smart-Contract?<br/>
-The answer could not be more varied. To change the world? To depict the truth? To decentralize trust? To free the flow of information? To free herself from influencers? To free the world from influencers? To save the world? To create a programmable business? To build the smart economy. <br/>
-
-### What for?
-What are good use-cases for Smart-Contracts?
-In my opinion, Smart-Contracts can best leverage their value when they process digital assets and digitizable artifacts in a useful manner. Digital assets include digital files & digital arts (audio, video, music, books, documents, designs, layouts..), digital spaces (advertising space, communities), digital storage, digital profiles, digital identities, software and solutions, digital communication (mail, messaging, ..), digital money (crypto,..). Digitizable artifacts mean everything that is being digitized: IOT & tangibles, hardware, devices, cars, votings, mowing machines, your heater, your fridge, toys, apartments, your identity, ...
-
-### So what?
-Why can't someone steal your house or apartment? Because it is publicly known that it belongs to you and this is provable through a central instance. It will not prevent a criminal to break into your house and steal your ice-cream, but he can't steal your house. To steal it he has to reveal his identity and you need to confirm at the central instance that you want to transfer the ownership to him. What if your money and other things you own would have the same characteristics?
-If no one can steal your money because it's publicly known that it is yours? Simply spoken it is attached to your identity and I don't mean that it is just deposited somewhere only you have access to, I mean your face is stamped directly on the coins and bills. If you have your own, everywhere accepted, currency, then no one could steal it, because only you in person can access it and use it for payments.   
-No central instance can accomplish that. 
-A blockchain powered decentralized and digital economy of the future probably could and possibly will one day.       
-Much easier than that is to start handling your already digitized things, today, of course.  
-
-## Writing a basic Smart Contract?
-Ok, so let's become techier again. 
+## Writing a basic Smart Contract? 
 In this section, we will line by line go through the code of the NEOSmartAddress Code and analyze what it does. You will recognize that the operations follow the four basic functions of persistent storage (CRUD - create, read, update, and delete). If you want to write advanced code, you need to know the elementary.<br/>
 What will you learn from this section: 
 * Smart-Contract invocation point
